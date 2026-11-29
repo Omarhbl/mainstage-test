@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "syncedAt": "2026-11-28T16:21:12.372Z",
+  "syncedAt": "2026-11-29T16:28:36.142Z",
   "sources": [
     {
       "id": "iticket",
-      "checkedAt": "2026-11-28T16:21:12.372Z",
+      "checkedAt": "2026-11-29T16:28:36.142Z",
       "error": null,
       "items": [
         {
@@ -18,7 +18,7 @@
           "sources": [
             "iticket"
           ],
-          "observedAt": "2026-11-28T16:21:12.372Z"
+          "observedAt": "2026-11-29T16:28:36.142Z"
         },
         {
           "id": "iticket-https://iticket.ma/events/concerts/soiree-aissawa-avec-yassine-eljamai",
@@ -31,7 +31,7 @@
           "sources": [
             "iticket"
           ],
-          "observedAt": "2026-11-28T16:21:12.372Z"
+          "observedAt": "2026-11-29T16:28:36.142Z"
         },
         {
           "id": "iticket-https://iticket.ma/events/concerts/tiakola-en-concert-a-casablanca",
@@ -44,7 +44,7 @@
           "sources": [
             "iticket"
           ],
-          "observedAt": "2026-11-28T16:21:12.372Z"
+          "observedAt": "2026-11-29T16:28:36.142Z"
         },
         {
           "id": "iticket-https://iticket.ma/events/concerts/stormy-desperado-casablanca-11-12",
@@ -57,7 +57,7 @@
           "sources": [
             "iticket"
           ],
-          "observedAt": "2026-11-28T16:21:12.372Z"
+          "observedAt": "2026-11-29T16:28:36.142Z"
         },
         {
           "id": "iticket-https://iticket.ma/events/concerts/rnboi-and-elgrandetoto-en-concert-a-rabat",
@@ -70,7 +70,7 @@
           "sources": [
             "iticket"
           ],
-          "observedAt": "2026-11-28T16:21:12.372Z"
+          "observedAt": "2026-11-29T16:28:36.142Z"
         },
         {
           "id": "iticket-https://iticket.ma/events/sport/morocco-football-scouting-rabat-dec-2026",
@@ -83,7 +83,7 @@
           "sources": [
             "iticket"
           ],
-          "observedAt": "2026-11-28T16:21:12.372Z"
+          "observedAt": "2026-11-29T16:28:36.142Z"
         }
       ],
       "drafts": [
@@ -116,7 +116,7 @@
     },
     {
       "id": "ticket",
-      "checkedAt": "2026-11-28T16:21:12.372Z",
+      "checkedAt": "2026-11-29T16:28:36.142Z",
       "error": null,
       "items": [],
       "drafts": [
@@ -131,6 +131,15 @@
           "evidence": "**UN GRAND CONCERT DE MUSIQUE CLASSIQUE AVEC : LE CARDELLINO STREICHQUARTETT D’ALLEMANGE ET KIMBALL GALLAGHER AU PIANO**\n\n**A l’occasion du 70ème Anniversaire des relations diplomatiques entre l’Allemagne et le Royaume du Maroc, L'Association\"AnouArts\" en partenariat avec l’Association \"88 INTERNATIONAL\", l’Institut Marocain des Relations Internationales \"IMRI\" et le Complexe Culturel Zefzaf du Maârif organisent , le Mecredi 07 Octobre 2026 à 19h00, un grand concert de Musique Classique avec: Le Cardellino Streichquartett d’Allemange Et KIMBALL GALLAGHER au PIANO**\n\n**CARDELLINO STREICHQUARTETT**\n\nFondé par quatre musiciens des plus grandes formations orchestrales allemandes, le « Cardellino Streichquartett » reunit les violonistes Johannes Krause et Clemens Ratajczak, l'altiste Juan Urena Hevia et le violoncelliste Emanuel Matz. Le concert inclut aussi deux clubs de musique de Morocco 88 ainsi que la chorale de Morocco88 et le clarinettiste Adil Loissame, toute en collaboration avec le quatuor à cordes.\n\n**KIMBALL GALLAGHER - PIANO**\n\nKimball Gallagher est pianiste de concert, compositeur et fondateur de 88 International, une ONG américaine qui utilise la musique comme outil d'aut"
         },
         {
+          "url": "https://www.ticket.ma/ticket/conference/4472/bim-day-ma-rabat2-2026",
+          "title": "BIMDAY.MA - Rabat",
+          "reasons": [
+            "Event heading needs verification",
+            "Poster needs verification"
+          ],
+          "evidence": "Samedi 12 Décembre 2026\n\nUniversité Mundiapolis, Campus Anfa- Casablanca\n\nÀ partir de 380 MAD\n\nSamedi 12 Décembre 2026\n\nUniversité Mundiapolis, Campus Anfa- Casablanca\n\nÀ partir de 380 MAD\n\nInscrivez-vous à la newsletter Ticket.ma pour que vous soyez alertés en amont des meilleurs plans, spectacles, concerts, festivals, etc."
+        },
+        {
           "url": "https://www.ticket.ma/ticket/concerts/3741/contemporary-flamenco-du-18-au-19-juillet-2025-tanger",
           "title": "CONTEMPORARY FLAMENCO - Tanger",
           "reasons": [
@@ -141,30 +150,20 @@
           "evidence": "**Une Soirée de Flamenco Contemporain**  \nVivez l'évolution vibrante du Flamenco lors d'un concert en plein air unique en son genre à La Ferme Pédagogique de Darna , nichée dans un cadre naturel et paisible.\n\nAvec les performances de :  \nLas Raíces Negras del Flamenco  \nUn puissant voyage sonore explorant la fusion entre les rythmes ancestraux Gnawa et les structures complexes du Flamenco.  \nAvec : Tony Romero & Maâlem Khalid Ben Fadma\n\nSynergies  \nUne performance captivante qui retrace les racines du Flamenco à travers les traditions andalouses, arabes et séfarades, en les mêlant à la liberté expressive du jazz.  \nAvec : José El Marqués, Marina Alba & Antonio Campos\n\n**An Evening of Contemporary Flamenco**  \nExperience the vibrant evolution of Flamenco in a one-of-a-kind open-air concert at *La Ferme Pédagogique de Darna*, nestled in a serene natural setting.\n\nPerformances By:  \n*Las Raíces Negras del Flamenco*  \nA powerful sonic journey that delves into the fusion of ancestral Gnawa rhythms and the intricate structures of Flamenco.  \nWith: Tony Romero & Maalem Khalid Ben Fadma\n\n*Sinergias*  \nA captivating performance that traces Flamenco’s roots through Andalusian, Arab, and Seph"
         },
         {
-          "url": "https://www.ticket.ma/ticket/concerts/3761/ahlam-casablanca-2025",
-          "title": "Ahlam à Casablanca - Morocco Mall",
+          "url": "https://www.ticket.ma/ticket/concerts/4056/le-festival-international-du-caftan-maroc-2026",
+          "title": "Le Festival International du Caftan Maroc - Casablanca",
           "reasons": [
             "Event heading needs verification",
             "Missing or conflicting event date",
             "Poster needs verification"
           ],
-          "evidence": "Retrouvez Ahlam en concert exceptionnel à Casablanca pour une soirée inoubliable de musique et d’émotion.\n\nAvec le maestro arabe Walid Fayad, laissez-vous emporter par une performance majestueuse, alliant élégance, puissance vocale et ambiance magique.\n\nAu Morocco Mall – Places Assises\n\nLe 23 août 2025 à 21h00 (Ouverture des portes à 19h30)\n\nUn événement exceptionnel à vivre au bord de l’océan – ne manquez pas ce rendez-vous avec la star Ahlam !\n\nJeudi 3 Décembre 2026\n\nÉglise Notre-Dame-de-Lourdes- Casablanca\n\nÀ partir de 100 MAD\n\nComplexe Mohamed V- Casablanca\n\nÀ partir de 400 MAD\n\nVendredi 4 Décembre 2026\n\nSalle Bahnini- Rabat\n\nCathédrale Saint Pierre- Rabat\n\nSamedi 5 Décembre 2026\n\nMaison de La Culture Fkih Lamnnouni- Meknes\n\nÀ partir de 200 MAD\n\nVendredi 11 Décembre 2026\n\nComplexe sportif Mohamed V- Casablanca\n\nÀ partir de 250 MAD\n\nSamedi 12 Décembre 2026\n\nDimanche 13 Décembre 2026\n\nSofitel Rabat- Rabat\n\nÀ partir de 300 MAD\n\nSamedi 19 Décembre 2026\n\nThéâtre abdessamad kenfaoui- Casablanca\n\nDimanche 20 Décembre 2026\n\nSalle de Fête Riad El Asmar- Casablanca\n\nÀ partir de 350 MAD\n\nSamedi 26 Décembre 2026\n\nMarriott- Rabat\n\nÀ partir de 370 MAD\n\nPalais des Festivals et des Congrès- Ma"
-        },
-        {
-          "url": "https://www.ticket.ma/ticket/underground/3845/gnawa-diffusion-en-concert-a-rabat-2026",
-          "title": "Whitney Houston: The Live Experience – Rabat - Théâtre National Mohammed V",
-          "reasons": [
-            "Event heading needs verification",
-            "Missing or conflicting event date",
-            "Poster needs verification"
-          ],
-          "evidence": "Plongez dans l’univers intemporel de Whitney Houston à travers un spectacle live exceptionnel qui célèbre l’une des plus grandes voix de tous les temps.\n\nWhitney Houston: The Live Experience vous invite à revivre ses plus grands succès dans une performance vibrante, portée par une voix puissante et une scénographie immersive. De I Will Always Love You à I Wanna Dance with Somebody, en passant par Greatest Love of All, chaque moment est conçu pour faire renaître l’émotion, la nostalgie et la magie de ses concerts mythiques.\n\nAccompagné de musiciens live et d’une production soignée, ce show est bien plus qu’un concert : c’est une véritable expérience artistique, fidèle à l’héritage de Whitney Houston. **\\*PLACEMENT LIBRE**\n\nMardi 1 Décembre 2026\n\nCinéma Mégarama- Marrakech\n\nÀ partir de 300 MAD\n\nThéâtre l'Hermitage- Casablanca\n\nMercredi 2 Décembre 2026\n\nThéâtre National Mohammed V- Rabat\n\nJeudi 3 Décembre 2026\n\nPalais des Arts et de la Culture- Tanger\n\nVendredi 8 Janvier 2027\n\nPalais des Festivals et des Congrès- Marrakech\n\nSamedi 9 Janvier 2027\n\nInscrivez-vous à la newsletter Ticket.ma pour que vous soyez alertés en amont des meilleurs plans, spectacles, concerts, festivals, etc.\n\nUn"
+          "evidence": "Le Festival International du Caftan Maroc revient pour sa 10ème édition, un événement prestigieux célébrant l’élégance et le savoir-faire du caftan marocain. Cette édition exceptionnelle se tiendra le dimanche 26 avril 2026 à partir du 18h30 à l’Hôtel DoubleTree by Hilton Casablanca.\n\nle festival accueillera plusieurs artistes de renom tels que :  \nMohamed Rifai  \nBadr Soultan  \nAdil Echbiy   \nWassima Elmail\n\npour une soirée alliant mode, musique et culture marocaine dans une ambiance festive et élégante.\n\nJeudi 3 Décembre 2026\n\nÉglise Notre-Dame-de-Lourdes - Casablanca\n\nÀ partir de 100 MAD\n\nComplexe Mohamed V - Casablanca\n\nÀ partir de 400 MAD\n\nVendredi 4 Décembre 2026\n\nSalle Bahnini - Rabat\n\nCathédrale Saint Pierre - Rabat\n\nSamedi 5 Décembre 2026\n\nMaison de La Culture Fkih Lamnnouni - Meknes\n\nÀ partir de 200 MAD\n\nVendredi 11 Décembre 2026\n\nComplexe sportif Mohamed V - Casablanca\n\nÀ partir de 250 MAD\n\nSamedi 12 Décembre 2026\n\nThéâtre National Mohammed V - Rabat\n\nDimanche 13 Décembre 2026\n\nSofitel Rabat - Rabat\n\nÀ partir de 300 MAD\n\nSamedi 19 Décembre 2026\n\nThéâtre abdessamad kenfaoui - Casablanca\n\nDimanche 20 Décembre 2026\n\nSalle de Fête Riad El Asmar - Casablanca\n\nÀ partir de 350 "
         }
       ]
     },
     {
       "id": "webook",
-      "checkedAt": "2026-11-28T16:21:12.372Z",
+      "checkedAt": "2026-11-29T16:28:36.142Z",
       "error": null,
       "items": [],
       "drafts": [
@@ -178,6 +177,18 @@
             "Poster needs verification"
           ],
           "evidence": "&lt;iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-KHVBC25L\"&gt;&lt;/iframe&gt; &lt;iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-NTRB2V4R\"&gt;&lt;/iframe&gt;"
+        },
+        {
+          "url": "https://webook.com/en/ma/cas/music-events/events/tbd-casa-26",
+          "title": "TDB ( Mauvais Djo - Mc Yoshi - Kokosvoice ) en concert à Casablanca",
+          "reasons": [
+            "Page content unavailable",
+            "Event heading needs verification",
+            "Missing or conflicting event date",
+            "Moroccan location needs verification",
+            "Poster needs verification"
+          ],
+          "evidence": "Secure your tickets now for Triangle des Bermudes (Mauvais Djo, Mc Yoshi, Kokosvoice) performing in Casablanca for the first time, on Tuesday 22 December"
         },
         {
           "url": "https://webook.com/en/ma/rab/sports-event/events/u17-m10-28may",
@@ -203,19 +214,8 @@
           "evidence": "&lt;iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-KHVBC25L\"&gt;&lt;/iframe&gt; &lt;iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-NTRB2V4R\"&gt;&lt;/iframe&gt;"
         },
         {
-          "url": "https://webook.com/en/ma/cas/music-events/events/tiakola-casa-26",
-          "title": "Tiakola Casablanca Official Tickets | Book Now",
-          "reasons": [
-            "Event heading needs verification",
-            "Missing or conflicting event date",
-            "Moroccan location needs verification",
-            "Poster needs verification"
-          ],
-          "evidence": "&lt;iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-KHVBC25L\"&gt;&lt;/iframe&gt; &lt;iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-NTRB2V4R\"&gt;&lt;/iframe&gt;"
-        },
-        {
-          "url": "https://webook.com/ma/knr/music-events/events/realshow-7liwa-2026",
-          "title": "The Real Show Kenitra Official Tickets | April 11 2026 | Salle Couverte",
+          "url": "https://webook.com/ma/sal/sports-event/events/u17-m9-24may",
+          "title": "Day Pass ( May 24th) - U-17 Africa Cup of Nations Morocco 2026",
           "reasons": [
             "Page content unavailable",
             "Event heading needs verification",
@@ -223,24 +223,16 @@
             "Moroccan location needs verification",
             "Poster needs verification"
           ],
-          "evidence": "Get your official tickets for The Real Show in Kenitra on April 11, 2026 at Salle Couverte La Ville Haute. 7liwa & Abduh live – Limited seats, book now!"
+          "evidence": "Buy official tickets for U-17 AFCON 2026 Quarter Finals on May 24 at Mohammed VI Football Complex, Morocco."
         }
       ]
     },
     {
       "id": "eventsma",
-      "checkedAt": "2026-11-28T16:21:12.372Z",
+      "checkedAt": "2026-11-29T16:28:36.142Z",
       "error": null,
       "items": [],
       "drafts": [
-        {
-          "url": "https://events.ma/concerts-festivals/peter-pan-on-ice-29-11-26-12h",
-          "title": "PETER PAN ON ICE – THE ICE SHOW",
-          "reasons": [
-            "Poster needs verification"
-          ],
-          "evidence": "![](https://s3.eu-north-1.amazonaws.com/events.ma/events/05-2026/1262/266cadb3-61d1-4761-a1ca-4de02235f9ce-1779509971-Gs6Q.webp)\n\nConcerts & Festivals\n\n# PETER PAN ON ICE – THE ICE SHOW\n\n### Partager\n\n## À propos\n\n### Peter Pan on Ice à la Patinoire de Rabat : Le spectacle magique à ne pas manquer\n\nPour la première fois à la Patinoire de Rabat, la glace se transforme en scène de spectacle !\n\nLes International Ice Stars présentent Peter Pan on Ice, un grand spectacle international sur glace destiné à toute la famille.\n\nEnvolez-vous vers le Pays Imaginaire aux côtés de Peter Pan, Wendy, la Fée Clochette et leurs compagnons, et vivez une aventure pleine de magie, d’humour et d’émotion.\n\nSauts spectaculaires, portés acrobatiques, chorégraphies envoûtantes et costumes féeriques : les patineurs des International Ice Stars, artistes de renommée internationale, donnent vie à ce célèbre conte comme vous ne l’avez jamais vu.\n\nUn spectacle imaginé pour les enfants, qui saura également émerveiller les parents et les grands-parents. Petits et grands, venez partager un moment magique en famille !\n\nPlusieurs représentations sont programmées tout au long du week-end : choisissez celle qui vous con"
-        },
         {
           "url": "https://events.ma/concerts-festivals/dunia-batma-29-11-26",
           "title": "DUNIA BATMA à Casablanca",
@@ -251,13 +243,12 @@
           "evidence": "![](https://events.ma/assets/imgs/headers/header-bg.jpg)\n\nConcerts & Festivals\n\n# Dunia BATMA à Casablanca\n\n### Partager\n\n## À l'affiche\n\n[Dunia Batma](https://events.ma/artistes/dunia-batma)\n\n![](https://s3.eu-north-1.amazonaws.com/events.ma/artists/10-2026/54/b3bb01c3-181d-4f52-9436-1f1db28e0fce-1793382056-g6ht.webp)\n\n## À propos\n\nNe manquez pas Dunia Batma en tournée ! L'icône de la chanson marocaine se produira le 29 NOVEMBRE à 20h30 au megarama Casablanca. Venez découvrir ou redécouvrir les plus grands succès de cette artiste exceptionnelle dans un spectacle live inoubliable. Une soirée musicale authentique produite par Work Event. Réservez vos billets dès maintenant sur events.ma ou appelez le 06 20 95 90 00 !\n\nDon't miss Dunia Batma on tour! The Moroccan music icon will perform on NOVEMBRE 29th at 8:30 PM at megarama in Casablanca. Come discover or rediscover the greatest hits of this exceptional artist in an unforgettable live show. An authentic musical evening produced by Work Event. Book your tickets now at events.ma or call 06 20 95 90 00!\n\nلا تفوتوا دنيا بطمة في جولتها الفنية! ستقدم أيقونة الموسيقى المغربية عرضاً في 29-11-2026 في الساعة 20:30 بميغاراما الدار البيضاء. تع"
         },
         {
-          "url": "https://events.ma/concerts-festivals/nass-el-ghiwane-anas-lekhssasi",
-          "title": "NASS EL GHIWANE ainsi & Maalam Anas Lekhssasi",
+          "url": "https://events.ma/concerts-festivals/jason-derulo-04-12-26",
+          "title": "Jason Derulo · The Last Dance Tour",
           "reasons": [
-            "Moroccan location needs verification",
             "Poster needs verification"
           ],
-          "evidence": "![](https://events.ma/assets/imgs/headers/header-bg.jpg)\n\nConcerts & Festivals\n\n# NASS EL GHIWANE ainsi & Maalam Anas Lekhssasi\n\n### Share\n\n## About\n\n🚨🚨Rendez-vous le 04 Décembre 2026 pour un spectacle Nostalgie avec le groupe mythique NASS EL GHIWANE ainsi que le Maalam Anas Lekhssasi\n\nسفر عبر الزمن مع الفرقة الأسطورية لناس الغيوان ونغمات كناوية مع المعلم الموهوب أنس لخصاصي.\n\nsoirée de rêve avec un duo au-delà de l’imagination.\n\nDans une ambiance festive et des chants vibrants, venez vivire en famille, entre amis des moment de rêves à Zenith Center à 20h00\n\n🍵Thé, eau et café inclus\n\n- Interface friendly\n- Payment secure\n- Wide variety of events\n- Customer support responsive"
+          "evidence": "![](https://events.ma/assets/imgs/headers/header-bg.jpg)\n\nConcerts & Festivals\n\n# Jason Derulo · The Last Dance Tour\n\n### Partager\n\n## À propos\n\n### Jason Derulo · The Last Dance Tour : un rendez-vous exceptionnel avec le public marocain à Rabat\n\nLe vendredi 4 décembre 2026, la star internationale Jason Derulo pose ses valises au Maroc avec The Last Dance Tour, pour une soirée unique sur la scène du Théâtre Royal de Rabat, l'un des emblèmes culturels et architecturaux les plus prestigieux du Royaume.\n\nCe concert s'annonce comme l'un des événements musicaux les plus attendus de la fin d'année : un show à l'américaine, porté par l'énergie, la danse et la performance scénique qui ont fait la réputation de l'artiste sur toutes les grandes scènes du monde.\n\nAuteur de tubes planétaires comme « Whatcha Say », « Talk Dirty », « Want to Want Me », « Wiggle » ou « Savage Love », Jason Derulo cumule des milliards d'écoutes et compte parmi les artistes les plus suivis au monde sur les réseaux sociaux.\n\nChanteur, danseur et showman hors pair, il promet au public marocain une expérience intense, festive et spectaculaire, dans un lieu d'exception à la hauteur de l'événement.\n\n### Informations imp"
         }
       ]
     }
