@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "syncedAt": "2026-12-02T04:54:47.409Z",
+  "syncedAt": "2026-12-03T09:21:40.866Z",
   "sources": [
     {
       "id": "iticket",
-      "checkedAt": "2026-12-02T04:54:47.409Z",
+      "checkedAt": "2026-12-03T09:21:40.866Z",
       "error": null,
       "items": [
         {
@@ -18,7 +18,7 @@
           "sources": [
             "iticket"
           ],
-          "observedAt": "2026-12-02T04:54:47.409Z"
+          "observedAt": "2026-12-03T09:21:40.866Z"
         },
         {
           "id": "iticket-https://iticket.ma/events/concerts/soiree-aissawa-avec-yassine-eljamai",
@@ -31,7 +31,7 @@
           "sources": [
             "iticket"
           ],
-          "observedAt": "2026-12-02T04:54:47.409Z"
+          "observedAt": "2026-12-03T09:21:40.866Z"
         },
         {
           "id": "iticket-https://iticket.ma/events/concerts/tiakola-en-concert-a-casablanca",
@@ -44,7 +44,7 @@
           "sources": [
             "iticket"
           ],
-          "observedAt": "2026-12-02T04:54:47.409Z"
+          "observedAt": "2026-12-03T09:21:40.866Z"
         },
         {
           "id": "iticket-https://iticket.ma/events/concerts/stormy-desperado-casablanca-11-12",
@@ -57,7 +57,7 @@
           "sources": [
             "iticket"
           ],
-          "observedAt": "2026-12-02T04:54:47.409Z"
+          "observedAt": "2026-12-03T09:21:40.866Z"
         },
         {
           "id": "iticket-https://iticket.ma/events/concerts/rnboi-and-elgrandetoto-en-concert-a-rabat",
@@ -70,7 +70,7 @@
           "sources": [
             "iticket"
           ],
-          "observedAt": "2026-12-02T04:54:47.409Z"
+          "observedAt": "2026-12-03T09:21:40.866Z"
         },
         {
           "id": "iticket-https://iticket.ma/events/sport/morocco-football-scouting-rabat-dec-2026",
@@ -83,7 +83,7 @@
           "sources": [
             "iticket"
           ],
-          "observedAt": "2026-12-02T04:54:47.409Z"
+          "observedAt": "2026-12-03T09:21:40.866Z"
         }
       ],
       "drafts": [
@@ -100,7 +100,7 @@
     },
     {
       "id": "ticket",
-      "checkedAt": "2026-12-02T04:54:47.409Z",
+      "checkedAt": "2026-12-03T09:21:40.866Z",
       "error": null,
       "items": [],
       "drafts": [
@@ -115,24 +115,34 @@
           "evidence": "**UN GRAND CONCERT DE MUSIQUE CLASSIQUE AVEC : LE CARDELLINO STREICHQUARTETT D’ALLEMANGE ET KIMBALL GALLAGHER AU PIANO**\n\n**A l’occasion du 70ème Anniversaire des relations diplomatiques entre l’Allemagne et le Royaume du Maroc, L'Association\"AnouArts\" en partenariat avec l’Association \"88 INTERNATIONAL\", l’Institut Marocain des Relations Internationales \"IMRI\" et le Complexe Culturel Zefzaf du Maârif organisent , le Mecredi 07 Octobre 2026 à 19h00, un grand concert de Musique Classique avec: Le Cardellino Streichquartett d’Allemange Et KIMBALL GALLAGHER au PIANO**\n\n**CARDELLINO STREICHQUARTETT**\n\nFondé par quatre musiciens des plus grandes formations orchestrales allemandes, le « Cardellino Streichquartett » reunit les violonistes Johannes Krause et Clemens Ratajczak, l'altiste Juan Urena Hevia et le violoncelliste Emanuel Matz. Le concert inclut aussi deux clubs de musique de Morocco 88 ainsi que la chorale de Morocco88 et le clarinettiste Adil Loissame, toute en collaboration avec le quatuor à cordes.\n\n**KIMBALL GALLAGHER - PIANO**\n\nKimball Gallagher est pianiste de concert, compositeur et fondateur de 88 International, une ONG américaine qui utilise la musique comme outil d'aut"
         },
         {
-          "url": "https://www.ticket.ma/ticket/concerts/4177/les-quatre-saisons-dantonio-vivaldi-juin-2026",
-          "title": "Les Quatre Saisons d’Antonio Vivaldi - Rabat",
+          "url": "https://www.ticket.ma/ticket/concerts/4361/amal-mazzika-orchestra-balcon-2026",
+          "title": "Amal & Mazzika Orchestra - Balcon - Rabat",
           "reasons": [
             "Event heading needs verification",
             "Missing or conflicting event date",
             "Poster needs verification"
           ],
-          "evidence": "**Première partie**\n\nLes célèbres Quatre Saisons prennent vie dans l’acoustique majestueuse de la Cathédrale Saint-Pierre de Rabat.\n\nQuatre concertos, quatre saisons, quatre univers sonores : du chant des oiseaux du printemps aux paysages glacés de l’hiver, Antonio Vivaldi nous entraîne dans un voyage musical vibrant et intemporel.\n\n**Deuxième partie — Quand le baroque rencontre l’Orient**\n\nLes œuvres de Vivaldi se réinventent à travers un dialogue inédit entre les instruments classiques et les sonorités orientales.\n\nAvec : Oud Qanun Nay Tar Une rencontre musicale entre la richesse du baroque italien et l’âme des musiques orientales.\n\nL’Ensemble à Cordes de Rabat interprète Les Quatre Saisons dans un concert exceptionnel où la musique baroque dialogue avec les traditions orientales, au cœur de la ville de Rabat.\n\nJeudi 3 Décembre 2026\n\nÉglise Notre-Dame-de-Lourdes- Casablanca\n\nÀ partir de 100 MAD\n\nComplexe Mohamed V- Casablanca\n\nÀ partir de 400 MAD\n\nVendredi 4 Décembre 2026\n\nSalle Bahnini- Rabat\n\nCathédrale Saint Pierre- Rabat\n\nSamedi 5 Décembre 2026\n\nMaison de La Culture Fkih Lamnnouni- Meknes\n\nÀ partir de 200 MAD\n\nVendredi 11 Décembre 2026\n\nComplexe sportif Mohamed V- Casablanca\n"
+          "evidence": "Un archet, une baguette, un orchestre tout entier qui respire au rythme d’une seule femme.\n\nAvec Mazzika Orchestra, Amal — cheffe d’orchestre et violoniste — rend hommage aux icônes intemporelles de la musique arabe, ces chansons qui ont traversé le temps et marqué des générations. Un moment de grâce et de nostalgie, où les arrangements orchestraux subliment des œuvres qui continuent de faire vibrer le public à travers le monde arabe et au-delà.\n\nUne expérience musicale hors du commun, où chaque note résonne comme un souvenir, où l’émotion prend le dessus, pour une soirée gravée dans les mémoires.\n\nJeudi 3 Décembre 2026\n\nÉglise Notre-Dame-de-Lourdes- Casablanca\n\nÀ partir de 100 MAD\n\nComplexe Mohamed V- Casablanca\n\nÀ partir de 400 MAD\n\nVendredi 4 Décembre 2026\n\nSalle Bahnini- Rabat\n\nCathédrale Saint Pierre- Rabat\n\nSamedi 5 Décembre 2026\n\nMaison de La Culture Fkih Lamnnouni- Meknes\n\nÀ partir de 200 MAD\n\nDimanche 6 Décembre 2026\n\nStudio des arts vivants- Casablanca\n\nÀ partir de 450 MAD\n\nVendredi 11 Décembre 2026\n\nComplexe sportif Mohamed V- Casablanca\n\nÀ partir de 250 MAD\n\nSamedi 12 Décembre 2026\n\nThéâtre National Mohammed V- Rabat\n\nDimanche 13 Décembre 2026\n\nSofitel Rabat- Rabat\n\nÀ p"
         },
         {
-          "url": "https://www.ticket.ma/ticket/concerts/4453/stormy-desperado-casablanca-2026",
-          "title": "STORMY - DESPERADO - CASABLANCA",
+          "url": "https://www.ticket.ma/ticket/concerts/3741/contemporary-flamenco-du-18-au-19-juillet-2025-tanger",
+          "title": "CONTEMPORARY FLAMENCO - Tanger",
           "reasons": [
             "Event heading needs verification",
             "Missing or conflicting event date",
             "Poster needs verification"
           ],
-          "evidence": "Il revient là où tout a commencé. Stormy rentre à la maison pour lancer sa tournée marocaine Desperado, et tout commence à Casablanca.C’est la première date de la tournée, et d’autres villes arrivent bientôt. Casablanca a droit à la soirée d’ouverture : chaque parole reprise en chœur, chaque basse ressentie en pleine poitrine, toute une génération qui accueille l’un des siens.Au programme : énergie brute, flows tranchants et un public qui attend ce moment depuis longtemps. Soyez là dès le premier soir. Venez avec la team et vivez ce retour. Réservez vos places dès maintenant Prochaines étapes : bientôt dévoilées. Restez connectés.\n\nJeudi 3 Décembre 2026\n\nÉglise Notre-Dame-de-Lourdes- Casablanca\n\nÀ partir de 100 MAD\n\nComplexe Mohamed V- Casablanca\n\nÀ partir de 400 MAD\n\nVendredi 4 Décembre 2026\n\nSalle Bahnini- Rabat\n\nCathédrale Saint Pierre- Rabat\n\nSamedi 5 Décembre 2026\n\nMaison de La Culture Fkih Lamnnouni- Meknes\n\nÀ partir de 200 MAD\n\nDimanche 6 Décembre 2026\n\nStudio des arts vivants- Casablanca\n\nÀ partir de 450 MAD\n\nVendredi 11 Décembre 2026\n\nComplexe sportif Mohamed V- Casablanca\n\nÀ partir de 250 MAD\n\nSamedi 12 Décembre 2026\n\nThéâtre National Mohammed V- Rabat\n\nDimanche 13 Décemb"
+          "evidence": "**Une Soirée de Flamenco Contemporain**  \nVivez l'évolution vibrante du Flamenco lors d'un concert en plein air unique en son genre à La Ferme Pédagogique de Darna , nichée dans un cadre naturel et paisible.\n\nAvec les performances de :  \nLas Raíces Negras del Flamenco  \nUn puissant voyage sonore explorant la fusion entre les rythmes ancestraux Gnawa et les structures complexes du Flamenco.  \nAvec : Tony Romero & Maâlem Khalid Ben Fadma\n\nSynergies  \nUne performance captivante qui retrace les racines du Flamenco à travers les traditions andalouses, arabes et séfarades, en les mêlant à la liberté expressive du jazz.  \nAvec : José El Marqués, Marina Alba & Antonio Campos\n\n**An Evening of Contemporary Flamenco**  \nExperience the vibrant evolution of Flamenco in a one-of-a-kind open-air concert at *La Ferme Pédagogique de Darna*, nestled in a serene natural setting.\n\nPerformances By:  \n*Las Raíces Negras del Flamenco*  \nA powerful sonic journey that delves into the fusion of ancestral Gnawa rhythms and the intricate structures of Flamenco.  \nWith: Tony Romero & Maalem Khalid Ben Fadma\n\n*Sinergias*  \nA captivating performance that traces Flamenco’s roots through Andalusian, Arab, and Seph"
+        },
+        {
+          "url": "https://www.ticket.ma/ticket/underground/3895/the-eminem-experience-janvier-2026",
+          "title": "THE EMINEM EXPERIENCE BY MICHAEL MATHERS - Casablanca",
+          "reasons": [
+            "Event heading needs verification",
+            "Missing or conflicting event date",
+            "Poster needs verification"
+          ],
+          "evidence": "Plongez dans THE EMINEM EXPERIENCE BY MICHAEL MATHERS, un show hommage exceptionnel qui recrée avec intensité l’univers, l’énergie et les plus grands moments de la légende du rap mondial.\n\n​Sur scène, Michael Mathers délivre une performance explosive, fidèle et habitée, retraçant les titres emblématiques qui ont marqué toute une génération : de Lose Yourself à Without Me, en passant par les incontournables The Real Slim Shady, Stan, Mockingbird et bien d’autres.\n\n​Entre puissance scénique, flow incisif et ambiance survoltée, ce spectacle vous transporte au plus près de l’héritage d’Eminem, dans une expérience immersive qui fait vibrer autant les fans de la première heure que le nouveau public.\n\n​Vivez une soirée unique, authentique et chargée d’émotion, où chaque son résonne comme un hommage vibrant à l’un des artistes les plus influents de l’histoire du rap.\n\n​Préparez-vous : l’esprit Shady monte sur scène… et il est plus vivant que jamais.\n\nJeudi 3 Décembre 2026\n\nCentre Culturel Ahmed Boukmakh- Tanger\n\nÀ partir de 300 MAD\n\nVendredi 8 Janvier 2027\n\nPalais des Festivals et des Congrès- Marrakech\n\nSamedi 9 Janvier 2027\n\nThéâtre National Mohammed V- Rabat\n\nInscrivez-vous à la newslet"
         },
         {
           "url": "https://www.ticket.ma/ticket/concerts/4258/tif-noah-juillet-2026",
@@ -148,21 +158,10 @@
     },
     {
       "id": "webook",
-      "checkedAt": "2026-12-02T04:54:47.409Z",
+      "checkedAt": "2026-12-03T09:21:40.866Z",
       "error": null,
       "items": [],
       "drafts": [
-        {
-          "url": "https://webook.com/en/ma/cas/music-events/events/tiakola-casa-26",
-          "title": "Tiakola Casablanca Official Tickets | Book Now",
-          "reasons": [
-            "Event heading needs verification",
-            "Missing or conflicting event date",
-            "Moroccan location needs verification",
-            "Poster needs verification"
-          ],
-          "evidence": "&lt;iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-KHVBC25L\"&gt;&lt;/iframe&gt; &lt;iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-NTRB2V4R\"&gt;&lt;/iframe&gt;"
-        },
         {
           "url": "https://webook.com/ma/rab/music-events/events/tiesto-24jun",
           "title": "TIESTO",
@@ -175,18 +174,6 @@
           "evidence": "&lt;iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-KHVBC25L\"&gt;&lt;/iframe&gt; &lt;iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-NTRB2V4R\"&gt;&lt;/iframe&gt;"
         },
         {
-          "url": "https://webook.com/ma/local/music-events/events/gims-moroc",
-          "title": "GIMS Le Dernier Tour Concert in Casablanca",
-          "reasons": [
-            "Page content unavailable",
-            "Event heading needs verification",
-            "Missing or conflicting event date",
-            "Moroccan location needs verification",
-            "Poster needs verification"
-          ],
-          "evidence": "25 January, Time of event: 9:00pm. From. $ 29.95. Event ended. Contact us for help. Venue. Mohamed V Sports Complex. Casablanca , Morocco. About the event."
-        },
-        {
           "url": "https://webook.com/ma/cas/sports-event/events/caf-u17-m25-matches-9875475",
           "title": "M25 QF1 Morocco vs South Africa - 1/4 Final",
           "reasons": [
@@ -196,28 +183,36 @@
             "Moroccan location needs verification",
             "Poster needs verification"
           ],
-          "evidence": "M25 QF1 Morocco vs South Africa - 1/4 Final. Thu 10 Apr - 10:00 PM. From. $ 1. Book tickets. Contact us for help. Venue. Bashir - Mohammedia - Morocco."
+          "evidence": "Morocco vs South Africa - 1/4 Final. 2026/2027 Event. December 2027 to 21 January 2028. Stay tuned! Fun things are happening! Stay tuned!"
         },
         {
-          "url": "https://webook.com/ma/cas/sports-event/events/caf-u17-m31-matches-9538527",
-          "title": "M31 Morocco vs Côte d'Ivoire 1/2 Final",
+          "url": "https://webook.com/ma/local/music-events/events/gims-moroc",
+          "title": "GIMS Le Dernier Tour Concert in Casablanca",
           "reasons": [
-            "Page content unavailable",
             "Event heading needs verification",
             "Missing or conflicting event date",
             "Moroccan location needs verification",
             "Poster needs verification"
           ],
-          "evidence": "M31 Morocco vs Côte d'Ivoire 1/2 Final. Tue 15 Apr - 10:00 PM. From. $ 1. Book tickets. Contact us for help. Venue. Bashir - Mohammedia - Morocco."
+          "evidence": "&lt;iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-KHVBC25L\"&gt;&lt;/iframe&gt; &lt;iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-NTRB2V4R\"&gt;&lt;/iframe&gt;"
         }
       ]
     },
     {
       "id": "eventsma",
-      "checkedAt": "2026-12-02T04:54:47.409Z",
+      "checkedAt": "2026-12-03T09:21:40.866Z",
       "error": null,
       "items": [],
       "drafts": [
+        {
+          "url": "https://events.ma/concerts-festivals/nass-el-ghiwane-anas-lekhssasi",
+          "title": "NASS EL GHIWANE ainsi & Maalam Anas Lekhssasi",
+          "reasons": [
+            "Moroccan location needs verification",
+            "Poster needs verification"
+          ],
+          "evidence": "![](https://events.ma/assets/imgs/headers/header-bg.jpg)\n\nConcerts & Festivals\n\n# NASS EL GHIWANE ainsi & Maalam Anas Lekhssasi\n\n### Share\n\n## About\n\n🚨🚨Rendez-vous le 04 Décembre 2026 pour un spectacle Nostalgie avec le groupe mythique NASS EL GHIWANE ainsi que le Maalam Anas Lekhssasi\n\nسفر عبر الزمن مع الفرقة الأسطورية لناس الغيوان ونغمات كناوية مع المعلم الموهوب أنس لخصاصي.\n\nsoirée de rêve avec un duo au-delà de l’imagination.\n\nDans une ambiance festive et des chants vibrants, venez vivire en famille, entre amis des moment de rêves à Zenith Center à 20h00\n\n🍵Thé, eau et café inclus\n\n- Interface friendly\n- Payment secure\n- Wide variety of events\n- Customer support responsive"
+        },
         {
           "url": "https://events.ma/concerts-festivals/snow-white-on-ice-05-12-26-15h-2",
           "title": "PETER PAN ON ICE – THE ICE SHOW",
