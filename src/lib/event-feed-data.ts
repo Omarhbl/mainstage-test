@@ -157,7 +157,7 @@ export function parseTicketSnapshot(payload: unknown, now = new Date()): { items
   if (feed?.source !== "ticket" || !Array.isArray(feed.items) || !Number.isFinite(age) || age < -300000 || age > 24 * 60 * 60 * 1000) throw new Error("Scheduled Ticket.ma feed is unavailable or stale.");
   const items = feed.items.flatMap((row) => {
     if (!row || discoverySourceUrl(row.href)?.source !== "ticket" || !CITIES.some((city) => normalize(city) === normalize(row.city ?? ""))) return [];
-    const item = makeEvent({ organizer: row.organizer ?? row.organizers ?? row.organization ?? row.promoter ?? row.producer, id: row.id, title: row.title, image: row.image, date: row.releaseDate, href: row.href, venue: row.venue, city: row.city }, "ticket", now);
+    const item = makeEvent({ organizer: row.organizer, id: row.id, title: row.title, image: row.image, date: row.releaseDate, href: row.href, venue: row.venue, city: row.city }, "ticket", now);
     return item ? [{ ...item, id: row.id, imageFit: "contain" as const }] : [];
   });
   return { items: mergeTicketEvents(items), syncedAt: feed.syncedAt! };
@@ -262,7 +262,7 @@ export function parseIticketSnapshot(payload: unknown, now = new Date()): { item
   const age = now.getTime() - Date.parse(feed?.syncedAt ?? '');
   if (feed?.source !== 'iticket' || !Array.isArray(feed.items) || !Number.isFinite(age) || age < -300000 || age > 24 * 60 * 60 * 1000) throw new Error('Scheduled iTicket feed is unavailable or stale.');
   const items = feed.items.flatMap((row) => {
-    const item = makeEvent({ organizer: row.organizer ?? row.organizers ?? row.organization ?? row.promoter ?? row.producer, id: row.id, title: row.title, image: row.image, date: row.releaseDate, href: row.href, venue: row.venue, city: row.city }, 'iticket', now);
+    const item = makeEvent({ organizer: row.organizer, id: row.id, title: row.title, image: row.image, date: row.releaseDate, href: row.href, venue: row.venue, city: row.city }, 'iticket', now);
     if (!item || !new URL(item.href!).hostname.match(/^(www\.)?iticket\.ma$/)) return [];
     return [{ ...item, id: row.id }];
   });
