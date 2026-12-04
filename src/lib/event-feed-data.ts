@@ -8,7 +8,7 @@ export const EVENT_SOURCES = [
   { id: "eventsma", name: "Events.ma", url: "https://www.events.ma/chercher-evenements" },
 ] as const;
 export type EventSourceId = (typeof EVENT_SOURCES)[number]["id"];
-export type TicketEvent = UpcomingItem & { venue: string; city: string; sources: string[]; observedAt?: string; imageFit?: "contain" };
+export type TicketEvent = UpcomingItem & { venue: string; city: string; sources: string[]; observedAt?: string; organizer?: string; imageFit?: "contain" };
 export type EventSourceState = { id: EventSourceId; name: string; items: TicketEvent[]; checkedAt: string; syncedAt: string | null; error: string | null; method?: "direct" | "search" | "browser" };
 export type EventFeed = { items: TicketEvent[]; sources: EventSourceState[]; checkedAt: string; error: string | null };
 const normalize = (value: string) => value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
@@ -40,14 +40,24 @@ function safeUrl(value: unknown, base?: string, image = false) {
     return ["guichet.com", "www.guichet.com", "iticket.ma", "www.iticket.ma", "ticket.ma", "www.ticket.ma", "webook.com", "www.webook.com", "events.ma", "www.events.ma"].includes(url.hostname) ? url.href : "";
   } catch { return ""; }
 }
-function makeEvent(input: { id: unknown; title: unknown; image: unknown; date: unknown; href: unknown; venue?: unknown; city?: unknown }, source: EventSourceId, now: Date): TicketEvent | null {
+function eventOrganizerName(value: unknown): string {
+  if (typeof value === "string") return value.trim().slice(0, 500);
+  if (Array.isArray(value)) return value.slice(0, 10).map(eventOrganizerName).filter(Boolean).join(" ").slice(0, 500);
+  if (value && typeof value === "object") {
+    const record = value as Record<string, unknown>;
+    return typeof record.name === "string" ? record.name.trim().slice(0, 500) : "";
+  }
+  return "";
+}
+function makeEvent(input: { id: unknown; title: unknown; image: unknown; date: unknown; href: unknown; venue?: unknown; city?: unknown; organizer?: unknown }, source: EventSourceId, now: Date): TicketEvent | null {
   const title = typeof input.title === "string" ? input.title.trim() : "";
   const releaseDate = localDate(input.date);
   const image = safeUrl(input.image, undefined, true), href = safeUrl(input.href);
   const venue = typeof input.venue === "string" ? input.venue.trim() : "";
   const city = typeof input.city === "string" ? input.city.trim() : CITIES.find((city) => normalize(venue).includes(normalize(city))) ?? "";
   if (!title || !releaseDate || releaseDate < eventToday(now) || !image || !href) return null;
-  return { id: `${source}-${input.id}`, title, releaseDate, image, href, venue, city, sources: [source] };
+  const organizer = eventOrganizerName(input.organizer);
+  return { id: `${source}-${input.id}`, title, releaseDate, image, href, venue, city, ...(organizer ? { organizer } : {}), sources: [source] };
 }
 // Decode only JSON data embedded in the public page; never execute remote scripts.
 function readJson(text: string, start: number): unknown {
@@ -80,7 +90,7 @@ export function parseGuichetEvents(html: string, now = new Date()): TicketEvent[
       if (row.available === false || !String(row.reference ?? "").startsWith("MAEV")) return;
       const city = (row.city as { name?: string }).name ?? "";
       if (!CITIES.some((entry) => normalize(entry) === normalize(city))) return;
-      const item = makeEvent({ id: row.id, title: row.title, image: row.cover, date: row.startAt, href: normalizeGuichetEventUrl(`https://guichet.com/ma-fr/${row.slug}`), city, venue: (row.place as { name?: string }).name }, "guichet", now);
+      const item = makeEvent({ organizer: row.organizer ?? row.organizers ?? row.organization ?? row.promoter ?? row.producer, id: row.id, title: row.title, image: row.cover, date: row.startAt, href: normalizeGuichetEventUrl(`https://guichet.com/ma-fr/${row.slug}`), city, venue: (row.place as { name?: string }).name }, "guichet", now);
       if (item) items.push(item);
     });
   }
@@ -104,7 +114,7 @@ export function parseIticketEvents(html: string, now = new Date()): TicketEvent[
     const row = resolve(index) as Record<string, unknown>;
     if (row.public_state !== 1 || row.hide_dates) continue;
     const venues = row.venues as { name?: string }[] | null;
-    const item = makeEvent({ id: row.id, title: row.name, image: row.square_card_url || row.slide_url, date: row.event_starts_at, href: `https://iticket.ma/events/${row.category_slug}/${row.slug}`, venue: venues?.[0]?.name }, "iticket", now);
+    const item = makeEvent({ organizer: row.organizer ?? row.organizers ?? row.organization ?? row.promoter ?? row.producer, id: row.id, title: row.name, image: row.square_card_url || row.slide_url, date: row.event_starts_at, href: `https://iticket.ma/events/${row.category_slug}/${row.slug}`, venue: venues?.[0]?.name }, "iticket", now);
     if (item) {
       const previous = items.find((entry) => entry.id === item.id);
       if (previous && row.square_card_url) previous.image = item.image;
@@ -121,7 +131,7 @@ export function parseTicketEvents(payload: unknown, now = new Date()): TicketEve
     if (!row || row.cancelled || row.postponed || row.soldout) return [];
     const city = String(row.city ?? ""); if (!CITIES.some((entry) => normalize(entry) === normalize(city))) return [];
     const slug = String(row.deeplink ?? "").split("/")[3]; if (!slug || !row.category_alias) return [];
-    const item = makeEvent({ id: row.id, title: row.title, image: row.image, date: row.event_start_date, href: `https://www.ticket.ma/ticket/${row.category_alias}/${row.id}/${slug}`, venue: row.theater_location, city }, "ticket", now);
+    const item = makeEvent({ organizer: row.organizer ?? row.organizers ?? row.organization ?? row.promoter ?? row.producer, id: row.id, title: row.title, image: row.image, date: row.event_start_date, href: `https://www.ticket.ma/ticket/${row.category_alias}/${row.id}/${slug}`, venue: row.theater_location, city }, "ticket", now);
     return item ? [item] : [];
   }));
 }
@@ -147,7 +157,7 @@ export function parseTicketSnapshot(payload: unknown, now = new Date()): { items
   if (feed?.source !== "ticket" || !Array.isArray(feed.items) || !Number.isFinite(age) || age < -300000 || age > 24 * 60 * 60 * 1000) throw new Error("Scheduled Ticket.ma feed is unavailable or stale.");
   const items = feed.items.flatMap((row) => {
     if (!row || discoverySourceUrl(row.href)?.source !== "ticket" || !CITIES.some((city) => normalize(city) === normalize(row.city ?? ""))) return [];
-    const item = makeEvent({ id: row.id, title: row.title, image: row.image, date: row.releaseDate, href: row.href, venue: row.venue, city: row.city }, "ticket", now);
+    const item = makeEvent({ organizer: row.organizer ?? row.organizers ?? row.organization ?? row.promoter ?? row.producer, id: row.id, title: row.title, image: row.image, date: row.releaseDate, href: row.href, venue: row.venue, city: row.city }, "ticket", now);
     return item ? [{ ...item, id: row.id, imageFit: "contain" as const }] : [];
   });
   return { items: mergeTicketEvents(items), syncedAt: feed.syncedAt! };
@@ -165,7 +175,7 @@ export function parseStructuredEvents(html: string, source: "webook" | "eventsma
       const countryName = typeof country === "string" ? country : country?.name;
       if (!countryName || !["ma", "maroc", "morocco"].includes(normalize(countryName))) return;
       const image = Array.isArray(row.image) ? row.image[0] : row.image;
-      const item = makeEvent({ id: row.url, title: row.name, image, date: row.startDate, href: row.url, venue: location?.name, city: location?.address?.addressLocality }, source, now);
+      const item = makeEvent({ organizer: row.organizer ?? row.organizers ?? row.organization ?? row.promoter ?? row.producer, id: row.url, title: row.name, image, date: row.startDate, href: row.url, venue: location?.name, city: location?.address?.addressLocality }, source, now);
       if (item) items.push(item);
     });
   }
@@ -173,9 +183,22 @@ export function parseStructuredEvents(html: string, source: "webook" | "eventsma
   return mergeTicketEvents(items);
 }
 // Editorial exclusions apply to every source, cached result and manual listing.
-// Keep dates scoped to the editions removed by the editorial team.
+// OEG productions are excluded permanently; older individual removals stay date-scoped.
 export function isExcludedEvent(item: TicketEvent): boolean {
   const title = normalize(item.title);
+  const organizer = normalize(eventOrganizerName(item.organizer));
+  const labels = `${organizer} ${title} ${normalize(item.href ?? "")}`;
+  if (/\b(?:oeg|original entertainment group)\b/.test(labels)) return true;
+  // Confirmed OEG productions identified by the editorial team. Provider caches
+  // often omit organizer metadata, so hide these across spelling/date variants.
+  if (/\b(?:snow white|blanche neige)\b/.test(title) && /\b(?:on ice|sur glace)\b/.test(title)) return true;
+  if (/\bjason derulo\b/.test(title) && item.releaseDate === "2026-12-04") return true;
+  // Additional productions confirmed on https://originalegroup.com/agenda/.
+  const rabat = !item.city || /\brabat\b/.test(normalize(`${item.city} ${item.venue} ${item.title}`));
+  if (rabat && ((item.releaseDate === "2026-12-05" && /\bnoetic\b/.test(title))
+    || (item.releaseDate === "2026-12-18" && /\blondon community gospel choir\b/.test(title))
+    || (item.releaseDate === "2026-12-19" && /\bnassif ze[yi]toun\b/.test(title))
+    || (item.releaseDate === "2027-05-27" && /\bcharlotte cardin\b/.test(title)))) return true;
   if (/\bpeter pan (on ice|sur glace)\b/.test(title) && item.releaseDate >= "2026-11-26" && item.releaseDate <= "2026-11-29") return true;
   if (/\bla belle et la bete\b/.test(title) && item.releaseDate === "2026-11-22" && /casablanca/.test(normalize(`${item.city} ${item.title}`))) return true;
   if (item.releaseDate === "2026-11-15" && (title === "soiree aisawiya 100 femmes" || title === "une soiree exceptionnelle avec le talentueux chanteur maxime")) return true;
@@ -225,7 +248,7 @@ export function parseIticketCatalogue(payload: unknown, now = new Date()): Ticke
   walk(catalogue.response, (row) => {
     if (!row.event_starts_at || row.public_state !== 1 || row.hide_dates || typeof row.slug !== "string" || typeof row.category_slug !== "string") return;
     const venues = row.venues as { name?: string }[] | undefined;
-    const item = makeEvent({ id: row.id, title: row.name, image: row.square_card_url || row.slide_url, date: row.event_starts_at, href: `https://iticket.ma/events/${row.category_slug}/${row.slug}`, venue: venues?.[0]?.name }, "iticket", now);
+    const item = makeEvent({ organizer: row.organizer ?? row.organizers ?? row.organization ?? row.promoter ?? row.producer, id: row.id, title: row.name, image: row.square_card_url || row.slide_url, date: row.event_starts_at, href: `https://iticket.ma/events/${row.category_slug}/${row.slug}`, venue: venues?.[0]?.name }, "iticket", now);
     if (!item) return;
     const previous = items.find((entry) => entry.id === item.id);
     if (previous && row.square_card_url) previous.image = item.image;
@@ -239,7 +262,7 @@ export function parseIticketSnapshot(payload: unknown, now = new Date()): { item
   const age = now.getTime() - Date.parse(feed?.syncedAt ?? '');
   if (feed?.source !== 'iticket' || !Array.isArray(feed.items) || !Number.isFinite(age) || age < -300000 || age > 24 * 60 * 60 * 1000) throw new Error('Scheduled iTicket feed is unavailable or stale.');
   const items = feed.items.flatMap((row) => {
-    const item = makeEvent({ id: row.id, title: row.title, image: row.image, date: row.releaseDate, href: row.href, venue: row.venue, city: row.city }, 'iticket', now);
+    const item = makeEvent({ organizer: row.organizer ?? row.organizers ?? row.organization ?? row.promoter ?? row.producer, id: row.id, title: row.title, image: row.image, date: row.releaseDate, href: row.href, venue: row.venue, city: row.city }, 'iticket', now);
     if (!item || !new URL(item.href!).hostname.match(/^(www\.)?iticket\.ma$/)) return [];
     return [{ ...item, id: row.id }];
   });

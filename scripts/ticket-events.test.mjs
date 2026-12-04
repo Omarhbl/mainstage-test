@@ -70,3 +70,24 @@ test('Guichet imports and cached links include the required event route once', a
   assert.equal(mergeTicketEvents([cached])[0].href, expected);
   assert.equal(cached.href, old);
 });
+
+
+test('OEG productions stay excluded across dates, providers and cached title variants', () => {
+  const base = {id:'oeg',title:'',releaseDate:'2026-12-04',image:card.image,href:card.href,city:'Rabat',venue:'',sources:['guichet']};
+  const removed = [
+    {title:'Snow White On Ice - 04/12 : 20h00'},
+    {title:'Blanche-Neige sur glace',releaseDate:'2026-12-06'},
+    {title:'JASON DERULO - THE LAST DANCE TOUR - RABAT'},
+    {title:'Jason Derulo en concert',sources:['ticket']},
+    {title:'NOETIC',releaseDate:'2026-12-05'},
+    {title:'London Community Gospel Choir',releaseDate:'2026-12-18'},
+    {title:'Nassif Zeytoun',releaseDate:'2026-12-19'},
+    {title:'Charlotte Cardin Rabat',releaseDate:'2027-05-27'},
+    {title:'Other OEG production'},
+    {title:'Another show',organizer:'OEG'},
+    {title:'New production',organizer:'Original Entertainment Group'},
+    {title:'New show',href:'https://guichet.com/ma-fr/event/oeg/new-show'},
+  ].map((item,i)=>({...base,href:base.href+i,...item}));
+  assert.equal(mergeTicketEvents(removed).length,0);
+  assert.equal(mergeTicketEvents([{...base,title:'Snow White film screening'},{...base,title:'Other concert',organizer:'Independent organiser',href:base.href+'other'}]).length,2);
+});
