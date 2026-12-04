@@ -1,6 +1,16 @@
 export const RADIO_BASE = "https://radio.themainstagent.com";
 export const RADIO_FALLBACK_ART = "https://res.cloudinary.com/docbnheap/image/upload/v1794964769/Mainstage__Glossy_Red_Noir_lv7pcg.png";
 export const RADIO_STREAM = `${RADIO_BASE}/listen/mainstage/radio.mp3`;
+
+export const RADIO_STATIONS = {
+  main: { name: "Mainstage", stream: RADIO_STREAM, metadata: "mainstage_radio", fallback: "mainstage", art: RADIO_FALLBACK_ART, available: true },
+  rap: { name: "RAP 212", stream: `${RADIO_BASE}/listen/rap_212/radio.mp3`, metadata: "rap_212", art: "/images/radio/rap-212.jpg", available: true },
+  korean: { name: "K-ON", stream: `${RADIO_BASE}/listen/k-on/radio.mp3`, metadata: "k-on", art: "/images/radio/k-on.jpg", available: true },
+  afro: { name: "Afroheat", stream: `${RADIO_BASE}/listen/afroheats/radio.mp3`, metadata: "afroheats", art: "", available: false },
+} as const;
+export type RadioStationId = keyof typeof RADIO_STATIONS;
+export function isRadioStation(value: string): value is RadioStationId { return Object.prototype.hasOwnProperty.call(RADIO_STATIONS, value); }
+
 export type RadioSong = { id: string; title: string; artist: string; art: string | null };
 export type RadioSnapshot = { online: boolean; remainingSeconds: number | null; song: RadioSong; next: RadioSong | null; history: RadioSong[] };
 const text = (value: unknown) => typeof value === "string" ? value.replace(/[\u0000-\u001f]/g, "").trim().slice(0, 300) : "";

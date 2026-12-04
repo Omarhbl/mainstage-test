@@ -2,13 +2,13 @@
 
 import { createContext, useCallback, useContext, useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
-import { RADIO_FALLBACK_ART, RADIO_STREAM, type RadioSnapshot } from "@/lib/website-radio";
+import { RADIO_FALLBACK_ART, RADIO_STATIONS, type RadioStationId, type RadioSnapshot } from "@/lib/website-radio";
 import { radioPollDelay, setRadioVolume, toggleRadioMute } from "@/lib/radio-playback";
 import { RadioBar } from "./RadioPlayer";
 
 type Playback = "idle" | "loading" | "playing" | "error";
 type RadioContextValue = {
-  snapshot: RadioSnapshot | null; stale: boolean; playback: Playback; volume: number; muted: boolean;
+  station: RadioStationId; mainSnapshot: RadioSnapshot | null; mainStale: boolean; playStation: (id: RadioStationId) => void; snapshot: RadioSnapshot | null; stale: boolean; playback: Playback; volume: number; muted: boolean;
   toggle: () => void; toggleMute: () => void; changeVolume: (volume: number) => void;
 };
 const RadioContext = createContext<RadioContextValue | null>(null);
@@ -20,6 +20,10 @@ export function useRadio() {
 export default function RadioProvider({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const hidden = /^\/(backoffice|backstage)(\/|$)/.test(pathname) || pathname === "/login" || pathname === "/guestlist";
+  const stationRef = useRef<RadioStationId>("main");
+  const [station, setStation] = useState<RadioStationId>("main");
+  const [mainSnapshot, setMainSnapshot] = useState<RadioSnapshot | null>(null);
+  const [mainStale, setMainStale] = useState(false);
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const intent = useRef(false);
   const attempt = useRef(0);
@@ -36,18 +40,24 @@ export default function RadioProvider({ children }: { children: React.ReactNode 
     if (audio) { audio.pause(); audio.removeAttribute("src"); audio.load(); }
     setPlayback("idle");
   }, []);
-  const toggle = useCallback(() => {
+  const playStation = useCallback((id: RadioStationId) => {
+    if (!RADIO_STATIONS[id].available) return;
     const audio = audioRef.current;
     if (!audio) return;
-    if (intent.current) { stop(); return; }
+    if (id === stationRef.current && intent.current) { stop(); return; }
+    stop();
+    if (id !== stationRef.current) { setSnapshot(null); setStale(false); }
+    stationRef.current = id;
+    setStation(id);
     intent.current = true;
     const currentAttempt = ++attempt.current;
     setPlayback("loading");
-    audio.src = `${RADIO_STREAM}?t=${Date.now()}`;
+    audio.src = `${RADIO_STATIONS[id].stream}?t=${Date.now()}`;
     void audio.play().catch(() => {
       if (intent.current && attempt.current === currentAttempt) { intent.current = false; setPlayback("error"); }
     });
   }, [stop]);
+  const toggle = useCallback(() => playStation(stationRef.current), [playStation]);
   const changeVolume = useCallback((next: number) => {
     const audio = audioRef.current;
     if (!audio) return;
@@ -110,12 +120,12 @@ export default function RadioProvider({ children }: { children: React.ReactNode 
       pending = true;
       let delay = 5000;
       try {
-        const response = await fetch(`/api/radio/now-playing?t=${Date.now()}`, { cache: "no-store", signal: AbortSignal.any([controller.signal, AbortSignal.timeout(10000)]) });
+        const response = await fetch(`/api/radio/now-playing?station=${station}&t=${Date.now()}`, { cache: "no-store", signal: AbortSignal.any([controller.signal, AbortSignal.timeout(10000)]) });
         if (!response.ok) throw new Error("Unavailable");
         const data = await response.json() as RadioSnapshot;
         delay = radioPollDelay(data.remainingSeconds);
-        if (active) { setSnapshot(data); setStale(false); }
-      } catch { if (active) setStale(true); }
+        if (active) { setSnapshot(data); setStale(false); if (station === "main") { setMainSnapshot(data); setMainStale(false); } }
+      } catch { if (active) { setStale(true); if (station === "main") setMainStale(true); } }
       finally {
         pending = false;
         if (active) timer = setTimeout(refresh, delay);
@@ -126,7 +136,24 @@ export default function RadioProvider({ children }: { children: React.ReactNode 
     document.addEventListener("visibilitychange", wake);
     window.addEventListener("online", wake);
     return () => { active = false; controller.abort(); clearTimeout(timer); document.removeEventListener("visibilitychange", wake); window.removeEventListener("online", wake); };
-  }, [hidden]);
+  }, [hidden, station]);
+
+  useEffect(() => {
+    if (hidden || station === "main" || pathname !== "/radio") return;
+    let active = true;
+    const controller = new AbortController();
+    const refresh = async () => {
+      try {
+        const response = await fetch("/api/radio/now-playing?station=main", { cache: "no-store", signal: AbortSignal.any([controller.signal, AbortSignal.timeout(10000)]) });
+        if (!response.ok) throw new Error("Unavailable");
+        const data = await response.json() as RadioSnapshot;
+        if (active) { setMainSnapshot(data); setMainStale(false); }
+      } catch { if (active) setMainStale(true); }
+    };
+    void refresh();
+    const timer = setInterval(() => { if (!document.hidden) void refresh(); }, 10000);
+    return () => { active = false; controller.abort(); clearInterval(timer); };
+  }, [hidden, pathname, station]);
 
   const nextArtwork = snapshot?.next?.art || RADIO_FALLBACK_ART;
   useEffect(() => {
@@ -139,17 +166,17 @@ export default function RadioProvider({ children }: { children: React.ReactNode 
     if (!("mediaSession" in navigator)) return;
     // Device/lock-screen branding is separate from the website's live track display.
     navigator.mediaSession.metadata = new MediaMetadata({
-      title: "Mainstage — On Air",
+      title: station === "main" ? "Mainstage — On Air" : `${RADIO_STATIONS[station].name} — Mainstage`,
       artist: "Your soundtrack, around the clock.",
-      artwork: [{ src: RADIO_FALLBACK_ART, sizes: "1254x1254", type: "image/png" }],
+      artwork: [{ src: new URL(RADIO_STATIONS[station].art || RADIO_FALLBACK_ART, window.location.origin).href, sizes: "any", type: station === "main" ? "image/png" : "image/jpeg" }],
     });
     navigator.mediaSession.playbackState = playback === "playing" ? "playing" : "paused";
     navigator.mediaSession.setActionHandler("play", () => { if (!intent.current) toggle(); });
     navigator.mediaSession.setActionHandler("pause", stop);
     return () => { navigator.mediaSession.setActionHandler("play", null); navigator.mediaSession.setActionHandler("pause", null); };
-  }, [playback, stop, toggle]);
+  }, [playback, station, stop, toggle]);
 
-  return <RadioContext.Provider value={{ snapshot, stale, playback, volume, muted, toggle, toggleMute, changeVolume }}>
+  return <RadioContext.Provider value={{ station, mainSnapshot, mainStale, playStation, snapshot, stale, playback, volume, muted, toggle, toggleMute, changeVolume }}>
     {children}
     {!hidden && <RadioBar />}
   </RadioContext.Provider>;

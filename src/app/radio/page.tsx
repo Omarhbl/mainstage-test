@@ -8,5 +8,5 @@ export const metadata: Metadata = {
   alternates: { canonical: "/radio" },
 };
 export default function RadioPage() {
-  return <><RadioPagePlayer /><SiteFooter /></>;
+  return <><RadioPagePlayer /><SiteFooter compact /></>;
 }

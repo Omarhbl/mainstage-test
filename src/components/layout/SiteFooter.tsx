@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import styles from "./compact-footer.module.css";
 import { useEffect, useState } from "react";
 import type { FormEvent } from "react";
 import {
@@ -10,10 +11,12 @@ import {
 
 type SiteFooterProps = {
   siteSettings?: SiteSettings;
+  compact?: boolean;
 };
 
 export default function SiteFooter({
   siteSettings,
+  compact = false,
 }: SiteFooterProps) {
   const [resolvedSettings, setResolvedSettings] = useState<SiteSettings>(
     siteSettings ?? FALLBACK_SITE_SETTINGS
@@ -99,6 +102,23 @@ export default function SiteFooter({
       setGuestlistState("error");
       setGuestlistMessage("We couldn’t save your email yet. Please try again.");
     }
+  }
+
+  if (compact) {
+    const legalHref = (word: string, fallback: string) => resolvedSettings.legalLinks.find(link => link.label.toLowerCase().includes(word))?.href || fallback;
+    return <footer className={styles.footer} aria-label="Mainstage footer"><div className={styles.inner}>
+      <div className={styles.brand}>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/mainstage-logo.png" alt="Mainstage" width={128} height={32} />
+        <p>{resolvedSettings.copyrightText.replace(/\bAll right reserved\b/gi, "All rights reserved")}</p>
+      </div>
+      <nav className={styles.links} aria-label="Footer links"><Link href="/about">About</Link><Link href="/contact">Contact</Link><Link href={legalHref("privacy", "/privacy-policy")}>Privacy</Link><Link href={legalHref("terms", "/terms-conditions")}>Terms</Link></nav>
+      <div className={styles.socials} aria-label="Social media">
+        {resolvedSettings.instagramUrl && resolvedSettings.instagramUrl !== "#" && <a href={resolvedSettings.instagramUrl} aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a>}
+        {resolvedSettings.youtubeUrl && resolvedSettings.youtubeUrl !== "#" && <a href={resolvedSettings.youtubeUrl} aria-label="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><rect x="3" y="6.5" width="18" height="11" rx="3.2"/><path d="M10 9.6 15.5 12 10 14.4Z" fill="currentColor" stroke="none"/></svg></a>}
+        {resolvedSettings.tiktokUrl && resolvedSettings.tiktokUrl !== "#" && <a href={resolvedSettings.tiktokUrl} aria-label="TikTok"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><path d="M14 4c.5 1.9 1.8 3.7 4 4.5M10 10.4v5.8a3.2 3.2 0 1 1-2.6-3.1M14 4v8.5M14 8.2c1.2.8 2.7 1.3 4 1.3"/></svg></a>}
+      </div>
+    </div></footer>;
   }
 
   return (
