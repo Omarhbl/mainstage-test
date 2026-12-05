@@ -1,38 +1,12 @@
 {
   "version": 1,
-  "syncedAt": "2026-12-04T16:20:46.585Z",
+  "syncedAt": "2026-12-05T16:31:40.029Z",
   "sources": [
     {
       "id": "iticket",
-      "checkedAt": "2026-12-04T16:20:46.585Z",
+      "checkedAt": "2026-12-05T16:31:40.029Z",
       "error": null,
       "items": [
-        {
-          "id": "iticket-https://iticket.ma/events/concerts/hajib-en-concert-a-rabat",
-          "title": "Hajib en Concert à Rabat",
-          "releaseDate": "2026-12-04",
-          "image": "https://cdn.iticket.ma/cdn-cgi/image/width=700,height=700,quality=75,format=webp/event/square_card/m-e9063fcdc6bba66ac19f3d170895ff72.png",
-          "href": "https://iticket.ma/events/concerts/hajib-en-concert-a-rabat",
-          "venue": "",
-          "city": "Rabat",
-          "sources": [
-            "iticket"
-          ],
-          "observedAt": "2026-12-04T16:20:46.585Z"
-        },
-        {
-          "id": "iticket-https://iticket.ma/events/concerts/soiree-aissawa-avec-yassine-eljamai",
-          "title": "Soirée Aïssawa avec Yassine ElJamai",
-          "releaseDate": "2026-12-04",
-          "image": "https://cdn.iticket.ma/cdn-cgi/image/width=700,height=700,quality=75,format=webp/event/square_card/ywTnq8gYBhxp0g3M8udcpr6qKHv0zchT.png",
-          "href": "https://iticket.ma/events/concerts/soiree-aissawa-avec-yassine-eljamai",
-          "venue": "",
-          "city": "Rabat",
-          "sources": [
-            "iticket"
-          ],
-          "observedAt": "2026-12-04T16:20:46.585Z"
-        },
         {
           "id": "iticket-https://iticket.ma/events/concerts/tiakola-en-concert-a-casablanca",
           "title": "TIAKOLA EN CONCERT A CASABLANCA",
@@ -44,7 +18,7 @@
           "sources": [
             "iticket"
           ],
-          "observedAt": "2026-12-04T16:20:46.585Z"
+          "observedAt": "2026-12-05T16:31:40.029Z"
         },
         {
           "id": "iticket-https://iticket.ma/events/concerts/stormy-desperado-casablanca-11-12",
@@ -57,7 +31,7 @@
           "sources": [
             "iticket"
           ],
-          "observedAt": "2026-12-04T16:20:46.585Z"
+          "observedAt": "2026-12-05T16:31:40.029Z"
         },
         {
           "id": "iticket-https://iticket.ma/events/concerts/rnboi-and-elgrandetoto-en-concert-a-rabat",
@@ -70,7 +44,7 @@
           "sources": [
             "iticket"
           ],
-          "observedAt": "2026-12-04T16:20:46.585Z"
+          "observedAt": "2026-12-05T16:31:40.029Z"
         },
         {
           "id": "iticket-https://iticket.ma/events/sport/morocco-football-scouting-rabat-dec-2026",
@@ -83,7 +57,7 @@
           "sources": [
             "iticket"
           ],
-          "observedAt": "2026-12-04T16:20:46.585Z"
+          "observedAt": "2026-12-05T16:31:40.029Z"
         }
       ],
       "drafts": [
@@ -100,7 +74,7 @@
     },
     {
       "id": "ticket",
-      "checkedAt": "2026-12-04T16:20:46.585Z",
+      "checkedAt": "2026-12-05T16:31:40.029Z",
       "error": null,
       "items": [],
       "drafts": [
@@ -115,43 +89,44 @@
           "evidence": "**UN GRAND CONCERT DE MUSIQUE CLASSIQUE AVEC : LE CARDELLINO STREICHQUARTETT D’ALLEMANGE ET KIMBALL GALLAGHER AU PIANO**\n\n**A l’occasion du 70ème Anniversaire des relations diplomatiques entre l’Allemagne et le Royaume du Maroc, L'Association\"AnouArts\" en partenariat avec l’Association \"88 INTERNATIONAL\", l’Institut Marocain des Relations Internationales \"IMRI\" et le Complexe Culturel Zefzaf du Maârif organisent , le Mecredi 07 Octobre 2026 à 19h00, un grand concert de Musique Classique avec: Le Cardellino Streichquartett d’Allemange Et KIMBALL GALLAGHER au PIANO**\n\n**CARDELLINO STREICHQUARTETT**\n\nFondé par quatre musiciens des plus grandes formations orchestrales allemandes, le « Cardellino Streichquartett » reunit les violonistes Johannes Krause et Clemens Ratajczak, l'altiste Juan Urena Hevia et le violoncelliste Emanuel Matz. Le concert inclut aussi deux clubs de musique de Morocco 88 ainsi que la chorale de Morocco88 et le clarinettiste Adil Loissame, toute en collaboration avec le quatuor à cordes.\n\n**KIMBALL GALLAGHER - PIANO**\n\nKimball Gallagher est pianiste de concert, compositeur et fondateur de 88 International, une ONG américaine qui utilise la musique comme outil d'aut"
         },
         {
-          "url": "https://www.ticket.ma/ticket/concerts/3741/contemporary-flamenco-du-18-au-19-juillet-2025-tanger",
-          "title": "CONTEMPORARY FLAMENCO - Tanger",
+          "url": "https://www.ticket.ma/ticket/concerts/4056/le-festival-international-du-caftan-maroc-2026",
+          "title": "Le Festival International du Caftan Maroc - Casablanca",
           "reasons": [
             "Event heading needs verification",
             "Missing or conflicting event date",
             "Poster needs verification"
           ],
-          "evidence": "**Une Soirée de Flamenco Contemporain**  \nVivez l'évolution vibrante du Flamenco lors d'un concert en plein air unique en son genre à La Ferme Pédagogique de Darna , nichée dans un cadre naturel et paisible.\n\nAvec les performances de :  \nLas Raíces Negras del Flamenco  \nUn puissant voyage sonore explorant la fusion entre les rythmes ancestraux Gnawa et les structures complexes du Flamenco.  \nAvec : Tony Romero & Maâlem Khalid Ben Fadma\n\nSynergies  \nUne performance captivante qui retrace les racines du Flamenco à travers les traditions andalouses, arabes et séfarades, en les mêlant à la liberté expressive du jazz.  \nAvec : José El Marqués, Marina Alba & Antonio Campos\n\n**An Evening of Contemporary Flamenco**  \nExperience the vibrant evolution of Flamenco in a one-of-a-kind open-air concert at *La Ferme Pédagogique de Darna*, nestled in a serene natural setting.\n\nPerformances By:  \n*Las Raíces Negras del Flamenco*  \nA powerful sonic journey that delves into the fusion of ancestral Gnawa rhythms and the intricate structures of Flamenco.  \nWith: Tony Romero & Maalem Khalid Ben Fadma\n\n*Sinergias*  \nA captivating performance that traces Flamenco’s roots through Andalusian, Arab, and Seph"
+          "evidence": "Le Festival International du Caftan Maroc revient pour sa 10ème édition, un événement prestigieux célébrant l’élégance et le savoir-faire du caftan marocain. Cette édition exceptionnelle se tiendra le dimanche 26 avril 2026 à partir du 18h30 à l’Hôtel DoubleTree by Hilton Casablanca.\n\nle festival accueillera plusieurs artistes de renom tels que :  \nMohamed Rifai  \nBadr Soultan  \nAdil Echbiy  \nWassima Elmail\n\npour une soirée alliant mode, musique et culture marocaine dans une ambiance festive et élégante.\n\nJeudi 3 Décembre 2026\n\nÉglise Notre-Dame-de-Lourdes- Casablanca\n\nÀ partir de 100 MAD\n\nComplexe Mohamed V- Casablanca\n\nÀ partir de 400 MAD\n\nVendredi 4 Décembre 2026\n\nSalle Bahnini- Rabat\n\nCathédrale Saint Pierre- Rabat\n\nSamedi 5 Décembre 2026\n\nMaison de La Culture Fkih Lamnnouni- Meknes\n\nÀ partir de 200 MAD\n\nDimanche 6 Décembre 2026\n\nStudio des arts vivants- Casablanca\n\nÀ partir de 450 MAD\n\nVendredi 11 Décembre 2026\n\nComplexe sportif Mohamed V- Casablanca\n\nÀ partir de 250 MAD\n\nSamedi 12 Décembre 2026\n\nThéâtre National Mohammed V- Rabat\n\nDimanche 13 Décembre 2026\n\nSofitel Rabat- Rabat\n\nÀ partir de 300 MAD\n\nSamedi 19 Décembre 2026\n\nThéâtre abdessamad kenfaoui- Casablanca\n\nDimanche 20"
         },
         {
-          "url": "https://www.ticket.ma/ticket/underground/3895/the-eminem-experience-janvier-2026",
-          "title": "THE EMINEM EXPERIENCE BY MICHAEL MATHERS - Casablanca",
+          "url": "https://www.ticket.ma/ticket/spectacles/4181/sergio-cortes-michael-jackson-celebration-casablanca-2026",
+          "title": "SERGIO CORTÉS - MICHAEL CELEBRATION - Casablanca",
           "reasons": [
             "Event heading needs verification",
             "Missing or conflicting event date",
             "Poster needs verification"
           ],
-          "evidence": "Plongez dans THE EMINEM EXPERIENCE BY MICHAEL MATHERS, un show hommage exceptionnel qui recrée avec intensité l’univers, l’énergie et les plus grands moments de la légende du rap mondial.\n\n​Sur scène, Michael Mathers délivre une performance explosive, fidèle et habitée, retraçant les titres emblématiques qui ont marqué toute une génération : de Lose Yourself à Without Me, en passant par les incontournables The Real Slim Shady, Stan, Mockingbird et bien d’autres.\n\n​Entre puissance scénique, flow incisif et ambiance survoltée, ce spectacle vous transporte au plus près de l’héritage d’Eminem, dans une expérience immersive qui fait vibrer autant les fans de la première heure que le nouveau public.\n\n​Vivez une soirée unique, authentique et chargée d’émotion, où chaque son résonne comme un hommage vibrant à l’un des artistes les plus influents de l’histoire du rap.\n\n​Préparez-vous : l’esprit Shady monte sur scène… et il est plus vivant que jamais.\n\nJeudi 3 Décembre 2026\n\nCentre Culturel Ahmed Boukmakh- Tanger\n\nÀ partir de 300 MAD\n\nVendredi 8 Janvier 2027\n\nPalais des Festivals et des Congrès- Marrakech\n\nSamedi 9 Janvier 2027\n\nThéâtre National Mohammed V- Rabat\n\nInscrivez-vous à la newslet"
-        },
-        {
-          "url": "https://www.ticket.ma/ticket/concerts/4513/saint-levant-afandi-world-tour-casalanca-2026",
-          "title": "Saint Levant - Afandi World Tour - Casablanca",
-          "reasons": [
-            "Event heading needs verification",
-            "Missing or conflicting event date",
-            "Poster needs verification"
-          ],
-          "evidence": "Saint Levant débarque à Casablanca. Le 3 décembre 2026, le Complexe Mohamed V vibrera au rythme de l'Afandi World Tour, avec des surprises à venir. Places limitées, ne rate pas ta catégorie.Saint Levant is coming to Casablanca. On December 3, 2026, Complexe Mohamed V lights up for the Afandi World Tour - with surprises on the way.Spots are limited, grab your category now.![SL plan.png](https://ticket-assets.s3.us-east-1.amazonaws.com/categories/1795604361617-ps1e7oow7x.png)\n\nJeudi 3 Décembre 2026\n\nÉglise Notre-Dame-de-Lourdes- Casablanca\n\nÀ partir de 100 MAD\n\nVendredi 4 Décembre 2026\n\nSalle Bahnini- Rabat\n\nCathédrale Saint Pierre- Rabat\n\nSamedi 5 Décembre 2026\n\nMaison de La Culture Fkih Lamnnouni- Meknes\n\nÀ partir de 200 MAD\n\nDimanche 6 Décembre 2026\n\nStudio des arts vivants- Casablanca\n\nÀ partir de 450 MAD\n\nVendredi 11 Décembre 2026\n\nComplexe sportif Mohamed V- Casablanca\n\nÀ partir de 250 MAD\n\nSamedi 12 Décembre 2026\n\nThéâtre National Mohammed V- Rabat\n\nDimanche 13 Décembre 2026\n\nSofitel Rabat- Rabat\n\nÀ partir de 300 MAD\n\nSamedi 19 Décembre 2026\n\nThéâtre abdessamad kenfaoui- Casablanca\n\nDimanche 20 Décembre 2026\n\nSalle de Fête Riad El Asmar- Casablanca\n\nÀ partir de 350 MAD\n\nSalle "
+          "evidence": "**LE PLUS GRAND HOMMAGE AU KING OF POP**\n\nReprésentation Unique et Exceptionnelle au Maroc\n\n« Fermez les yeux… Michael Jackson est de retour. »\n\n**PRÉSENTATION**\n\nLe Roi de la Pop continue de faire rêver des millions de fans à travers le monde.\n\nSergio Cortés est aujourd’hui considéré comme l’un des plus impressionnants interprètes de Michael Jackson. Sa ressemblance physique saisissante, sa voix troublante, son énergie et sa maîtrise parfaite des chorégraphies ont fait de lui une référence internationale auprès des admirateurs du King of Pop.\n\nChoisi dans les années 90 par Michael Jackson lui-même pour plusieurs apparitions et campagnes promotionnelles, Sergio Cortés perpétue depuis plus de vingt ans l’héritage de l’artiste le plus emblématique de l’histoire de la musique.\n\nAprès avoir conquis les plus grandes scènes internationales et fait vibrer des milliers de spectateurs à travers le monde, il arrive enfin au Maroc avec **MICHAEL CELEBRATION**, un spectacle exceptionnel.\n\nPendant près de deux heures, revivez les plus grands succès :  \nBillie Jean, Thriller, Beat It, Smooth Criminal, Black or White, Heal The World, Human Nature, Man In The Mirror, They Don’t Care About Us, et b"
         }
       ]
     },
     {
       "id": "webook",
-      "checkedAt": "2026-12-04T16:20:46.585Z",
+      "checkedAt": "2026-12-05T16:31:40.029Z",
       "error": null,
       "items": [],
       "drafts": [
+        {
+          "url": "https://webook.com/en/ma/rabat/sports-event/events/u17-m12-2jun",
+          "title": "U-17 AFCON Morocco 2026 Semi-Final Official Tickets",
+          "reasons": [
+            "Event heading needs verification",
+            "Missing or conflicting event date",
+            "Moroccan location needs verification",
+            "Poster needs verification"
+          ],
+          "evidence": "&lt;iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-KHVBC25L\"&gt;&lt;/iframe&gt; &lt;iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-NTRB2V4R\"&gt;&lt;/iframe&gt;"
+        },
         {
           "url": "https://webook.com/ma/local/music-events/events/gims-moroc",
           "title": "GIMS Le Dernier Tour Concert in Casablanca",
@@ -178,10 +153,28 @@
     },
     {
       "id": "eventsma",
-      "checkedAt": "2026-12-04T16:20:46.585Z",
+      "checkedAt": "2026-12-05T16:31:40.029Z",
       "error": null,
       "items": [],
       "drafts": [
+        {
+          "url": "https://events.ma/concerts-festivals/snow-white-on-ice-05-12-26-15h-2",
+          "title": "PETER PAN ON ICE – THE ICE SHOW",
+          "reasons": [
+            "Event heading needs verification",
+            "Poster needs verification"
+          ],
+          "evidence": "![](https://s3.eu-north-1.amazonaws.com/events.ma/events/05-2026/1262/266cadb3-61d1-4761-a1ca-4de02235f9ce-1779509971-Gs6Q.webp)\n\nConcerts & Festivals\n\n# SNOW WHITE ON ICE\n\n### Share\n\n## About\n\nPlongez dans l'univers enchanteur de Blanche-Neige, comme vous ne l'avez jamais vu !\n\nDu 2 au 6 décembre 2026, la Patinoire de Rabat s'illumine pour accueillir \"Snow White on Ice », une création grandiose signée par la célèbre troupe internationale The International Ice Stars.\n\nRetrouvez sur la piste glacée la douceur de Blanche-Neige, le charisme du Prince charmant et les mystères de la Reine maléfique dans une adaptation féerique sur glace. Entre prouesses techniques de patinage artistique, costumes étincelants, chorégraphies spectaculaires et décors immersifs, laissez-vous transporter au cœur de cette histoire intemporelle.\n\n📅 Dates : Du 2 au 6 décembre 2026\n\n📍 Lieu : Patinoire de Rabat\n\n👨‍👩‍👧‍👦 Public : Tout public – Un spectacle magique pour petits et grands\n\n💺 Placement : Places numérotées, à choisir sur le plan de salle lors de l'achat\n\n🎟️ Billet : Une personne = un billet, quel que soit l'âge de l'enfant\n\nDATES & HORAIRES DES REPRÉSENTATIONS\n\nMercredi 2 Décembre : 19h00\n\nJeud"
+        },
+        {
+          "url": "https://events.ma/concerts-festivals/eko-23-01-27",
+          "title": "EKO en comédie musicale - Tanger",
+          "reasons": [
+            "Missing or conflicting event date",
+            "Poster needs verification"
+          ],
+          "evidence": "![](https://events.ma/assets/imgs/headers/header-bg.jpg)\n\nConcerts & Festivals\n\n# EKO en comédie musicale - Tanger\n\n### Share\n\n## About\n\nExperience the sensational musical comedy by EKO Artiste featuring over 40 exceptional musicians on stage! Mark your calendar for january 23 at the prestigious Palais des Arts in Tangier for a breathtaking cultural performance directed by maestro Hamza Amazgar and the Intercultural Orchestra of Morocco. Prepare for an evening where humor, music, and artistry blend perfectly. Book your tickets now at events.ma or call 06 20 95 90 00!\n\n- Interface friendly\n- Payment secure\n- Wide variety of events\n- Customer support responsive"
+        },
         {
           "url": "https://events.ma/concerts-festivals/zouhair-bahaoui-18-07-26",
           "title": "Zouhair Bahaoui a Tanger",
