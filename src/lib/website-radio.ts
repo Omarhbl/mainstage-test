@@ -4,7 +4,7 @@ export const RADIO_STREAM = `${RADIO_BASE}/listen/mainstage/radio.mp3`;
 
 export const RADIO_STATIONS = {
   main: { name: "Mainstage", stream: RADIO_STREAM, metadata: "mainstage_radio", fallback: "mainstage", art: RADIO_FALLBACK_ART, available: true },
-  rap: { name: "RAP 212", stream: `${RADIO_BASE}/listen/rap_212/radio.mp3`, metadata: "rap_212", art: "/images/radio/rap-212.jpg", available: true },
+  rap: { name: "RAP 212", stream: `${RADIO_BASE}/listen/rap_212/radio.mp3`, metadata: "rap_212", art: "/images/radio/rap-212-v2.jpg", available: true },
   korean: { name: "K-ON", stream: `${RADIO_BASE}/listen/k-on/radio.mp3`, metadata: "k-on", art: "/images/radio/k-on.jpg", available: true },
   afro: { name: "Afroheat", stream: `${RADIO_BASE}/listen/afroheats/radio.mp3`, metadata: "afroheats", art: "", available: false },
 } as const;
