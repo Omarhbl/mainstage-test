@@ -23,6 +23,9 @@ test('interview status survives published record → body-free listing → sorte
   const rows = [
     { ...base, slug: 'interview', title: 'With interview', body: interviews.composeArticleInterview('<p>Story</p>', { enabled: true, items: [{ question: 'Your sound?', answer: 'My answer.' }] }) },
     { ...base, slug: 'news', title: 'Regular news', body: '<p>This article mentions an interview but has no Q&A.</p>' },
+    { ...base, slug: 'reina-khoury-debut-album-reina-interview', title: 'Reina interview', body: '<p>Original Reina interview.</p>' },
+    { ...base, slug: 'oddity-beyond-the-decks', title: 'Oddity interview', body: '<p>Original Oddity interview.</p>' },
+    { ...base, slug: 'another-interview-news', title: 'News about an interview', body: '<p>Ordinary news.</p>' },
   ];
   const client = { from() { return { select() { return { eq() { return { async order() { return { data: rows, error: null }; } }; } }; } }; } };
   const api = load('src/lib/public-articles.ts', {
@@ -39,6 +42,11 @@ test('interview status survives published record → body-free listing → sorte
   assert.equal(cards.find(card => card.slug === 'interview').hasInterview, true);
   assert.equal(cards.find(card => card.slug === 'news').hasInterview, false);
   assert.equal(articles.getArticleCardsFromRecords(listing)[0].hasInterview, true);
+  for (const slug of ['reina-khoury-debut-album-reina-interview', 'oddity-beyond-the-decks']) {
+    assert.equal(listing.find(article => article.slug === slug).hasInterview, true);
+    assert.equal(cards.find(card => card.slug === slug).hasInterview, true);
+  }
+  assert.equal(cards.find(card => card.slug === 'another-interview-news').hasInterview, false);
 });
 
 test('only interview cards expose the format label, without adding another link', () => {

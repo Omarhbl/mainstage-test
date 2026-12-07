@@ -13,3 +13,7 @@ The server validates the `interview` JSON form field and stores the result atomi
 Questions and answers are escaped as text, not trusted HTML. Empty entries are ignored; partially completed entries or an enabled interview with no completed entries prevent saving. Limits: 100 questions, 2,000 characters per question, 50,000 per answer, and 1,000,000 characters for the JSON field. Ordinary articles do not need this field, and older clients preserve an existing interview if they submit its full body without a separate field.
 
 Tests: `node --test scripts/article-interview.test.mjs scripts/article-drafts.test.mjs scripts/article-seo-settings.test.mjs scripts/security.test.mjs`.
+
+## Earlier interviews
+
+The Reina Khoury debut-album interview (`reina-khoury-debut-album-reina-interview`) and Oddity interview (`oddity-beyond-the-decks`) use the same card label via the explicit legacy list in `src/lib/public-articles.ts`. Their existing article text and formatting are preserved. New interviews are labelled automatically from their structured Q&A section.

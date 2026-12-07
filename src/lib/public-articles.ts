@@ -17,6 +17,12 @@ import {
   getArticleTags,
 } from "@/lib/supabase/server";
 
+// Interviews published before the structured Q&A editor was introduced.
+const LEGACY_INTERVIEW_SLUGS = new Set([
+  "reina-khoury-debut-album-reina-interview",
+  "oddity-beyond-the-decks",
+]);
+
 export
 type BackofficePublicRow = {
   slug: string;
@@ -53,7 +59,7 @@ function toArticleRecord(
     category: row.primary_category,
     categories: row.secondary_categories ?? [],
     tags: articleTags[row.slug] ?? row.tags ?? [],
-    hasInterview: splitArticleInterview(row.body).interview.enabled,
+    hasInterview: LEGACY_INTERVIEW_SLUGS.has(row.slug) || splitArticleInterview(row.body).interview.enabled,
     image: row.image,
     heroImagePositionX: override?.heroImagePositionX,
     heroImagePositionY: override?.heroImagePositionY,
