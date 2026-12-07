@@ -1,5 +1,6 @@
 "use client";
 
+import ArticleInterviewBadge from "@/components/article/ArticleInterviewBadge";
 import ResponsiveImage from "@/components/media/ResponsiveImage";
 import Link from "next/link";
 import type { ArticleRecord } from "@/lib/articles";
@@ -44,7 +45,7 @@ export default function SportPage({ initialArticles }: { initialArticles: Articl
                 href={`/articles/${featureStory.slug}`}
                 className="group block transition-transform duration-300 hover:-translate-y-1"
               >
-                <div className="h-[314px] w-full max-w-[563px] overflow-hidden rounded-[9px] bg-[#e7e1db] shadow-[0_0_0_1px_rgba(0,0,0,0.04)] transition-shadow duration-300 group-hover:shadow-[0_18px_40px_rgba(0,0,0,0.12)]">
+                <div className="relative h-[314px] w-full max-w-[563px] overflow-hidden rounded-[9px] bg-[#e7e1db] shadow-[0_0_0_1px_rgba(0,0,0,0.04)] transition-shadow duration-300 group-hover:shadow-[0_18px_40px_rgba(0,0,0,0.12)]">
                   <ResponsiveImage
                       loading="eager"
                       decoding="async"
@@ -53,6 +54,7 @@ export default function SportPage({ initialArticles }: { initialArticles: Articl
                     className={`h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03] ${featureStory.imageClassName ?? ""}`}
                     style={getArticleImageStyle(featureStory)}
                   />
+                  <ArticleInterviewBadge hasInterview={featureStory.hasInterview} />
                 </div>
               </Link>
 
@@ -80,7 +82,7 @@ export default function SportPage({ initialArticles }: { initialArticles: Articl
                     href={`/articles/${item.slug}`}
                     className="group block transition-transform duration-300 hover:-translate-y-1"
                   >
-                    <div className="h-[191px] w-full overflow-hidden rounded-[8px] bg-[#e7e1db] shadow-[0_0_0_1px_rgba(0,0,0,0.04)] transition-shadow duration-300 group-hover:shadow-[0_16px_32px_rgba(0,0,0,0.1)]">
+                    <div className="relative h-[191px] w-full overflow-hidden rounded-[8px] bg-[#e7e1db] shadow-[0_0_0_1px_rgba(0,0,0,0.04)] transition-shadow duration-300 group-hover:shadow-[0_16px_32px_rgba(0,0,0,0.1)]">
                       <ResponsiveImage
                       loading="lazy"
                       decoding="async"
@@ -89,6 +91,7 @@ export default function SportPage({ initialArticles }: { initialArticles: Articl
                         className={`h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03] ${item.imageClassName ?? ""}`}
                         style={getArticleImageStyle(item)}
                       />
+                      <ArticleInterviewBadge hasInterview={item.hasInterview} />
                     </div>
 
                     <div className="pt-4">

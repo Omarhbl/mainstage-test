@@ -1,5 +1,6 @@
 "use client";
 
+import ArticleInterviewBadge from "@/components/article/ArticleInterviewBadge";
 import ResponsiveImage from "@/components/media/ResponsiveImage";
 import Link from "next/link";
 import { useEffect, useState } from "react";
@@ -154,6 +155,7 @@ const trendingItems = (sortedCards.length ? sortedCards : [])
     summary: article.summary,
     category: article.category,
     categories: article.categories,
+    hasInterview: article.hasInterview,
     image: article.image,
     imageClassName: article.imageClassName,
     imagePositionX: article.imagePositionX,
@@ -201,7 +203,7 @@ const trendingItems = (sortedCards.length ? sortedCards : [])
                 href={`/articles/${item.slug}`}
                 className="block cursor-pointer transition-transform duration-300 hover:-translate-y-1"
               >
-                <div className="h-[300px] w-full overflow-hidden rounded-[9px] bg-[#ece7e2] shadow-[0_0_0_1px_rgba(0,0,0,0.04)] transition-shadow duration-300 group-hover:shadow-[0_18px_40px_rgba(0,0,0,0.12)] sm:h-[340px] md:h-[397px] md:max-w-[321px]">
+                <div className="relative h-[300px] w-full overflow-hidden rounded-[9px] bg-[#ece7e2] shadow-[0_0_0_1px_rgba(0,0,0,0.04)] transition-shadow duration-300 group-hover:shadow-[0_18px_40px_rgba(0,0,0,0.12)] sm:h-[340px] md:h-[397px] md:max-w-[321px]">
                   <ResponsiveImage
                       loading="lazy"
                       decoding="async"
@@ -211,6 +213,7 @@ const trendingItems = (sortedCards.length ? sortedCards : [])
                     className={`h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03] ${item.imageClassName ?? ""}`}
                     style={getHomepageArticleImageStyle(item)}
                   />
+                  <ArticleInterviewBadge hasInterview={item.hasInterview} />
                 </div>
 
                 <div className="pt-5 md:max-w-[321px]">
@@ -254,7 +257,7 @@ const trendingItems = (sortedCards.length ? sortedCards : [])
               href={`/articles/${mustRead.slug}`}
               className="group block cursor-pointer transition-transform duration-300 hover:-translate-y-1"
             >
-              <div className="h-[240px] w-full overflow-hidden rounded-[9px] bg-[#ece7e2] shadow-[0_0_0_1px_rgba(0,0,0,0.04)] transition-shadow duration-300 group-hover:shadow-[0_18px_40px_rgba(0,0,0,0.12)] sm:h-[300px] lg:h-[332px] lg:max-w-[561px]">
+              <div className="relative h-[240px] w-full overflow-hidden rounded-[9px] bg-[#ece7e2] shadow-[0_0_0_1px_rgba(0,0,0,0.04)] transition-shadow duration-300 group-hover:shadow-[0_18px_40px_rgba(0,0,0,0.12)] sm:h-[300px] lg:h-[332px] lg:max-w-[561px]">
                 <ResponsiveImage
                       loading="lazy"
                       decoding="async"
@@ -264,6 +267,7 @@ const trendingItems = (sortedCards.length ? sortedCards : [])
                   className={`h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03] ${mustRead.imageClassName ?? ""}`}
                   style={getArticleImageStyle(mustRead)}
                 />
+                <ArticleInterviewBadge hasInterview={mustRead.hasInterview} />
               </div>
             </Link>
 

@@ -1,3 +1,4 @@
+import ArticleInterviewBadge from "@/components/article/ArticleInterviewBadge";
 import { buildPageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
@@ -45,7 +46,7 @@ export default async function EventsArticlesPage() {
             {eventArticles.map((article) => (
               <article key={article.slug} className="max-w-[321px]">
                 <Link href={`/articles/${article.slug}`} className="block">
-                  <div className="h-[191px] w-full overflow-hidden rounded-[8px] bg-[#e7e1db]">
+                  <div className="relative h-[191px] w-full overflow-hidden rounded-[8px] bg-[#e7e1db]">
                     <img
                       loading="lazy"
                       decoding="async"
@@ -54,6 +55,7 @@ export default async function EventsArticlesPage() {
                       className={`h-full w-full object-cover ${article.imageClassName ?? ""}`}
                       style={getArticleImageStyle(article)}
                     />
+                    <ArticleInterviewBadge hasInterview={article.hasInterview} />
                   </div>
 
                   <div className="pt-4">

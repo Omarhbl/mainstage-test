@@ -10,6 +10,7 @@ import {
   searchArticlesInRecords,
 } from "@/lib/articles";
 import { isRichTextHtml, sanitizeArticleBodyHtml } from "@/lib/article-rich-text";
+import { splitArticleInterview } from "@/lib/article-interview";
 import {
   createSupabaseAdminClient,
   getArticleImageOverrides,
@@ -52,6 +53,7 @@ function toArticleRecord(
     category: row.primary_category,
     categories: row.secondary_categories ?? [],
     tags: articleTags[row.slug] ?? row.tags ?? [],
+    hasInterview: splitArticleInterview(row.body).interview.enabled,
     image: row.image,
     heroImagePositionX: override?.heroImagePositionX,
     heroImagePositionY: override?.heroImagePositionY,

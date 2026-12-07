@@ -1,3 +1,4 @@
+import ArticleInterviewBadge from "@/components/article/ArticleInterviewBadge";
 import { buildPageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import SiteFooter from "@/components/layout/SiteFooter";
@@ -49,12 +50,13 @@ export default async function SearchPage({
                     href={`/articles/${article.slug}`}
                     className="block"
                   >
-                    <div className="h-[191px] w-full overflow-hidden rounded-[8px] bg-[#e7e1db]">
+                    <div className="relative h-[191px] w-full overflow-hidden rounded-[8px] bg-[#e7e1db]">
                       <img
                         src={article.image}
                         alt={article.title}
                         className={`h-full w-full object-cover ${article.imageClassName ?? ""}`}
                       />
+                      <ArticleInterviewBadge hasInterview={article.hasInterview} />
                     </div>
 
                     <div className="pt-4">

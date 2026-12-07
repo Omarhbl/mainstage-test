@@ -1,5 +1,6 @@
 "use client";
 
+import ArticleInterviewBadge from "@/components/article/ArticleInterviewBadge";
 import ResponsiveImage from "@/components/media/ResponsiveImage";
 import { useState } from "react";
 import Link from "next/link";
@@ -51,7 +52,7 @@ export default function MusicNews({ initialArticles }: { initialArticles?: Artic
             href={`/articles/${article.slug}`}
             className="group grid cursor-pointer items-start gap-7 transition-transform duration-300 hover:-translate-y-1 md:grid-cols-[minmax(0,1.02fr)_minmax(0,0.98fr)]"
           >
-            <div className="overflow-hidden rounded-[10px] shadow-[0_0_0_1px_rgba(0,0,0,0.04)] transition-shadow duration-300 group-hover:shadow-[0_16px_32px_rgba(0,0,0,0.1)]">
+            <div className="relative overflow-hidden rounded-[10px] shadow-[0_0_0_1px_rgba(0,0,0,0.04)] transition-shadow duration-300 group-hover:shadow-[0_16px_32px_rgba(0,0,0,0.1)]">
               <ResponsiveImage
                       loading="lazy"
                       decoding="async"
@@ -62,6 +63,7 @@ export default function MusicNews({ initialArticles }: { initialArticles?: Artic
                 }`}
                 style={getArticleImageStyle(article)}
               />
+              <ArticleInterviewBadge hasInterview={article.hasInterview} />
             </div>
 
             <div className="flex h-[250px] overflow-hidden pt-1">

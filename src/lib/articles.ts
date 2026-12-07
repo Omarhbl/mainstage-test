@@ -7,6 +7,7 @@ export type ArticleCard = {
   category: string;
   categories?: string[];
   tags?: string[];
+  hasInterview?: boolean;
   image: string;
   imageClassName?: string;
   imagePositionX?: number;
@@ -46,6 +47,7 @@ export function getArticleCardsFromRecords(records: ArticleRecord[]): ArticleCar
     category: article.category,
     categories: article.categories,
     tags: article.tags,
+    hasInterview: article.hasInterview,
     image: article.image,
     imageClassName: article.imageClassName,
     imagePositionX: article.imagePositionX,
@@ -322,6 +324,7 @@ export function getSortedArticleCardsFromRecords(records: ArticleRecord[]): Arti
         summary: article.summary,
         category: article.category,
         categories: article.categories,
+        hasInterview: article.hasInterview,
         image: article.image,
         imageClassName: article.imageClassName,
         imagePositionX: article.imagePositionX,

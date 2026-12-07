@@ -1,3 +1,4 @@
+import ArticleInterviewBadge from "@/components/article/ArticleInterviewBadge";
 import { getArticleSeoSettings } from "@/lib/article-seo-settings";
 import { articleModifiedDate } from "@/lib/seo-data";
 import type { Metadata } from "next";
@@ -248,7 +249,7 @@ export default async function ArticlePage({
                     href={`/articles/${similar.slug}`}
                     className="group block transition-transform duration-300 hover:-translate-y-1"
                   >
-                    <div className="h-[190px] overflow-hidden rounded-[8px] bg-[#e4ddd5] shadow-[0_0_0_1px_rgba(0,0,0,0.04)] transition-shadow duration-300 group-hover:shadow-[0_16px_32px_rgba(0,0,0,0.1)] md:h-[164px]">
+                    <div className="relative h-[190px] overflow-hidden rounded-[8px] bg-[#e4ddd5] shadow-[0_0_0_1px_rgba(0,0,0,0.04)] transition-shadow duration-300 group-hover:shadow-[0_16px_32px_rgba(0,0,0,0.1)] md:h-[164px]">
                       <ArticleMedia
                         src={similar.image}
                         alt={similar.title}
@@ -256,6 +257,7 @@ export default async function ArticlePage({
                         heightClassName="h-full"
                         articleImage={similar}
                       />
+                      <ArticleInterviewBadge hasInterview={similar.hasInterview} />
                     </div>
                     <h3 className="mt-3 text-[14px] font-body font-bold leading-[1.35] text-[#171717] transition-colors duration-300 group-hover:text-[#CE2127]">
                       {similar.title}
