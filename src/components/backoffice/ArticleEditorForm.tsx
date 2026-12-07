@@ -13,6 +13,8 @@ import {
   type BackofficeArticle,
 } from "@/lib/backoffice-articles";
 import ArticleBodyEditor from "@/components/backoffice/ArticleBodyEditor";
+import ArticleInterviewEditor from "@/components/backoffice/ArticleInterviewEditor";
+import { splitArticleInterview } from "@/lib/article-interview";
 import ArticlePreviewButton from "@/components/backoffice/ArticlePreviewButton";
 import FormSubmitButton from "@/components/backoffice/FormSubmitButton";
 
@@ -43,6 +45,7 @@ export default async function ArticleEditorForm({
   const [seo, published] = await Promise.all([getArticleSeoSettings(article?.slug ?? ""), getPublicArticles()]);
   const relatedArticles = published.filter((entry) => entry.slug !== article?.slug).map(({ title, slug, category, tags }) => ({ title, slug, category, tags }));
   const secondaryCategories = article?.secondary_categories ?? [];
+  const articleContent = splitArticleInterview(article?.body ?? "");
   const resolvedImagePositionX = typeof imagePositionX === "number" ? imagePositionX : 50;
   const resolvedImagePositionY = typeof imagePositionY === "number" ? imagePositionY : 50;
   const resolvedHomepageImagePositionX =
@@ -180,10 +183,11 @@ export default async function ArticleEditorForm({
 
         <div className="mt-6">
           <span className="text-[13px] font-body font-medium text-black/60">
-            Body
+            Article text
           </span>
-          <ArticleBodyEditor initialValue={article?.body ?? ""} />
+          <ArticleBodyEditor initialValue={articleContent.body} />
         </div>
+        <ArticleInterviewEditor initialValue={articleContent.interview} />
       </div>
 
       <div className="space-y-6">

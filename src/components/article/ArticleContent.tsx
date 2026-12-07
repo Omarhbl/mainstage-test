@@ -1,6 +1,8 @@
 import { articleModifiedDate, parseSeoDate } from "@/lib/seo-data";
 import ArticleMedia from "@/components/article/ArticleMedia";
 import ArticleRichContent from "@/components/article/ArticleRichContent";
+import ArticleInterview from "@/components/article/ArticleInterview";
+import { splitArticleInterview } from "@/lib/article-interview";
 import { formatArticleDate, normalizeYouTubeEmbedUrl, type ArticleRecord } from "@/lib/articles";
 
 function getEmbeddedYouTubeVideoId(value?: string | null) {
@@ -22,14 +24,17 @@ function getEmbeddedYouTubeVideoId(value?: string | null) {
 export default function ArticleContent({ article }: { article: ArticleRecord }) {
   const publishedDate = parseSeoDate(article.date);
   const modifiedDate = articleModifiedDate(article);
-  const bodyParagraphs = Array.isArray(article.body)
+  const content = splitArticleInterview(article.bodyHtml || (Array.isArray(article.body) ? article.body.join("\n\n") : ""));
+  const bodyParagraphs = content.interview.enabled
+    ? content.body.split(/\n{2,}/).filter(Boolean)
+    : Array.isArray(article.body)
     ? article.body.filter(
         (paragraph) =>
           typeof paragraph === "string" && paragraph.trim().length > 0
       )
     : [];
 
-  const bodyHtml = article.bodyHtml?.trim();
+  const bodyHtml = article.bodyHtml ? content.body.trim() : undefined;
   const heroMediaType = article.heroMedia?.type === "video" ? "video" : "image";
   const heroMediaSrc = article.heroMedia?.src?.trim() || article.image || "";
   const bottomMediaEmbedUrl =
@@ -97,6 +102,7 @@ export default function ArticleContent({ article }: { article: ArticleRecord }) 
                 ))}
               </div>
             )}
+            <ArticleInterview interview={content.interview} />
           </article>
 
           {article.bottomMedia ? (

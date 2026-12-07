@@ -1,6 +1,6 @@
 export const DRAFT_PREFIX = "mainstage:article-recovery:v1:";
 export const DRAFT_RESTORE_EVENT = "mainstage:restore-article-draft";
-export const DRAFT_FIELDS = ["title","slug","primary_category","secondary_categories","date_label","tags","summary","intro","body","status","seo_title","seo_description","image","image_caption","hero_media_type","hero_media_src","bottom_media_type","bottom_media_src","image_position_x","image_position_y","homepage_image_position_x","homepage_image_position_y","hero_image_position_x","hero_image_position_y","bottom_image_position_x","bottom_image_position_y"] as const;
+export const DRAFT_FIELDS = ["title","slug","primary_category","secondary_categories","date_label","tags","summary","intro","body","interview","status","seo_title","seo_description","image","image_caption","hero_media_type","hero_media_src","bottom_media_type","bottom_media_src","image_position_x","image_position_y","homepage_image_position_x","homepage_image_position_y","hero_image_position_x","hero_image_position_y","bottom_image_position_x","bottom_image_position_y"] as const;
 export const DRAFT_FILE_FIELDS = ["image_file","hero_media_file","bottom_media_file"] as const;
 export type DraftFields = Record<string,string[]>;
 export type DraftFiles = Record<string,File[]>;
@@ -12,7 +12,8 @@ export function parseArticleDraft(value:string):ArticleDraft|null {
     if(draft.version!==1 || !validDraftToken(draft.token) || !Number.isFinite(draft.savedAt) || typeof draft.baseVersion!=="string" || !draft.fields || typeof draft.fields!=="object")return null;
     const fields:DraftFields={};
     for(const key of DRAFT_FIELDS) {
-      const values=draft.fields[key];
+      // Recovery copies made before interviews were introduced have no such field.
+      const values=key==="interview" && draft.fields[key]===undefined ? [] : draft.fields[key];
       if(!Array.isArray(values) || values.length>10 || values.some(v=>typeof v!=="string" || v.length>2000000))return null;
       fields[key]=values;
     }

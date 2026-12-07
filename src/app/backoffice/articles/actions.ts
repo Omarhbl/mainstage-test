@@ -1,6 +1,7 @@
 "use server";
 
 import { validDraftToken } from "@/lib/article-drafts";
+import { composeArticleInterview, parseInterviewField, splitArticleInterview, validateInterview } from "@/lib/article-interview";
 import { prepareEditorImage } from "@/lib/security/image";
 import { saveArticleSeoSettings } from "@/lib/article-seo-settings";
 
@@ -20,11 +21,6 @@ import {
   normalizeSecondaryCategories,
   slugifyArticleTitle,
 } from "@/lib/backoffice-articles";
-import {
-  paragraphsToHtml,
-  sanitizeArticleBodyHtml,
-} from "@/lib/article-rich-text";
-
 const BACKOFFICE_MEDIA_BUCKET = "media-assets";
 
 function buildArticlesRedirect(
@@ -165,9 +161,17 @@ async function parseArticlePayload(formData: FormData) {
     return null;
   }
 
-  const body = sanitizeArticleBodyHtml(
-    rawBody.includes("<") ? rawBody : paragraphsToHtml(rawBody)
-  );
+  let body: string;
+  try {
+    // Older clients do not send the separate field: preserve their stored Q&A.
+    const interview = formData.has("interview")
+      ? parseInterviewField(formData.get("interview"))
+      : splitArticleInterview(rawBody).interview;
+    validateInterview(interview);
+    body = composeArticleInterview(rawBody, interview);
+  } catch (error) {
+    return { error: error instanceof Error ? error.message : "Please check the interview before saving." };
+  }
 
   let finalImage = image;
   let finalHeroMediaSrc = heroMediaSrc;

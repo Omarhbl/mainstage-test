@@ -27,7 +27,8 @@
     "react-dom": "19.2.4",
     "tailwind-merge": "^3.5.0",
     "sharp": "0.35.5",
-    "sanitize-html": "^2.17.0"
+    "sanitize-html": "^2.17.0",
+    "htmlparser2": "^12.0.0"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",

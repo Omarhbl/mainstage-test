@@ -4,11 +4,13 @@ import { useEffect, useRef, useState } from "react";
 import ArticleContent from "@/components/article/ArticleContent";
 import type { ArticleRecord } from "@/lib/articles";
 import { isRichTextHtml, sanitizeArticleBodyHtml } from "@/lib/article-rich-text";
+import { composeArticleInterview, parseInterviewField } from "@/lib/article-interview";
 
 export default function ArticlePreviewButton() {
   const dialogRef = useRef<HTMLDialogElement>(null);
   const urlsRef = useRef<string[]>([]);
   const [article, setArticle] = useState<ArticleRecord | null>(null);
+  const [previewError, setPreviewError] = useState("");
 
   function releaseFiles() {
     urlsRef.current.forEach((url) => URL.revokeObjectURL(url));
@@ -34,7 +36,14 @@ export default function ArticlePreviewButton() {
       return value(name);
     };
     const image = media("image", "image_file");
-    const body = value("body");
+    let body: string;
+    try {
+      body = composeArticleInterview(value("body"), parseInterviewField(data.get("interview")));
+      setPreviewError("");
+    } catch (error) {
+      setPreviewError(error instanceof Error ? error.message : "Please check the interview before previewing.");
+      return;
+    }
     const bottomType = value("bottom_media_type");
     setArticle({
       slug: value("slug"),
@@ -72,6 +81,7 @@ export default function ArticlePreviewButton() {
         className="rounded-[12px] border border-black/15 px-5 py-3 font-body text-sm font-semibold hover:bg-black/5">
         Preview article
       </button>
+      {previewError ? <p role="alert" className="mt-2 text-sm text-red-700">{previewError}</p> : null}
       <dialog ref={dialogRef} aria-labelledby="article-preview-title" onClose={() => { setArticle(null); releaseFiles(); }}
         className="fixed inset-0 m-auto h-[94dvh] max-h-[94dvh] w-[96vw] max-w-[1280px] overflow-y-auto rounded-xl bg-white p-0 text-[#181818] shadow-xl backdrop:bg-black/60">
         <div className="sticky top-0 z-10 flex items-center justify-between gap-4 border-b border-black/10 bg-white px-5 py-4">

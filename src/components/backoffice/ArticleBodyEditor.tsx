@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { DRAFT_RESTORE_EVENT, type DraftFields } from "@/lib/article-drafts";
+import { splitArticleInterview } from "@/lib/article-interview";
 
 type ArticleBodyEditorProps = {
   initialValue?: string;
@@ -105,7 +106,7 @@ export default function ArticleBodyEditor({
     if (!form) return;
     const restore = (event: Event) => {
       const fields = (event as CustomEvent<DraftFields>).detail;
-      const html = fields.body?.[0] ?? "";
+      const html = splitArticleInterview(fields.body?.[0] ?? "").body;
       if (editorRef.current) editorRef.current.innerHTML = html;
       setBodyHtml(html);
       selectedFigureRef.current = null;
