@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "syncedAt": "2026-12-08T19:42:30.380Z",
+  "syncedAt": "2026-12-09T22:43:13.044Z",
   "sources": [
     {
       "id": "iticket",
-      "checkedAt": "2026-12-08T19:42:30.380Z",
+      "checkedAt": "2026-12-09T22:43:13.044Z",
       "error": null,
       "items": [
         {
@@ -18,7 +18,7 @@
           "sources": [
             "iticket"
           ],
-          "observedAt": "2026-12-08T19:42:30.380Z"
+          "observedAt": "2026-12-09T22:43:13.044Z"
         },
         {
           "id": "iticket-https://iticket.ma/events/concerts/rnboi-and-elgrandetoto-en-concert-a-rabat",
@@ -31,7 +31,7 @@
           "sources": [
             "iticket"
           ],
-          "observedAt": "2026-12-08T19:42:30.380Z"
+          "observedAt": "2026-12-09T22:43:13.044Z"
         },
         {
           "id": "iticket-https://iticket.ma/events/sport/morocco-football-scouting-rabat-dec-2026",
@@ -44,7 +44,7 @@
           "sources": [
             "iticket"
           ],
-          "observedAt": "2026-12-08T19:42:30.380Z"
+          "observedAt": "2026-12-09T22:43:13.044Z"
         }
       ],
       "drafts": [
@@ -61,20 +61,10 @@
     },
     {
       "id": "ticket",
-      "checkedAt": "2026-12-08T19:42:30.380Z",
+      "checkedAt": "2026-12-09T22:43:13.044Z",
       "error": null,
       "items": [],
       "drafts": [
-        {
-          "url": "https://www.ticket.ma/ticket/concerts/3741/contemporary-flamenco-du-18-au-19-juillet-2025-tanger",
-          "title": "CONTEMPORARY FLAMENCO - Tanger",
-          "reasons": [
-            "Event heading needs verification",
-            "Missing or conflicting event date",
-            "Poster needs verification"
-          ],
-          "evidence": "**Une Soirée de Flamenco Contemporain**  \nVivez l'évolution vibrante du Flamenco lors d'un concert en plein air unique en son genre à La Ferme Pédagogique de Darna , nichée dans un cadre naturel et paisible.\n\nAvec les performances de :  \nLas Raíces Negras del Flamenco  \nUn puissant voyage sonore explorant la fusion entre les rythmes ancestraux Gnawa et les structures complexes du Flamenco.  \nAvec : Tony Romero & Maâlem Khalid Ben Fadma\n\nSynergies  \nUne performance captivante qui retrace les racines du Flamenco à travers les traditions andalouses, arabes et séfarades, en les mêlant à la liberté expressive du jazz.  \nAvec : José El Marqués, Marina Alba & Antonio Campos\n\n**An Evening of Contemporary Flamenco**  \nExperience the vibrant evolution of Flamenco in a one-of-a-kind open-air concert at *La Ferme Pédagogique de Darna*, nestled in a serene natural setting.\n\nPerformances By:  \n*Las Raíces Negras del Flamenco*  \nA powerful sonic journey that delves into the fusion of ancestral Gnawa rhythms and the intricate structures of Flamenco.  \nWith: Tony Romero & Maalem Khalid Ben Fadma\n\n*Sinergias*  \nA captivating performance that traces Flamenco’s roots through Andalusian, Arab, and Seph"
-        },
         {
           "url": "https://www.ticket.ma/ticket/concerts/4506/adam-hatim-ammor-a-casablanca-janvier-2026",
           "title": "Adam et Hatim Ammor en concert à Casablanca",
@@ -83,7 +73,37 @@
             "Missing or conflicting event date",
             "Poster needs verification"
           ],
-          "evidence": "Soirée du Nouvel An avec Adam et Hatim Ammor ! Commencez la nouvelle année en musique le 2 janvier à 20h30 à la Salle Couverte du Complexe Sportif Mohamed V de Casablanca. Deux des voix les plus aimées du public marocain se partagent la scène pour une soirée festive, pleine d'émotion et de belles chansons. Une grande célébration pour accueillir l'année nouvelle. Organisé par Pavillon Culture et GY Prod (\"Feel the show\").\n\nSamedi 5 Décembre 2026\n\nMaison de La Culture Fkih Lamnnouni- Meknes\n\nÀ partir de 200 MAD\n\nDimanche 6 Décembre 2026\n\nStudio des arts vivants- Casablanca\n\nÀ partir de 450 MAD\n\nVendredi 11 Décembre 2026\n\nComplexe sportif Mohamed V- Casablanca\n\nÀ partir de 250 MAD\n\nSamedi 12 Décembre 2026\n\nThéâtre National Mohammed V- Rabat\n\nDimanche 13 Décembre 2026\n\nSofitel Rabat- Rabat\n\nÀ partir de 300 MAD\n\nSamedi 19 Décembre 2026\n\nThéâtre abdessamad kenfaoui- Casablanca\n\nDimanche 20 Décembre 2026\n\nSalle de Fête Riad El Asmar- Casablanca\n\nÀ partir de 350 MAD\n\nSalle couverte Al Bachir- Mohammédia\n\nÀ partir de 150 MAD\n\nLundi 21 Décembre 2026\n\nLe Carré d'Or- Casablanca\n\nSamedi 26 Décembre 2026\n\nMarriott- Rabat\n\nÀ partir de 370 MAD\n\nComplexe Culturel Al Hassani- Casablanca\n\nPalais des "
+          "evidence": "Soirée du Nouvel An avec Adam et Hatim Ammor ! Commencez la nouvelle année en musique le 2 janvier à 20h30 à la Salle Couverte du Complexe Sportif Mohamed V de Casablanca. Deux des voix les plus aimées du public marocain se partagent la scène pour une soirée festive, pleine d'émotion et de belles chansons. Une grande célébration pour accueillir l'année nouvelle. Organisé par Pavillon Culture et GY Prod (\"Feel the show\").\n\nVendredi 11 Décembre 2026\n\nComplexe sportif Mohamed V- Casablanca\n\nÀ partir de 250 MAD\n\nSamedi 12 Décembre 2026\n\nThéâtre National Mohammed V- Rabat\n\nÀ partir de 200 MAD\n\nDimanche 13 Décembre 2026\n\nSofitel Rabat- Rabat\n\nÀ partir de 300 MAD\n\nSamedi 19 Décembre 2026\n\nThéâtre abdessamad kenfaoui- Casablanca\n\nDimanche 20 Décembre 2026\n\nSalle de Fête Riad El Asmar- Casablanca\n\nÀ partir de 350 MAD\n\nSalle couverte Al Bachir- Mohammédia\n\nÀ partir de 150 MAD\n\nLundi 21 Décembre 2026\n\nLe Carré d'Or- Casablanca\n\nSamedi 26 Décembre 2026\n\nMarriott- Rabat\n\nÀ partir de 370 MAD\n\nComplexe Culturel Al Hassani- Casablanca\n\nPalais des Festivals et des Congrès- Marrakech\n\nJeudi 31 Décembre 2026\n\nHôtel Hilton Garden Inn- Casablanca Sud\n\nÀ partir de 850 MAD\n\nDimanche 17 Janvier 2027\n\nSall"
+        },
+        {
+          "url": "https://www.ticket.ma/ticket/concerts/4536/immersion-musical-intemporelle-adnane-matrone-2026",
+          "title": "L'IMMERSION MUSICAL INTEMPORELLE - ADNANE MATRONE - Casablanca",
+          "reasons": [
+            "Event heading needs verification",
+            "Missing or conflicting event date",
+            "Poster needs verification"
+          ],
+          "evidence": "L'IMMERSION MUSICAL INTEMPORELLE EN CHŒUR EST POUR BIENTÔT.\n\nLe 21 décembre 2026 à 20H, le temps va s'arrêter au Carré d'Or.\n\nLa Fondation du Patrimoine Musical Marocain (FPMM) vous donne rendez-vous pour une :\n\n•⁠ ⁠Soirée exceptionnelle,\n\n•⁠ ⁠Une traversée de l'âme du Maroc\n\nLe Maestro Matrone Adnane et son Orchestre nous feront revivre les trésors de notre Patrimoine Imatériel Ancestral\n\nNous allons revisiter les meilleurs moments des 8 soirées de la saison 2026.\n\nCe sera une clôture en apothéose dans un style différent.\n\nSauf que ce soir-là, vous ne serez pas que spectateurs passifs.\n\nVOUS SEREZ LES STARS PROTAGONISTES.*\n\n•⁠ ⁠Un concert participatif.\n\n•⁠ ⁠C'est VOUS qui chanterez en chœur.\n\n•⁠ ⁠C'est VOUS qui danserez.\n\n•⁠ ⁠C'est VOUS qui ferez vibrer Le Carré d'Or.\n\n•⁠ ⁠Nous chanterons ce que nos grands-parents nous ont transmis.\n\n•⁠ ⁠Nous danserons ce que nos ancêtres ont dansé.\n\n•⁠ ⁠Nous ferons vivre ce qui ne doit jamais disparaître.\n\nSalle des Fêtes Le Carré d'Or - Oasis- Casablanca\n\nLundi 21 Décembre 2026, 20H, une date à retenir\n\n1000 places seulement\n\n•⁠ ⁠Places limitées mais Patrimoine illimité.\n\n•⁠ ⁠Vive le Maroc\n\n•⁠ ⁠Vive le Patrimoine Marocain\n\n•⁠ ⁠Vivent les Déposit"
+        },
+        {
+          "url": "https://www.ticket.ma/ticket/concerts/4467/rnboi-rabat-decembre-2026",
+          "title": "ELGRANDETOTO X RNBOI : LIVE À RABAT",
+          "reasons": [
+            "Event heading needs verification",
+            "Missing or conflicting event date",
+            "Poster needs verification"
+          ],
+          "evidence": "Deux des voix les plus suivies de la nouvelle scène marocaine partagent la même affiche ! RNBOI et ElGrandeToto débarquent à Rabat pour un concert événement dans un cadre d’exception.Rendez-vous à partir de 18h00 pour une soirée musicale à ne pas manquer !  \nD’un côté, l’univers RnB sombre et sensible de RNBOI, ses mélodies planantes et ses flows soignés. De l’autre, l’énergie brute et la signature unique d’ElGrandeToto. Deux styles, une seule scène, pour une soirée de fin d’année à ne pas manquer.\n\nDimanche 6 Décembre 2026\n\nStudio des arts vivants- Casablanca\n\nÀ partir de 450 MAD\n\nVendredi 11 Décembre 2026\n\nComplexe sportif Mohamed V- Casablanca\n\nÀ partir de 250 MAD\n\nSamedi 12 Décembre 2026\n\nThéâtre National Mohammed V- Rabat\n\nÀ partir de 200 MAD\n\nSamedi 19 Décembre 2026\n\nThéâtre abdessamad kenfaoui- Casablanca\n\nÀ partir de 300 MAD\n\nDimanche 20 Décembre 2026\n\nSalle de Fête Riad El Asmar- Casablanca\n\nÀ partir de 350 MAD\n\nSalle couverte Al Bachir- Mohammédia\n\nÀ partir de 150 MAD\n\nLundi 21 Décembre 2026\n\nLe Carré d'Or- Casablanca\n\nSamedi 26 Décembre 2026\n\nMarriott- Rabat\n\nÀ partir de 370 MAD\n\nComplexe Culturel Al Hassani- Casablanca\n\nPalais des Festivals et des Congrès- Marrakech\n\nSa"
+        },
+        {
+          "url": "https://www.ticket.ma/ticket/opm/4554/concert-de-poche-casa-decembre-2026",
+          "title": "CONCERT DE POCHE - CASABLANCA",
+          "reasons": [
+            "Event heading needs verification",
+            "Missing or conflicting event date",
+            "Poster needs verification"
+          ],
+          "evidence": "Les Concerts de Poche offrent un nouveau format de musique de chambre avec les musiciens de l’Orchestre Philharmonique du Maroc. Dans une ambiance chaleureuse et intime, les musiciens se produisent en petit ensemble, rapprochant la musique du public.\n\n**Programme musical :**\n\nBarber, *Adagio for Strings, op. 11 (version pour octuor à cordes)*\n\nBoccherini, *Quintette à cordes en do majeur (arrangement de Johann Lauterbach)*\n\nMendelssohn, *Octuor à cordes en mi bémol majeur, op. 20*\n\n**Musiciens :**\n\nElina BUKSHA, violon\n\nKacper NOWAK, violoncelle\n\nLes jeunes du programme Mazaya\n\nVendredi 18 Décembre 2026\n\nMusée Mohammed VI d'art moderne et contemporain- Rabat\n\nÀ partir de 150 MAD\n\nDimanche 20 Décembre 2026\n\nMusée Yves Saint Laurent- Marrakech\n\nInscrivez-vous à la newsletter Ticket.ma pour que vous soyez alertés en amont des meilleurs plans, spectacles, concerts, festivals, etc.\n\nUn problème technique a interrompu l'affichage de cette page. Vos informations sont en sécurité."
         },
         {
           "url": "https://www.ticket.ma/ticket/concerts/4556/othmane-mouline-casa-2027",
@@ -94,25 +114,26 @@
             "Poster needs verification"
           ],
           "evidence": "UN APRÈS-MIDI D’EXCEPTION SOUS LE SIGNE DE LA MUSIQUE ET DE LA SOLIDARITÉ\n\nLe Inner Wheel Club Casablanca Californie – District 153 a le plaisir de vous convier à un après-midi de gala placé sous le signe de l’élégance, du partage et de la générosité.\n\nÀ cette occasion, laissez-vous emporter par le talent et le charme de Othmane Mouline, pour un moment musical privilégié, riche en émotions et en convivialité.\n\nBien plus qu’un rendez-vous artistique, cet événement porte une belle ambition : celle de conjuguer le plaisir de se retrouver à la noblesse du cœur, au profit des actions caritatives du Club.\n\nUne parenthèse festive et chaleureuse, où la musique devient un langage de partage et la solidarité une véritable raison de se réunir.\n\nUn cocktail vous sera gracieusement offert par Fes’Tin Traiteur.\n\nVenez nombreux partager ce beau moment d’exception et contribuer, par votre présence, à faire vivre de généreuses actions solidaires.\n\nParce que la véritable élégance réside aussi dans la générosité du cœur.\n\nVendredi 11 Décembre 2026\n\nComplexe sportif Mohamed V- Casablanca\n\nÀ partir de 250 MAD\n\nSamedi 12 Décembre 2026\n\nThéâtre National Mohammed V- Rabat\n\nÀ partir de 200 MAD\n\nDimanche 13"
-        },
-        {
-          "url": "https://www.ticket.ma/ticket/spectacles/4069/one-night-of-queen-13-novembre-2027",
-          "title": "ONE NIGHT OF QUEEN 13/11 - Casablanca",
-          "reasons": [
-            "Event heading needs verification",
-            "Missing or conflicting event date",
-            "Poster needs verification"
-          ],
-          "evidence": "\" Le meilleur show de Queen depuis Queen \" Les 12 & 13 Novembre 2027 au Mégarama Casablanca.\n\nPréparez-vous à vivre une soirée exceptionnelle !Pendant 2 heures de live, revivez toute la puissance et la magie de Queen dans un spectacle spectaculaire qui fait vibrer les salles du monde entier.Avec Gary Mullen & The Works, plongez dans l’univers de Freddie Mercury et laissez-vous emporter par une ambiance unique où toute la salle chante, vibre et se lève à l’unisson.\n\n\\- Bohemian Rhapsody - We Will Rock You - We Are The Champions - Somebody To Love - Don’t Stop Me Now\n\nUn show explosif, fédérateur et 100% live. Une expérience unique à vivre en famille ou entre amis. Le concert où vous allez chanter du début à la fin. ​ Le plus proche de Queen que vous puissiez vivre sur scène aujourd’hui.\n\nSamedi 5 Décembre 2026\n\nLe Square By Onomo Collection- Casablanca\n\nÀ partir de 150 MAD\n\nMercredi 9 Décembre 2026\n\nJune café restaurant- Casablanca\n\nÀ partir de 250 MAD\n\nVendredi 11 Décembre 2026\n\nLA FOL- Casablanca\n\nÀ partir de 100 MAD\n\nMardi 15 Décembre 2026\n\nStudio des arts vivants- Casablanca\n\nÀ partir de 300 MAD\n\nDimanche 20 Décembre 2026\n\nThéâtre abdessamad kenfaoui- Casablanca\n\nÀ partir de 180"
         }
       ]
     },
     {
       "id": "webook",
-      "checkedAt": "2026-12-08T19:42:30.380Z",
+      "checkedAt": "2026-12-09T22:43:13.044Z",
       "error": null,
       "items": [],
       "drafts": [
+        {
+          "url": "https://webook.com/en/ma/rabat/sports-event/events/wafcon-26-m17",
+          "title": "Senegal vs Morocco Official Tickets Aug 3, 2026",
+          "reasons": [
+            "Event heading needs verification",
+            "Missing or conflicting event date",
+            "Moroccan location needs verification",
+            "Poster needs verification"
+          ],
+          "evidence": "&lt;iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-KHVBC25L\"&gt;&lt;/iframe&gt; &lt;iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-NTRB2V4R\"&gt;&lt;/iframe&gt;"
+        },
         {
           "url": "https://webook.com/en/ma/rabat/sports-event/events/wafcon-26-m29",
           "title": "Morocco vs. Cameroon Official Tickets",
@@ -139,7 +160,7 @@
     },
     {
       "id": "eventsma",
-      "checkedAt": "2026-12-08T19:42:30.380Z",
+      "checkedAt": "2026-12-09T22:43:13.044Z",
       "error": null,
       "items": [],
       "drafts": [
@@ -150,14 +171,6 @@
             "Poster needs verification"
           ],
           "evidence": "![](https://events.ma/assets/imgs/headers/header-bg.jpg)\n\nConcerts & Festivals\n\n# Hamza & Said Sanhaji - Casablanca\n\n### Share\n\n## About\n\nSaïd Sanhaji and his son Hamza Sanhaji together on stage in Casablanca! \"Same roots… same tune\": a father and son share their love of music for one unique evening. Join us on Sunday, January 17th, 2027 at Megarama Casablanca for a meeting of two generations, where heritage and emotion are at the heart of the show. An Inaya Prod production. Book your tickets at [events.ma](http://events.ma) or call 06 45 86 51 13!\n\n- Interface friendly\n- Payment secure\n- Wide variety of events\n- Customer support responsive"
-        },
-        {
-          "url": "https://www.events.ma/concerts-festivals/hamid-el-kasri-31-12-26",
-          "title": "HAMID EL KASRI RÉVEILLON 2027 RABAT",
-          "reasons": [
-            "Poster needs verification"
-          ],
-          "evidence": "![](https://www.events.ma/assets/imgs/headers/header-bg.jpg)\n\nConcerts & Festivals\n\n# HAMID EL KASRI RÉVEILLON 2027 RABAT\n\n### Share\n\n## About\n\n**Sarah Events** presents an exceptional concert to ring in the new year with music. The great **Maalem Hamid El Kasri**, the emblematic voice and guembri of the **Gnaoua** tradition, lights up the Rabat stage on New Year’s Eve.\n\n**THURSDAY, DECEMBER 31, 2026: 8:30 PM**  \n**Théâtre Mohammed V, Rabat**\n\nTrance, spirituality and communal fervor: a night where the ancestral rhythms of the qraqeb and the guembri shake the hall right through to 2027. Close out the year in style and welcome the new one with the most authentic sounds of Moroccan heritage.\n\n📞 **Infoline:** 06 61 60 79 13  \n🎟️ Tickets on sale at [events.ma](http://events.ma)\n\n**#HamidElKasri #Gnaoua #NewYearsEve2027 #Rabat #ThéâtreMohammedV #SarahEvents**\n\n- Interface friendly\n- Payment secure\n- Wide variety of events\n- Customer support responsive"
         },
         {
           "url": "https://events.ma/concerts-festivals/eko-23-01-27",
