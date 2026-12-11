@@ -1,4 +1,5 @@
 "use client";
+import GuestlistBotCheck from "@/components/privacy/GuestlistBotCheck";
 
 import Link from "next/link";
 import styles from "./compact-footer.module.css";
@@ -77,7 +78,7 @@ export default function SiteFooter({
         headers: {
           "Content-Type": "application/json",
         },
-        body: JSON.stringify({ email }),
+        body: JSON.stringify({ email, website: String(new FormData(event.currentTarget).get("website") || ""), turnstileToken: String(new FormData(event.currentTarget).get("cf-turnstile-response") || "") }),
       });
 
       const payload = (await response.json()) as {
@@ -223,7 +224,7 @@ export default function SiteFooter({
                     {guestlistMessage}
                   </p>
                 ) : null}
-              </form>
+              <GuestlistBotCheck /></form>
             </div>
           </div>
 
@@ -247,6 +248,7 @@ export default function SiteFooter({
 
         <div className="mt-12 border-t border-white/28 pt-7">
           <div className="flex flex-wrap items-center justify-center gap-x-14 gap-y-4 text-center">
+            <button type="button" onClick={() => window.dispatchEvent(new Event("mainstage:cookie-settings"))}>Cookie settings</button>
             {resolvedSettings.legalLinks.map((link) => (
               <FooterLegalLink key={`${link.label}-${link.href}`} href={link.href} label={link.label} />
             ))}

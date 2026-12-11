@@ -42,7 +42,7 @@ export function boundedField(body: Record<string, unknown>, key: string, max: nu
 }
 
 /** Shared database CAS counter: survives restarts and concurrent serverless instances. */
-export async function limitSubmission(request: Request, kind: "contact" | "guestlist") {
+export async function limitSubmission(request: Request, kind: "contact" | "guestlist" | "public_read" | "heartbeat") {
   // Only trust forwarded IPs when Vercel supplies/overwrites them. Other hosting
   // environments share a conservative bucket until a trusted ingress is configured.
   const forwarded = process.env.VERCEL === "1" ? request.headers.get("x-vercel-forwarded-for") || request.headers.get("x-forwarded-for") : null;
@@ -54,7 +54,7 @@ export async function limitSubmission(request: Request, kind: "contact" | "guest
   // Daily salt bounds tracking; neither the IP nor email is persisted here.
   const digest = createHmac("sha256", secret).update(`${new Date().toISOString().slice(0, 10)}:${ip}`).digest("hex");
   const key = `security_rate_${kind}_${digest}`;
-  const windowMs = 10 * 60 * 1000, maximum = kind === "contact" ? 5 : 10;
+  const windowMs = 10 * 60 * 1000, maximum = kind === "public_read" ? 600 : 5;
   for (let attempt = 0; attempt < 8; attempt++) {
     const now = Date.now();
     const { data, error } = await client.from("site_settings").select("value,updated_at").eq("key", key).maybeSingle();
@@ -81,6 +81,26 @@ export async function limitSubmission(request: Request, kind: "contact" | "guest
     }
   }
   throw new SubmissionError("Too many attempts. Please try again shortly.", 429, 60);
+}
+
+export function rejectUnknownFields(body: Record<string, unknown>, allowed: string[]) {
+  if (Object.keys(body).some(key => !allowed.includes(key))) throw new SubmissionError("Unexpected request field.");
+  for (const value of Object.values(body)) if (typeof value !== "string") throw new SubmissionError("Invalid request field.");
+}
+
+export async function verifyGuestlistBot(body: Record<string, unknown>) {
+  const secret = process.env.TURNSTILE_SECRET_KEY;
+  if (!secret) return; // Operator setup pending; existing distributed limiter stays active.
+  const token = boundedField(body, "turnstileToken", 2048);
+  if (!token) throw new SubmissionError("Please complete the security check.");
+  const response = await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify", {
+    method: "POST", body: new URLSearchParams({ secret, response: token }), signal: AbortSignal.timeout(8000),
+  });
+  const result = await response.json();
+  const hostname = new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://www.themainstagent.com").hostname;
+  if (!response.ok || result.success !== true || result.action !== "guestlist" || ![hostname, hostname.replace(/^www\./, "")].includes(result.hostname)) {
+    throw new SubmissionError("Please retry the security check.");
+  }
 }
 
 export function submissionFailure(error: unknown) {

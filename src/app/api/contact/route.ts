@@ -1,4 +1,4 @@
-import { readSubmissionJson, boundedField, limitSubmission, submissionFailure } from "@/lib/security/submissions";
+import { readSubmissionJson, boundedField, limitSubmission, submissionFailure, rejectUnknownFields } from "@/lib/security/submissions";
 import { NextResponse } from "next/server";
 import { createSupabaseAdminClient } from "@/lib/supabase/server";
 
@@ -153,6 +153,7 @@ async function saveContactToSupabase(payload: ContactPayload) {
 export async function POST(request: Request) {
   try {
     const body = await readSubmissionJson(request);
+    rejectUnknownFields(body, ["firstName", "lastName", "email", "phone", "subject", "message"]);
     await limitSubmission(request, "contact");
     const payload: ContactPayload = {
       firstName:

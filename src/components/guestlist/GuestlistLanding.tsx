@@ -1,4 +1,5 @@
 "use client";
+import GuestlistBotCheck from "@/components/privacy/GuestlistBotCheck";
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
@@ -70,6 +71,8 @@ export default function GuestlistLanding() {
         },
         body: JSON.stringify({
           email: normalizedEmail,
+          website: String(new FormData(event.currentTarget).get("website") || ""),
+          turnstileToken: String(new FormData(event.currentTarget).get("cf-turnstile-response") || ""),
           fullName: name,
           source: "guestlist_page",
         }),
@@ -181,7 +184,7 @@ export default function GuestlistLanding() {
               →
             </span>
           </button>
-        </form>
+        <GuestlistBotCheck /></form>
 
         <div className="mt-5 flex items-center justify-center gap-7 md:mt-0 md:gap-4">
           <a

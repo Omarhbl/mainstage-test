@@ -120,7 +120,7 @@ export default function RadioProvider({ children }: { children: React.ReactNode 
       pending = true;
       let delay = 5000;
       try {
-        const response = await fetch(`/api/radio/now-playing?station=${station}&t=${Date.now()}`, { cache: "no-store", signal: AbortSignal.any([controller.signal, AbortSignal.timeout(10000)]) });
+        const response = await fetch(`/api/radio/now-playing?station=${station}`, { cache: "no-store", signal: AbortSignal.any([controller.signal, AbortSignal.timeout(10000)]) });
         if (!response.ok) throw new Error("Unavailable");
         const data = await response.json() as RadioSnapshot;
         delay = radioPollDelay(data.remainingSeconds);

@@ -114,8 +114,18 @@ test('image validation rejects disguised files and re-encodes accepted raster by
 test('analytics checks authorization before contacting Google', async () => {
   let called = false;
   const api = load('src/app/api/analytics/route.ts', {
+    'node:crypto': {},
+    '@/lib/analytics-key': {},
     '@/lib/supabase/backoffice': { async requireBackofficeAccess() { throw Error('unauthorized'); } },
     googleapis: { google: { analyticsdata() { called = true; } } },
   });
   await assert.rejects(api.GET(), /unauthorized/); assert.equal(called, false);
+});
+
+test('guestlist limiter admits five attempts and rejects the sixth', async () => {
+  const guard=submissions(fakeDatabase()); const request=new Request('https://www.themainstagent.com/api/guestlist');
+  for(let i=0;i<5;i++) await guard.limitSubmission(request,'guestlist');
+  await assert.rejects(guard.limitSubmission(request,'guestlist'), e=>e.status===429);
+  assert.throws(()=>guard.rejectUnknownFields({email:'a@b.test',admin:'true'},['email']),/Unexpected/);
+  assert.throws(()=>guard.rejectUnknownFields({email:123},['email']),/Invalid/);
 });
