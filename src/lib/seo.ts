@@ -30,9 +30,10 @@ export function getSiteUrl() {
   const rawValue =
     process.env.NEXT_PUBLIC_SITE_URL ||
     process.env.SITE_URL ||
-    "https://themainstagent.com";
+    "https://www.themainstagent.com";
 
-  return normalizeSiteUrl(rawValue);
+  const normalized = normalizeSiteUrl(rawValue);
+  return normalized.replace(/^https?:\/\/themainstagent\.com(?=\/|$)/i, "https://www.themainstagent.com");
 }
 
 export function toAbsoluteUrl(value = "/") {
