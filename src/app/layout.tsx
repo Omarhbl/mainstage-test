@@ -4,7 +4,7 @@ import "./globals.css";
 import AppChrome from "@/components/layout/AppChrome";
 import RadioProvider from "@/components/radio/RadioProvider";
 import JsonLd from "@/components/seo/JsonLd";
-import { GoogleAnalytics } from "@next/third-parties/google";
+import AnalyticsConsent from "@/components/privacy/AnalyticsConsent";
 import {
   buildKeywordList,
   buildOrganizationSchema,
@@ -92,7 +92,7 @@ export default async function RootLayout({
         <RadioProvider>
           <AppChrome tickerItems={homepageSettings.tickerItems}>{children}</AppChrome>
         </RadioProvider>
-          <GoogleAnalytics gaId="G-YLESG7H0RZ" />
+          <AnalyticsConsent />
       </body>
     </html>
   );
