@@ -5,7 +5,7 @@ export default function ArticleInterview({ interview }: { interview: Interview }
 
   return (
     <section aria-label="The interview" className="mt-10 border-t border-black/10 pt-7 sm:mt-12">
-      <h2 className="text-[23px] font-body font-bold tracking-[-0.03em] text-[#171717]">The interview</h2>
+      <h2 className="text-[23px] font-body font-bold tracking-[-0.03em] text-primary">The interview</h2>
       <div className="mt-7 space-y-8">
         {interview.items.map((item, index) => (
           <section key={index} className="min-w-0">
