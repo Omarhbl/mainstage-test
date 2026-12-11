@@ -15,9 +15,9 @@ export function formatYouTubeDate(isoDate?: string) {
     return isoDate;
   }
 
-  return `${String(parsed.getDate()).padStart(2, "0")}/${String(
-    parsed.getMonth() + 1
-  ).padStart(2, "0")}/${parsed.getFullYear()}`;
+  return new Intl.DateTimeFormat("en-GB", {
+    timeZone: "Africa/Casablanca", day: "2-digit", month: "2-digit", year: "numeric",
+  }).format(parsed);
 }
 
 export const YOUTUBE_MOROCCO_VIDEOS = youtubeData.videos;
