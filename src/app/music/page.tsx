@@ -1,3 +1,4 @@
+import { articleListItem, articleListRecord } from "@/lib/article-list";
 import SpotifyChart from "@/components/music/SpotifyChart";
 import MusicNews from "@/components/music/MusicNews";
 import SiteFooter from "@/components/layout/SiteFooter";
@@ -32,7 +33,7 @@ export default async function MusicPage() {
           <div className="grid grid-cols-1 items-start gap-16 lg:grid-cols-[minmax(0,1fr)_438px] xl:gap-20">
             <div className="min-w-0">
               <section>
-                <MusicNews initialArticles={publicArticles} />
+                <MusicNews initialArticles={publicArticles.map(article => articleListRecord(articleListItem(article)))} />
               </section>
             </div>
 

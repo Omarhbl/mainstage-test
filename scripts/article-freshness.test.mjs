@@ -32,6 +32,7 @@ function mount(initial = [{ slug: 'old', title: 'Older story' }]) {
     exports, document, window, AbortController,
     require(name) {
       if (name === 'react') return { useState: () => [articles, value => { articles = value; }], useMemo: fn => fn(), useEffect: fn => { effect = fn; } };
+      if (name === '@/lib/article-list') return { articleListRecord: item => item };
       if (name === '@/lib/articles') return { getSortedArticleCardsFromRecords: value => value };
       throw Error(name);
     },
@@ -51,8 +52,8 @@ test('server-provided homepage stories are refreshed immediately and every 30 se
   const app = mount();
   assert.equal(app.articles()[0].slug, 'old');
   assert.equal(app.requests.length, 1);
-  assert.equal(app.requests[0].url, '/api/public-articles?view=cards');
-  assert.equal(app.requests[0].options.cache, 'no-store');
+  assert.equal(app.requests[0].url, '/api/public-articles?view=cards&limit=48');
+  assert.equal(app.requests[0].options.cache, 'default');
   app.requests[0].resolve({ articles: [{ slug: 'new', title: 'New publication' }] });
   await flush();
   assert.equal(app.articles()[0].slug, 'new');
@@ -91,18 +92,21 @@ test('retains stories on errors, retries after timeouts and cleans up on leaving
   app.event('window:focus');
   assert.equal(app.requests.length, 3);
   app.unmount(); await flush();
-  assert.equal(app.requests[2].options.signal.aborted, true);
+  assert.equal(app.requests[2].options.signal.aborted, false);
+  app.requests[2].resolve({ articles: [{ slug: 'ignored-after-unmount' }] }); await flush();
   assert.equal(app.intervals.size, 0);
   assert.equal(app.listeners.size, 0);
   assert.equal(app.articles()[0].slug, 'old');
 });
 
 test('article API exposes fresh compact card data while preserving the original full-data response', async () => {
-  const records = [{ slug: 'interview', hasInterview: true, intro: 'Intro', body: ['Long prose'], bodyHtml: '<p>Long prose</p>', bottomMedia: { src: '/image' }, similarSlugs: ['another'] }];
+  const records = [{ title: 'Interview', summary: 'Short card summary', category: 'Music', date: '11/12/2026', image: '/image.jpg', slug: 'interview', hasInterview: true, intro: 'Intro', body: ['Long prose'], bodyHtml: '<p>Long prose</p>', bottomMedia: { src: '/image' }, similarSlugs: ['another'] }];
   const exports = {};
   vm.runInNewContext(compile('src/app/api/public-articles/route.ts'), {
-    exports, URL,
+    exports, URL, TextEncoder,
     require(name) {
+      if (name === '@/lib/security/public-api') return { publicApiGuard: async () => null };
+      if (name === '@/lib/article-list') { const e={}; vm.runInNewContext(compile('src/lib/article-list.ts'), { exports:e }); return e; }
       if (name === 'next/server') return { NextResponse: { json(data, options) { return { data, options }; } } };
       if (name === '@/lib/public-articles') return { getPublicArticles: async () => records };
       throw Error(name);
@@ -110,10 +114,10 @@ test('article API exposes fresh compact card data while preserving the original 
   });
   const compact = await exports.GET({ url: 'https://example.com/api/public-articles?view=cards' });
   assert.equal(compact.data.articles[0].hasInterview, true);
-  assert.equal(compact.data.articles[0].intro, 'Intro');
-  assert.equal(compact.data.articles[0].body.length, 0);
+  assert.equal(compact.data.articles[0].intro, undefined);
+  assert.equal(compact.data.articles[0].body, undefined);
   assert.equal(compact.data.articles[0].bodyHtml, undefined);
-  assert.equal(compact.options.headers['Cache-Control'], 'no-store');
+  assert.equal(compact.options.headers['Cache-Control'], 'public, s-maxage=60, stale-while-revalidate=300');
   const full = await exports.GET({ url: 'https://example.com/api/public-articles' });
   assert.equal(full.data.articles[0].bodyHtml, records[0].bodyHtml);
 });

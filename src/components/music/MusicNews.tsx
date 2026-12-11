@@ -16,7 +16,7 @@ import { usePublicArticles } from "@/lib/use-public-articles";
 const INITIAL_VISIBLE_COUNT = 3;
 
 export default function MusicNews({ initialArticles }: { initialArticles?: ArticleRecord[] }) {
-  const publicArticles = usePublicArticles();
+  const publicArticles = usePublicArticles(initialArticles);
   const articles = publicArticles.articles.length > 0 ? publicArticles.articles : initialArticles ?? [];
   const articlesMap = Object.fromEntries(
     articles.map((article) => [article.slug, article])

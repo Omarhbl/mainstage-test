@@ -1,3 +1,4 @@
+import { articleListItem, articleListRecord } from "@/lib/article-list";
 import { getSortedArticleCardsFromRecords, HOMEPAGE_MUST_READ_SLUG } from "@/lib/articles";
 import { getInstagramFeed } from "@/lib/instagram-feed";
 import HeroDrop from "@/components/home/HeroDrop";
@@ -20,9 +21,7 @@ export default async function Home() {
     ...getSortedArticleCardsFromRecords(publicArticles).slice(0, 3).map(article => article.slug),
     homepageSettings.mustReadSlug, HOMEPAGE_MUST_READ_SLUG,
   ]);
-  const homepageArticles = publicArticles.filter(article => displayedSlugs.has(article.slug)).map(article => ({
-    ...article, body: [], bodyHtml: undefined, bottomMedia: undefined, similarSlugs: [],
-  }));
+  const homepageArticles = publicArticles.filter(article => displayedSlugs.has(article.slug)).map(article => articleListRecord(articleListItem(article)));
   const latestArticleList = buildItemListSchema(
     publicArticles.slice(0, 10).map((article) => ({
       name: article.title,
