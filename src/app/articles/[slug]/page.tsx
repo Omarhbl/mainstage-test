@@ -52,13 +52,7 @@ export async function generateMetadata({
   const article = await getPublicArticleBySlug(slug);
 
   if (!article) {
-    return {
-      title: "Article not found",
-      robots: {
-        index: false,
-        follow: false,
-      },
-    };
+    notFound();
   }
 
   const seo = await getArticleSeoSettings(article.slug);

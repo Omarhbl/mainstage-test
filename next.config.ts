@@ -2,6 +2,8 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   devIndicators: false,
+  // Resolve metadata/notFound before headers are committed for every user agent.
+  htmlLimitedBots: /.*/,
   async redirects() {
     return [{ source: "/llm.txt", destination: "/llms.txt", permanent: true }];
   },
