@@ -139,7 +139,7 @@ export default function EditorialGrid({
     document.addEventListener("visibilitychange", onVisible);
     return () => { controller.abort(); window.clearInterval(timer); document.removeEventListener("visibilitychange", onVisible); };
   }, []);
-  const publicArticles = usePublicArticles(initialArticles);
+  const publicArticles = usePublicArticles(initialArticles, true);
   const articlesMap =
     initialArticles?.length && Object.keys(publicArticles.articlesMap).length === 0
       ? Object.fromEntries(initialArticles.map((article) => [article.slug, article])) as Record<

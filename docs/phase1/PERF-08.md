@@ -1,0 +1,7 @@
+# PERF-08: compact paginated article lists
+
+Existing view=cards stripped body/bodyHtml but kept intro and spread every article field; the homepage requested the entire archive and Music SSR still serialized full bodies. Use an explicit card allowlist with no intro/prose/media. Page with limit (1–48) and slug cursor; cap card JSON to 55KB per response. Homepage requests 12 records once per refresh and retains its server-selected must-read story; other sections follow pagination to preserve archive browsing. Share in-flight requests across hook consumers/StrictMode, retain timeout/error recovery and focus/30s refresh. Music SSR uses compact records too. Existing full endpoint stays compatible for unknown external callers.
+
+Cache cards at edge: public,s-maxage=60,stale-while-revalidate=300. Article mutations revalidate the API path alongside all existing article surfaces. Radio/metadata/body detail routes are unchanged by this task. Publication freshness is bounded by edge cache behavior; verify invalidation after publish in production. Existing 30s foreground checks remain.
+
+Validation: updated article freshness behavior tests; production build; homepage browser network should contain one card request under 60KB; no body/bodyHtml/intro in JSON. Verify repeated production card requests show x-vercel-cache:HIT. Real article remains 200 with unchanged prose/Q&A. PSI score/payload comparison requires an external PSI run and is not inferred from local timing.

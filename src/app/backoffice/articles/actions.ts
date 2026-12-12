@@ -380,6 +380,7 @@ async function backofficeArticlesHasPublishedByColumn() {
 }
 
 async function revalidateArticleSurfaces(slug?: string | null) {
+  revalidatePath("/api/public-articles");
   revalidatePath("/backoffice/articles");
   revalidatePath("/");
   revalidatePath("/trending");
@@ -636,6 +637,7 @@ export async function importExistingArticlesAction() {
     );
   }
 
+  revalidatePath("/api/public-articles");
   revalidatePath("/backoffice/articles");
   buildArticlesRedirect(
     "/backoffice/articles",
