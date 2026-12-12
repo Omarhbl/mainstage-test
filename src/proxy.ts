@@ -2,7 +2,10 @@ import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
 
 // Next.js 16 calls middleware "proxy". Run before rendering can stream data.
-export async function proxy(request: NextRequest) {
+async function authorize(request: NextRequest) {
+  if (!/^\/(?:backoffice|backstage)(?:\/|$)/.test(request.nextUrl.pathname) && request.nextUrl.pathname !== "/login") {
+    return NextResponse.next({ request });
+  }
   const denied = () => {
     const response = NextResponse.redirect(new URL("/login", request.url), 307);
     response.headers.set("Cache-Control", "private, no-store");
@@ -53,4 +56,25 @@ export async function proxy(request: NextRequest) {
   }
 }
 
-export const config = { matcher: ["/backoffice/:path*", "/backstage/:path*", "/login"] };
+export async function proxy(request: NextRequest) {
+  const nonce = Buffer.from(crypto.randomUUID()).toString("base64");
+  const policy = [
+    "default-src 'self'",
+    `script-src 'self' 'nonce-${nonce}' 'strict-dynamic' https://www.googletagmanager.com${process.env.NODE_ENV === "development" ? " 'unsafe-eval'" : ""}`,
+    "img-src 'self' data: blob: https:",
+    "media-src 'self' blob: https://radio.themainstagent.com https://res.cloudinary.com",
+    "connect-src 'self' https://*.supabase.co https://*.google-analytics.com https://www.googletagmanager.com https://radio.themainstagent.com",
+    "frame-src https://www.youtube.com https://www.youtube-nocookie.com https://open.spotify.com https://challenges.cloudflare.com",
+    "style-src 'self' 'unsafe-inline'", "font-src 'self' data:",
+    "object-src 'none'", "base-uri 'self'", "frame-ancestors 'self'", "form-action 'self'",
+  ].join("; ");
+  // Override incoming values so visitors cannot supply their own trusted nonce.
+  request.headers.delete("Content-Security-Policy");
+  request.headers.set("Content-Security-Policy-Report-Only", policy);
+  request.headers.set("x-nonce", nonce);
+  const response = await authorize(request);
+  response.headers.set("Content-Security-Policy-Report-Only", policy);
+  return response;
+}
+
+export const config = { matcher: ["/((?!api|_next/static|_next/image|.*\\.[^/]+$).*)"] };
