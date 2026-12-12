@@ -12,7 +12,7 @@ const pending = new Map<string, Promise<{ articles: ArticleListItem[]; nextCurso
 
 export const ARTICLE_REFRESH_INTERVAL = 30_000;
 
-export function usePublicArticles(initialArticles?: ArticleRecord[], homepage = false) {
+export function usePublicArticles(initialArticles?: ArticleRecord[], homepage = false, pinnedSlug = "") {
   const [articles, setArticles] = useState<ArticleRecord[]>(initialArticles ?? []);
 
   useEffect(() => {
@@ -28,7 +28,7 @@ export function usePublicArticles(initialArticles?: ArticleRecord[], homepage = 
         const records: ArticleRecord[] = [];
         let cursor: string | null = null;
         do {
-          const url: string = `/api/public-articles?view=cards&limit=${homepage ? 12 : 48}${cursor ? `&cursor=${encodeURIComponent(cursor)}` : ""}`;
+          const url: string = `/api/public-articles?view=cards&limit=${homepage ? 12 : 48}${homepage && pinnedSlug ? `&pin=${encodeURIComponent(pinnedSlug)}` : ""}${cursor ? `&cursor=${encodeURIComponent(cursor)}` : ""}`;
           let request = pending.get(url);
           if (!request) {
             request = fetch(url, { cache: "default", signal: controller.signal }).then(async response => {
@@ -43,9 +43,9 @@ export function usePublicArticles(initialArticles?: ArticleRecord[], homepage = 
           cursor = payload.nextCursor ?? null;
         } while (cursor && !homepage && isMounted);
         if (isMounted) {
-          // Retain the server-selected must-read story without another archive request.
-          const merged = homepage ? [...records, ...(initialArticles ?? []).filter(item => !records.some(record => record.slug === item.slug))] : records;
-          setArticles(merged);
+          // The endpoint includes a published pinned story in this same request.
+          // Never retain initial records that may since have been unpublished.
+          setArticles(records);
         }
       } catch {
         // Keep the last successful list during temporary connection failures.
@@ -72,7 +72,7 @@ export function usePublicArticles(initialArticles?: ArticleRecord[], homepage = 
       window.removeEventListener("focus", refresh);
       window.removeEventListener("online", refresh);
     };
-  }, [initialArticles, homepage]);
+  }, [initialArticles, homepage, pinnedSlug]);
 
   const articlesMap = useMemo(
     () =>

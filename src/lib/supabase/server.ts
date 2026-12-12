@@ -363,6 +363,7 @@ export async function createSupabaseServerClient(
       secure: process.env.NODE_ENV === "production",
       sameSite: "lax",
       path: "/",
+      maxAge: scope === "team" ? 7 * 24 * 60 * 60 : 30 * 24 * 60 * 60,
     },
     cookies: {
       getAll() {

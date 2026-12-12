@@ -1,8 +1,24 @@
 import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
+import { publishedArticleExists } from "@/lib/article-exists";
 
 // Next.js 16 calls middleware "proxy". Run before rendering can stream data.
 async function authorize(request: NextRequest) {
+  const articlePath = request.nextUrl.pathname.match(/^\/articles\/([^/]+)\/?$/);
+  if (articlePath) {
+    let exists: boolean;
+    try {
+      exists = await publishedArticleExists(decodeURIComponent(articlePath[1]));
+    } catch {
+      return new NextResponse("Article information is temporarily unavailable.", {
+        status: 503, headers: { "Cache-Control": "no-store" },
+      });
+    }
+    if (!exists) return new NextResponse(
+      '<!doctype html><html lang="en"><head><meta name="robots" content="noindex"><title>Article not found | Mainstage</title></head><body><main><h1>Article not found</h1><p>This article is unavailable.</p><a href="/trending">Explore Mainstage</a></main></body></html>',
+      { status: 404, headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" } },
+    );
+  }
   if (!/^\/(?:backoffice|backstage)(?:\/|$)/.test(request.nextUrl.pathname) && request.nextUrl.pathname !== "/login") {
     return NextResponse.next({ request });
   }
@@ -28,6 +44,7 @@ async function authorize(request: NextRequest) {
     cookieOptions: {
       name: cookieName, httpOnly: true,
       secure: process.env.NODE_ENV === "production", sameSite: "lax", path: "/",
+      maxAge: cookieName === "sb-mainstage-team-auth" ? 604800 : 2592000,
     },
     cookies: {
       getAll: () => request.cookies.getAll(),
@@ -44,6 +61,14 @@ async function authorize(request: NextRequest) {
   try {
     const { data: { user }, error } = await supabase.auth.getUser();
     if (error || !user) return teamOnly ? denied() : response;
+    // Upgrade pre-release readable cookies on the next authenticated navigation,
+    // even when Supabase does not need to refresh the access token yet.
+    for (const { name, value } of request.cookies.getAll()) {
+      if (name === cookieName || name.startsWith(`${cookieName}.`)) response.cookies.set(name, value, {
+        httpOnly: true, secure: process.env.NODE_ENV === "production", sameSite: "lax", path: "/",
+        maxAge: cookieName === "sb-mainstage-team-auth" ? 604800 : 2592000,
+      });
+    }
     // Partner ownership checks remain in each portal page/action. This pass
     // refreshes HttpOnly sessions before their server components render.
     if (!teamOnly) return response;
@@ -77,4 +102,7 @@ export async function proxy(request: NextRequest) {
   return response;
 }
 
-export const config = { matcher: ["/((?!api|_next/static|_next/image|.*\\.[^/]+$).*)"] };
+export const config = { matcher: [
+  "/backoffice/:path*", "/backstage/:path*", "/articles/:path*",
+  "/((?!api|_next/static|_next/image|.*\\.[^/]+$).*)",
+] };

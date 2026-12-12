@@ -6,7 +6,7 @@ import { articleListItem } from "@/lib/article-list";
 export const dynamic = "force-dynamic";
 export async function GET(request: Request) {
   const params = new URL(request.url).searchParams;
-  const denied = await publicApiGuard(request, ["view", "limit", "cursor"]);
+  const denied = await publicApiGuard(request, ["view", "limit", "cursor", "pin"]);
   if (denied) return denied;
   if (params.has("view") && params.get("view") !== "cards") return NextResponse.json({ error: "Invalid view." }, { status: 400 });
   const rawLimit = params.get("limit") ?? "48";
@@ -27,5 +27,12 @@ export async function GET(request: Request) {
     page.push(item); bytes += size;
   }
   const nextCursor = start + page.length < articles.length ? page.at(-1)?.slug ?? null : null;
+  const pin = params.get("pin");
+  if (pin && (pin.length > 200 || !/^[a-z0-9-]+$/.test(pin))) return NextResponse.json({ error: "Invalid pinned slug." }, { status: 400 });
+  const pinned = pin && articles.find(article => article.slug === pin);
+  if (pinned && !page.some(article => article.slug === pin)) {
+    const item = articleListItem(pinned);
+    if (bytes + new TextEncoder().encode(JSON.stringify(item)).length <= 55_000) page.push(item);
+  }
   return NextResponse.json({ articles: page, nextCursor }, { headers: { "Cache-Control": "public, s-maxage=60, stale-while-revalidate=300" } });
 }

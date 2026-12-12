@@ -1,6 +1,5 @@
 import { RADIO_BASE, RADIO_STATIONS, isRadioStation, parseRadioSnapshot } from "@/lib/website-radio";
 import { publicApiGuard } from "@/lib/security/public-api";
-export const dynamic = "force-dynamic";
 export async function GET(request: Request) {
   const id = new URL(request.url).searchParams.get("station") || "main";
   if (!isRadioStation(id) || !RADIO_STATIONS[id].available) return Response.json({ error: "Station unavailable." }, { status: 400 });
