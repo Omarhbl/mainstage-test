@@ -359,6 +359,11 @@ export async function createSupabaseServerClient(
   return createServerClient(supabaseUrl, supabaseAnonKey, {
     cookieOptions: {
       name: getSupabaseCookieName(scope),
+      httpOnly: true,
+      secure: process.env.NODE_ENV === "production",
+      sameSite: "lax",
+      path: "/",
+      maxAge: scope === "team" ? 7 * 24 * 60 * 60 : 30 * 24 * 60 * 60,
     },
     cookies: {
       getAll() {

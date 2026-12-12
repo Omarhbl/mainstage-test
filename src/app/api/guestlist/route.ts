@@ -1,4 +1,4 @@
-import { readSubmissionJson, boundedField, limitSubmission, submissionFailure } from "@/lib/security/submissions";
+import { readSubmissionJson, boundedField, limitSubmission, submissionFailure, rejectUnknownFields, verifyGuestlistBot } from "@/lib/security/submissions";
 import { NextResponse } from "next/server";
 import { createSupabaseAdminClient } from "@/lib/supabase/server";
 
@@ -155,7 +155,7 @@ async function saveGuestlistToSupabase(email: string) {
 export async function POST(request: Request) {
   try {
     const body = await readSubmissionJson(request);
-    await limitSubmission(request, "guestlist");
+    rejectUnknownFields(body, ["email", "fullName", "source", "website", "turnstileToken"]);
     const email = boundedField(body, "email", 254).toLowerCase();
 
     if (!email || !EMAIL_PATTERN.test(email)) {
@@ -168,6 +168,9 @@ export async function POST(request: Request) {
       );
     }
 
+    await limitSubmission(request, "guestlist");
+    if (boundedField(body, "website", 200)) return NextResponse.json({ success: true, message: "Access granted. You’re on the guestlist." });
+    await verifyGuestlistBot(body);
     // The backoffice inbox is the primary record for dashboard notifications.
     await saveGuestlistToSupabase(email);
     // Keep an optional external copy without rejecting an already-saved submission.

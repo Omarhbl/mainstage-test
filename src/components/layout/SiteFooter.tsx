@@ -1,4 +1,5 @@
 "use client";
+import GuestlistBotCheck from "@/components/privacy/GuestlistBotCheck";
 
 import Link from "next/link";
 import styles from "./compact-footer.module.css";
@@ -77,7 +78,7 @@ export default function SiteFooter({
         headers: {
           "Content-Type": "application/json",
         },
-        body: JSON.stringify({ email }),
+        body: JSON.stringify({ email, website: String(new FormData(event.currentTarget).get("website") || ""), turnstileToken: String(new FormData(event.currentTarget).get("cf-turnstile-response") || "") }),
       });
 
       const payload = (await response.json()) as {
@@ -112,7 +113,7 @@ export default function SiteFooter({
         <img src="/mainstage-logo.png" alt="Mainstage" width={128} height={32} />
         <p>{resolvedSettings.copyrightText.replace(/\bAll right reserved\b/gi, "All rights reserved")}</p>
       </div>
-      <nav className={styles.links} aria-label="Footer links"><Link href="/about">About</Link><Link href="/contact">Contact</Link><Link href={legalHref("privacy", "/privacy-policy")}>Privacy</Link><Link href={legalHref("terms", "/terms-conditions")}>Terms</Link></nav>
+      <nav className={styles.links} aria-label="Footer links"><Link href="/about">About</Link><Link href="/contact">Contact</Link><Link href={legalHref("privacy", "/privacy-policy")}>Privacy</Link><Link href={legalHref("terms", "/terms-conditions")}>Terms</Link><button type="button" onClick={() => window.dispatchEvent(new Event("mainstage:cookie-settings"))}>Cookie settings</button></nav>
       <div className={styles.socials} aria-label="Social media">
         {resolvedSettings.instagramUrl && resolvedSettings.instagramUrl !== "#" && <a href={resolvedSettings.instagramUrl} aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a>}
         {resolvedSettings.youtubeUrl && resolvedSettings.youtubeUrl !== "#" && <a href={resolvedSettings.youtubeUrl} aria-label="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><rect x="3" y="6.5" width="18" height="11" rx="3.2"/><path d="M10 9.6 15.5 12 10 14.4Z" fill="currentColor" stroke="none"/></svg></a>}
@@ -223,7 +224,7 @@ export default function SiteFooter({
                     {guestlistMessage}
                   </p>
                 ) : null}
-              </form>
+              <GuestlistBotCheck /></form>
             </div>
           </div>
 
@@ -247,6 +248,7 @@ export default function SiteFooter({
 
         <div className="mt-12 border-t border-white/28 pt-7">
           <div className="flex flex-wrap items-center justify-center gap-x-14 gap-y-4 text-center">
+            <button type="button" onClick={() => window.dispatchEvent(new Event("mainstage:cookie-settings"))}>Cookie settings</button>
             {resolvedSettings.legalLinks.map((link) => (
               <FooterLegalLink key={`${link.label}-${link.href}`} href={link.href} label={link.label} />
             ))}

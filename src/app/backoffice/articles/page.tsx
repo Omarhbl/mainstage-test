@@ -1,3 +1,4 @@
+import { requireBackofficeAccess } from "@/lib/supabase/backoffice";
 import Link from "next/link";
 import BackofficeHeader from "@/components/backoffice/BackofficeHeader";
 import ArticleQuickActions from "@/components/backoffice/ArticleQuickActions";
@@ -38,6 +39,7 @@ export default async function BackofficeArticlesPage({
     category?: string;
   }>;
 }) {
+  await requireBackofficeAccess();
   const { notice, type, query, category } = await searchParams;
   const articleRows = await getBackofficeArticles();
   const normalizedQuery = query?.trim().toLowerCase() ?? "";

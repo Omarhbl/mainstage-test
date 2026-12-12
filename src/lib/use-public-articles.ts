@@ -6,9 +6,13 @@ import {
   getSortedArticleCardsFromRecords,
 } from "@/lib/articles";
 
+import { articleListRecord, type ArticleListItem } from "@/lib/article-list";
+
+const pending = new Map<string, Promise<{ articles: ArticleListItem[]; nextCursor?: string | null }>>();
+
 export const ARTICLE_REFRESH_INTERVAL = 30_000;
 
-export function usePublicArticles(initialArticles?: ArticleRecord[]) {
+export function usePublicArticles(initialArticles?: ArticleRecord[], homepage = false, pinnedSlug = "") {
   const [articles, setArticles] = useState<ArticleRecord[]>(initialArticles ?? []);
 
   useEffect(() => {
@@ -21,21 +25,27 @@ export function usePublicArticles(initialArticles?: ArticleRecord[]) {
       activeRequest = controller;
       const timeout = window.setTimeout(() => controller.abort(), 10_000);
       try {
-        const response = await fetch("/api/public-articles?view=cards", {
-          cache: "no-store",
-          signal: controller.signal,
-        });
-
-        if (!response.ok) {
-          return;
-        }
-
-        const payload = (await response.json()) as {
-          articles?: ArticleRecord[];
-        };
-
-        if (isMounted && !controller.signal.aborted && Array.isArray(payload.articles)) {
-          setArticles(payload.articles);
+        const records: ArticleRecord[] = [];
+        let cursor: string | null = null;
+        do {
+          const url: string = `/api/public-articles?view=cards&limit=${homepage ? 12 : 48}${homepage && pinnedSlug ? `&pin=${encodeURIComponent(pinnedSlug)}` : ""}${cursor ? `&cursor=${encodeURIComponent(cursor)}` : ""}`;
+          let request = pending.get(url);
+          if (!request) {
+            request = fetch(url, { cache: "default", signal: controller.signal }).then(async response => {
+              if (!response.ok) throw new Error("Article list unavailable");
+              return response.json();
+            }).finally(() => pending.delete(url));
+            pending.set(url, request);
+          }
+          const payload = await request;
+          if (!Array.isArray(payload.articles)) throw new Error("Invalid article list");
+          records.push(...payload.articles.map(articleListRecord));
+          cursor = payload.nextCursor ?? null;
+        } while (cursor && !homepage && isMounted);
+        if (isMounted) {
+          // The endpoint includes a published pinned story in this same request.
+          // Never retain initial records that may since have been unpublished.
+          setArticles(records);
         }
       } catch {
         // Keep the last successful list during temporary connection failures.
@@ -55,13 +65,14 @@ export function usePublicArticles(initialArticles?: ArticleRecord[]) {
 
     return () => {
       isMounted = false;
-      activeRequest?.abort();
+      // In-flight requests are shared across consumers/StrictMode mounts; their
+      // own ten-second timeout remains responsible for cancellation.
       window.clearInterval(timer);
       document.removeEventListener("visibilitychange", refresh);
       window.removeEventListener("focus", refresh);
       window.removeEventListener("online", refresh);
     };
-  }, [initialArticles]);
+  }, [initialArticles, homepage, pinnedSlug]);
 
   const articlesMap = useMemo(
     () =>

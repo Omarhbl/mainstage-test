@@ -1,3 +1,4 @@
+import { requireBackofficeAccess } from "@/lib/supabase/backoffice";
 import BackofficeHeader from "@/components/backoffice/BackofficeHeader";
 import ArticleEditorForm from "@/components/backoffice/ArticleEditorForm";
 import { updateArticleAction } from "@/app/backoffice/articles/actions";
@@ -11,6 +12,7 @@ export default async function BackofficeArticleDetailPage({
   params: Promise<{ id: string }>;
   searchParams: Promise<{ notice?: string; type?: string }>;
 }) {
+  await requireBackofficeAccess();
   const { id } = await params;
   const { notice, type } = await searchParams;
   const article = await getBackofficeArticleById(id);

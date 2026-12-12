@@ -1,3 +1,5 @@
+import "server-only";
+import { requireBackofficeAccess } from "@/lib/supabase/backoffice";
 import { getPublicationWeight } from "@/lib/articles";
 import { createSupabaseAdminClient, getArticleTags } from "@/lib/supabase/server";
 
@@ -125,6 +127,7 @@ export function normalizeSecondaryCategories(
 }
 
 export async function getBackofficeArticles() {
+  await requireBackofficeAccess();
   const adminClient = createSupabaseAdminClient();
 
   if (!adminClient) {
@@ -165,6 +168,7 @@ export async function getBackofficeArticles() {
 }
 
 export async function getBackofficeArticleById(id: string) {
+  await requireBackofficeAccess();
   const adminClient = createSupabaseAdminClient();
 
   if (!adminClient) {

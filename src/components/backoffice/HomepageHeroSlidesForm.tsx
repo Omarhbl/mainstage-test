@@ -180,7 +180,7 @@ export default function HomepageHeroSlidesForm({
                       updateSlide(index, "href", event.target.value)
                     }
                     className="mt-2 h-[50px] w-full rounded-[12px] border border-black/10 bg-white px-4 outline-none focus:border-[#CE2127]"
-                    placeholder="https://themainstagent.com/articles/your-article"
+                    placeholder="/articles/your-article"
                   />
                 </label>
 
