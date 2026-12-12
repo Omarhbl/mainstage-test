@@ -1,0 +1,9 @@
+# SEC-07: public endpoint protections
+
+Reuse existing distributed Supabase CAS limiter; no new dependencies or infrastructure. Guestlist now permits five attempts per IP per ten minutes; public read endpoints share 600 per ten minutes; heartbeat allows five per ten minutes. Trusted ingress IP rules and salted IP digests remain unchanged. Errors are private/no-store; successful radio responses cache for eight seconds, including upstream fetch caching. Station allowlist includes main/rap/korean (Afro stays unavailable). Remove radio cache-busting timestamp. Reject repeated/unknown query fields and unknown/non-string contact/guestlist JSON fields. Invalid guestlist email is checked before database limiter and returns 400. Duplicate emails retain identical success text. Add honeypot on both guestlist forms.
+
+Turnstile integration is prepared: when NEXT_PUBLIC_TURNSTILE_SITE_KEY and TURNSTILE_SECRET_KEY are supplied, frontend renders managed widget and backend validates success/action/hostname. Without these settings, existing distributed limits and honeypot remain active; Turnstile is NOT claimed active. Operator must create a Turnstile widget for www/apex and set both variables together. This external setup is a remaining acceptance gap; no dashboard changes or secret retrieval performed.
+
+Inventory guarded: public-articles, site-settings, feeds/heartbeat, instagram-highlights, radio/now-playing; contact/guestlist already used distributed protection. Public reads behind a shared edge cache are limited on origin misses (cached reads do not run the limiter). Consider platform Firewall for all-request enforcement; not configured here.
+
+Tests: security suite includes sixth guestlist attempt ->429 and unknown-field rejection; radio invalid station ->400; production build and frontend submission-shape checks. Actual Turnstile success/expiry/replay requires operator configuration. No public form submissions sent to production.
