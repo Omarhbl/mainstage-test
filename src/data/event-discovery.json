@@ -1,25 +1,12 @@
 {
   "version": 1,
-  "syncedAt": "2026-12-12T23:19:30.324Z",
+  "syncedAt": "2026-12-13T23:02:27.357Z",
   "sources": [
     {
       "id": "iticket",
-      "checkedAt": "2026-12-12T23:19:30.324Z",
+      "checkedAt": "2026-12-13T23:02:27.357Z",
       "error": null,
       "items": [
-        {
-          "id": "iticket-https://iticket.ma/events/concerts/rnboi-and-elgrandetoto-en-concert-a-rabat",
-          "title": "RNBOI & ELGRANDETOTO – En concert à Rabat",
-          "releaseDate": "2026-12-13",
-          "image": "https://cdn.iticket.ma/cdn-cgi/image/width=700,height=700,quality=75,format=webp/event/square_card/i3J91dV1bh0nvsEda6QvfBIK0MRkTK3q.png",
-          "href": "https://iticket.ma/events/concerts/rnboi-and-elgrandetoto-en-concert-a-rabat",
-          "venue": "",
-          "city": "Rabat",
-          "sources": [
-            "iticket"
-          ],
-          "observedAt": "2026-12-12T23:19:30.324Z"
-        },
         {
           "id": "iticket-https://iticket.ma/events/sport/morocco-football-scouting-rabat-dec-2026",
           "title": "Morocco football scouting Rabat DEC 2026",
@@ -31,7 +18,7 @@
           "sources": [
             "iticket"
           ],
-          "observedAt": "2026-12-12T23:19:30.324Z"
+          "observedAt": "2026-12-13T23:02:27.357Z"
         }
       ],
       "drafts": [
@@ -48,10 +35,20 @@
     },
     {
       "id": "ticket",
-      "checkedAt": "2026-12-12T23:19:30.324Z",
+      "checkedAt": "2026-12-13T23:02:27.357Z",
       "error": null,
       "items": [],
       "drafts": [
+        {
+          "url": "https://www.ticket.ma/ticket/concerts/4394/concert-de-musique-classique-2026",
+          "title": "Concert de musique classique - Casablanca",
+          "reasons": [
+            "Event heading needs verification",
+            "Missing or conflicting event date",
+            "Poster needs verification"
+          ],
+          "evidence": "**UN GRAND CONCERT DE MUSIQUE CLASSIQUE AVEC : LE CARDELLINO STREICHQUARTETT D’ALLEMANGE ET KIMBALL GALLAGHER AU PIANO**\n\n**A l’occasion du 70ème Anniversaire des relations diplomatiques entre l’Allemagne et le Royaume du Maroc, L'Association\"AnouArts\" en partenariat avec l’Association \"88 INTERNATIONAL\", l’Institut Marocain des Relations Internationales \"IMRI\" et le Complexe Culturel Zefzaf du Maârif organisent , le Mecredi 07 Octobre 2026 à 19h00, un grand concert de Musique Classique avec: Le Cardellino Streichquartett d’Allemange Et KIMBALL GALLAGHER au PIANO**\n\n**CARDELLINO STREICHQUARTETT**\n\nFondé par quatre musiciens des plus grandes formations orchestrales allemandes, le « Cardellino Streichquartett » reunit les violonistes Johannes Krause et Clemens Ratajczak, l'altiste Juan Urena Hevia et le violoncelliste Emanuel Matz. Le concert inclut aussi deux clubs de musique de Morocco 88 ainsi que la chorale de Morocco88 et le clarinettiste Adil Loissame, toute en collaboration avec le quatuor à cordes.\n\n**KIMBALL GALLAGHER - PIANO**\n\nKimball Gallagher est pianiste de concert, compositeur et fondateur de 88 International, une ONG américaine qui utilise la musique comme outil d'aut"
+        },
         {
           "url": "https://www.ticket.ma/ticket/concerts/4536/immersion-musical-intemporelle-adnane-matrone-2026",
           "title": "L'IMMERSION MUSICAL INTEMPORELLE - ADNANE MATRONE - Casablanca",
@@ -63,50 +60,20 @@
           "evidence": "L'IMMERSION MUSICAL INTEMPORELLE EN CHŒUR EST POUR BIENTÔT.\n\nLe 21 décembre 2026 à 20H, le temps va s'arrêter au Carré d'Or.\n\nLa Fondation du Patrimoine Musical Marocain (FPMM) vous donne rendez-vous pour une :\n\n•⁠ ⁠Soirée exceptionnelle,\n\n•⁠ ⁠Une traversée de l'âme du Maroc\n\nLe Maestro Matrone Adnane et son Orchestre nous feront revivre les trésors de notre Patrimoine Imatériel Ancestral\n\nNous allons revisiter les meilleurs moments des 8 soirées de la saison 2026.\n\nCe sera une clôture en apothéose dans un style différent.\n\nSauf que ce soir-là, vous ne serez pas que spectateurs passifs.\n\nVOUS SEREZ LES STARS PROTAGONISTES.*\n\n•⁠ ⁠Un concert participatif.\n\n•⁠ ⁠C'est VOUS qui chanterez en chœur.\n\n•⁠ ⁠C'est VOUS qui danserez.\n\n•⁠ ⁠C'est VOUS qui ferez vibrer Le Carré d'Or.\n\n•⁠ ⁠Nous chanterons ce que nos grands-parents nous ont transmis.\n\n•⁠ ⁠Nous danserons ce que nos ancêtres ont dansé.\n\n•⁠ ⁠Nous ferons vivre ce qui ne doit jamais disparaître.\n\nSalle des Fêtes Le Carré d'Or - Oasis- Casablanca\n\nLundi 21 Décembre 2026, 20H, une date à retenir\n\n1000 places seulement\n\n•⁠ ⁠Places limitées mais Patrimoine illimité.\n\n•⁠ ⁠Vive le Maroc\n\n•⁠ ⁠Vive le Patrimoine Marocain\n\n•⁠ ⁠Vivent les Déposit"
         },
         {
-          "url": "https://www.ticket.ma/ticket/concerts/4508/hasba-groove-live-rabat-2027",
-          "title": "HASBA GROOVE LIVE À RABAT",
+          "url": "https://www.ticket.ma/ticket/festivals/4382/festival-international-du-caftan-maroc-2026",
+          "title": "FESTIVAL INTERNATIONAL DU CAFTAN MAROC — 11ème ÉDITION - Casablanca Sud",
           "reasons": [
             "Event heading needs verification",
             "Missing or conflicting event date",
             "Poster needs verification"
           ],
-          "evidence": "**خبر اللي كان كيتسناه كاع جمهور الرباط وسلا وصل!**\n\nفرقة حصبة كروڤ (HASBA GROOVE) جاية تشعل قاعة باحنيني نهار السبت 23 يناير 2027!\n\nإذا كنتي باغي تخرج من الروتين، تفرّغ كاع الطاقة اللي فيك، وتعيش أجواء ديال الهبال والنشاط النقي... هادي هي ليلتك!\n\n⚠️ ملاحظة: القاعة محدودة والتذاكر بدات كتسالي فـ Ticket.ma.\n\nجمع الكليك ديالك، قطعو التيكيات دابا، ووجدو راسكم لليلة للتاريخ!\n\nVendredi 11 Décembre 2026\n\nComplexe sportif Mohamed V- Casablanca\n\nÀ partir de 250 MAD\n\nSamedi 12 Décembre 2026\n\nThéâtre National Mohammed V- Rabat\n\nÀ partir de 200 MAD\n\nDimanche 13 Décembre 2026\n\nSofitel Rabat- Rabat\n\nÀ partir de 300 MAD\n\nSamedi 19 Décembre 2026\n\nThéâtre abdessamad kenfaoui- Casablanca\n\nDimanche 20 Décembre 2026\n\nSalle de Fête Riad El Asmar- Casablanca\n\nÀ partir de 350 MAD\n\nSalle couverte Al Bachir- Mohammédia\n\nÀ partir de 150 MAD\n\nLundi 21 Décembre 2026\n\nLe Carré d'Or- Casablanca\n\nSamedi 26 Décembre 2026\n\nMarriott- Rabat\n\nÀ partir de 370 MAD\n\nComplexe Culturel Al Hassani- Casablanca\n\nPalais des Festivals et des Congrès- Marrakech\n\nJeudi 31 Décembre 2026\n\nHôtel Hilton Garden Inn- Casablanca Sud\n\nÀ partir de 850 MAD\n\nSamedi 2 Janvier 2027\n\nÀ partir de 220 MAD\n\nDimanche 17 Janvier 2027\n\nSalle Kahra"
-        },
-        {
-          "url": "https://www.ticket.ma/ticket/spectacles/4181/sergio-cortes-michael-jackson-celebration-casablanca-2026",
-          "title": "SERGIO CORTÉS - MICHAEL CELEBRATION - Casablanca",
-          "reasons": [
-            "Event heading needs verification",
-            "Missing or conflicting event date",
-            "Poster needs verification"
-          ],
-          "evidence": "**LE PLUS GRAND HOMMAGE AU KING OF POP**\n\nReprésentation Unique et Exceptionnelle au Maroc\n\n« Fermez les yeux… Michael Jackson est de retour. »\n\n**PRÉSENTATION**\n\nLe Roi de la Pop continue de faire rêver des millions de fans à travers le monde.\n\nSergio Cortés est aujourd’hui considéré comme l’un des plus impressionnants interprètes de Michael Jackson. Sa ressemblance physique saisissante, sa voix troublante, son énergie et sa maîtrise parfaite des chorégraphies ont fait de lui une référence internationale auprès des admirateurs du King of Pop.\n\nChoisi dans les années 90 par Michael Jackson lui-même pour plusieurs apparitions et campagnes promotionnelles, Sergio Cortés perpétue depuis plus de vingt ans l’héritage de l’artiste le plus emblématique de l’histoire de la musique.\n\nAprès avoir conquis les plus grandes scènes internationales et fait vibrer des milliers de spectateurs à travers le monde, il arrive enfin au Maroc avec **MICHAEL CELEBRATION**, un spectacle exceptionnel.\n\nPendant près de deux heures, revivez les plus grands succès :  \nBillie Jean, Thriller, Beat It, Smooth Criminal, Black or White, Heal The World, Human Nature, Man In The Mirror, They Don’t Care About Us, et b"
-        },
-        {
-          "url": "https://www.ticket.ma/ticket/spectacles/4550/concert-solidaire-la-chorale-du-bonheur-chorale-casasawt-decembre-2026",
-          "title": "La Chorale du #Bonheur & CasaSawt - Casablanca",
-          "reasons": [
-            "Event heading needs verification",
-            "Missing or conflicting event date",
-            "Poster needs verification"
-          ],
-          "evidence": "**Un rendez-vous musical d’exception placé sous le signe du partage, le mardi 15 décembre 2026 au Studio des Arts Vivants**\n\n**Casablanca, le 30 novembre 2026** — Le Studio des Arts Vivants de Casablanca accueillera, le **mardi 15 décembre 2026 à 20h00**, la **troisième édition** du concert solidaire **La Chorale du Bonheur**, un rendez-vous artistique et humain imaginé par **Kenza Lahbabi**, fondatrice du label **#Bonheur**, et **Bahia Waxas**, chanteuse professionnelle. Pour cette édition inédite, La Chorale du Bonheur partagera la scène avec la **Chorale CasaSawt**, placée sous la direction du maestro **Adnane Matrone**, dans un élan commun en soutien à la **Fondation Oum Keltoum**.\n\n**Une rencontre chorale inédite au service d’une grande cause**\n\nCette troisième édition marque une nouvelle étape dans l’histoire de l’événement en réunissant, le temps d’une soirée exceptionnelle, deux ensembles vocaux emblématiques de la scène casablancaise :\n\n**La Chorale du Bonheur**, dirigée par **Bahia Waxas**, qui rassemble des femmes passionnées engagées tout au long de l’année pour transmettre sur scène une énergie lumineuse, authentique et porteuse de sens.\n\n**La Chorale CasaSawt**, sous "
-        },
-        {
-          "url": "https://www.ticket.ma/ticket/concerts/4056/le-festival-international-du-caftan-maroc-2026",
-          "title": "Le Festival International du Caftan Maroc - Casablanca",
-          "reasons": [
-            "Event heading needs verification",
-            "Missing or conflicting event date",
-            "Poster needs verification"
-          ],
-          "evidence": "Le Festival International du Caftan Maroc revient pour sa 10ème édition, un événement prestigieux célébrant l’élégance et le savoir-faire du caftan marocain. Cette édition exceptionnelle se tiendra le dimanche 26 avril 2026 à partir du 18h30 à l’Hôtel DoubleTree by Hilton Casablanca.\n\nle festival accueillera plusieurs artistes de renom tels que :  \nMohamed Rifai  \nBadr Soultan  \nAdil Echbiy  \nWassima Elmail\n\npour une soirée alliant mode, musique et culture marocaine dans une ambiance festive et élégante.\n\nVendredi 11 Décembre 2026\n\nComplexe sportif Mohamed V- Casablanca\n\nÀ partir de 250 MAD\n\nSamedi 12 Décembre 2026\n\nThéâtre National Mohammed V- Rabat\n\nÀ partir de 200 MAD\n\nDimanche 13 Décembre 2026\n\nSofitel Rabat- Rabat\n\nÀ partir de 300 MAD\n\nSamedi 19 Décembre 2026\n\nThéâtre abdessamad kenfaoui- Casablanca\n\nDimanche 20 Décembre 2026\n\nSalle de Fête Riad El Asmar- Casablanca\n\nÀ partir de 350 MAD\n\nSalle couverte Al Bachir- Mohammédia\n\nÀ partir de 150 MAD\n\nLundi 21 Décembre 2026\n\nLe Carré d'Or- Casablanca\n\nSamedi 26 Décembre 2026\n\nMarriott- Rabat\n\nÀ partir de 370 MAD\n\nComplexe Culturel Al Hassani- Casablanca\n\nPalais des Festivals et des Congrès- Marrakech\n\nSamedi 2 Janvier 2027\n\nÀ partir"
+          "evidence": "Le Festival International du Caftan Maroc revient pour sa 11ème édition, un rendez-vous prestigieux dédié à la célébration de l’élégance, de la créativité et du savoir-faire exceptionnel du caftan marocain.\n\nCette édition exceptionnelle se tiendra le samedi 28 novembre 2026 à partir de 19h00, à l’Hôtel Hilton Garden Inn Casablanca Sud.\n\nPour cette nouvelle édition, le festival vous réserve une soirée unique mêlant mode, musique, culture et glamour marocain, avec la participation de prestigieux artistes :  \n✨ Cheb Amrou  \n✨ Five Star  \n✨ Kamilia Chibi\n\nAnimer par :\n\n✨ Sahar Elmaataoui  \n✨ Khaoula Belsaleh\n\nAmbiance musicale : DJ Bishop\n\nUne soirée d’exception placée sous le signe de l’élégance et de la fête, réunissant créateurs, mannequins, artistes et passionnés du patrimoine marocain.\n\nUne soirée exceptionnelle à ne pas manquer !\n\nSamedi 12 Décembre 2026\n\nSocial Dining Club- Casablanca\n\nÀ partir de 390 MAD\n\nSamedi 19 Décembre 2026\n\nLa Cale at Dhow- Rabat\n\nÀ partir de 200 MAD\n\nHôtel Kenzi Solazur Tanger- Tanger\n\nInscrivez-vous à la newsletter Ticket.ma pour que vous soyez alertés en amont des meilleurs plans, spectacles, concerts, festivals, etc.\n\nUn problème technique a interromp"
         }
       ]
     },
     {
       "id": "webook",
-      "checkedAt": "2026-12-12T23:19:30.324Z",
+      "checkedAt": "2026-12-13T23:02:27.357Z",
       "error": null,
       "items": [],
       "drafts": [
@@ -125,7 +92,7 @@
     },
     {
       "id": "eventsma",
-      "checkedAt": "2026-12-12T23:19:30.324Z",
+      "checkedAt": "2026-12-13T23:02:27.357Z",
       "error": null,
       "items": [],
       "drafts": [
