@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "syncedAt": "2026-12-15T03:59:07.287Z",
+  "syncedAt": "2026-12-16T03:06:03.006Z",
   "sources": [
     {
       "id": "iticket",
-      "checkedAt": "2026-12-15T03:59:07.287Z",
+      "checkedAt": "2026-12-16T03:06:03.006Z",
       "error": null,
       "items": [],
       "drafts": [
@@ -21,7 +21,7 @@
     },
     {
       "id": "ticket",
-      "checkedAt": "2026-12-15T03:59:07.287Z",
+      "checkedAt": "2026-12-16T03:06:03.006Z",
       "error": null,
       "items": [],
       "drafts": [
@@ -78,25 +78,42 @@
     },
     {
       "id": "webook",
-      "checkedAt": "2026-12-15T03:59:07.287Z",
-      "error": null,
-      "items": [],
-      "drafts": []
-    },
-    {
-      "id": "eventsma",
-      "checkedAt": "2026-12-15T03:59:07.287Z",
+      "checkedAt": "2026-12-16T03:06:03.006Z",
       "error": null,
       "items": [],
       "drafts": [
         {
-          "url": "https://events.ma/concerts-festivals/hamza-said-sanhaji-casablanca",
-          "title": "Hamza & Said Sanhaji - Casablanca",
+          "url": "https://webook.com/ma/rabat/sports-event/events/u17-m12-2jun",
+          "title": "U-17 AFCON Morocco 2026 Semi-Final Official Tickets",
           "reasons": [
+            "Page content unavailable",
+            "Event heading needs verification",
+            "Missing or conflicting event date",
+            "Moroccan location needs verification",
             "Poster needs verification"
           ],
-          "evidence": "![](https://events.ma/assets/imgs/headers/header-bg.jpg)\n\nConcerts & Festivals\n\n# Hamza & Said Sanhaji - Casablanca\n\n### Share\n\n## About\n\nSaïd Sanhaji and his son Hamza Sanhaji together on stage in Casablanca! \"Same roots… same tune\": a father and son share their love of music for one unique evening. Join us on Sunday, January 17th, 2027 at Megarama Casablanca for a meeting of two generations, where heritage and emotion are at the heart of the show. An Inaya Prod production. Book your tickets at [events.ma](http://events.ma) or call 06 45 86 51 13!\n\n- Interface friendly\n- Payment secure\n- Wide variety of events\n- Customer support responsive"
+          "evidence": "U-17 AFCON Morocco 2026. Venue: Stade Moulay Hassan, Rabat, Morocco🎟️. December at 7:00 PM to 9:00 PM Little Chef Challenge: The Mystery Box Riyadh, Fun things"
         },
+        {
+          "url": "https://webook.com/en/ma/casablanca/music-events/events/tbd-casa-26",
+          "title": "TDB ( Mauvais Djo - Mc Yoshi - Kokosvoice ) en concert à Casablanca",
+          "reasons": [
+            "Page content unavailable",
+            "Event heading needs verification",
+            "Missing or conflicting event date",
+            "Moroccan location needs verification",
+            "Poster needs verification"
+          ],
+          "evidence": "Triangle des Bermudes (Mauvais Djo, Mc Yoshi, Kokosvoice) performing in Casablanca. Tuesday, December 22, 2026 🚪 6:00 PM: Doors Open 🔥 7:30 PM: Show Starts 📍"
+        }
+      ]
+    },
+    {
+      "id": "eventsma",
+      "checkedAt": "2026-12-16T03:06:03.006Z",
+      "error": null,
+      "items": [],
+      "drafts": [
         {
           "url": "https://events.ma/theatre-royal-de-rabat/marwan-khoury-carole-samaha",
           "title": "Marwan Khoury & Carole Samaha AU THÉÂTRE ROYAL DE RABAT",
@@ -104,23 +121,6 @@
             "Poster needs verification"
           ],
           "evidence": "![](https://s3.eu-north-1.amazonaws.com/events.ma/events/12-2026/1651/af653245-2893-4b1b-8a20-c33f634205c3-1796840349-Ws9m.webp)\n\nTHÉÂTRE ROYAL DE RABAT\n\n# Marwan Khoury & Carole Samaha AU THÉÂTRE ROYAL DE RABAT\n\n### Partager\n\n## À propos\n\n**Marwan Khoury & Carole Samaha · Deux concerts en un soir au Théâtre Royal de Rabat**\n\nLe vendredi 8 janvier 2027, le Théâtre Royal de Rabat vous offre deux concerts en une seule soirée.\n\nSur la même scène, deux grandes voix de la chanson libanaise se succèdent, chacune avec son propre concert et ses musiciens.\n\nCarole Samaha, chanteuse et actrice parmi les plus aimées de la scène libanaise, ouvre la soirée avec ses plus grands titres. Marwan Khoury, auteur, compositeur et interprète des plus belles chansons romantiques du monde arabe, prend ensuite le relais pour un concert intime et passionné.\n\nDeux artistes, deux univers, une soirée unique à ne pas manquer.\n\n**Informations pratiques**Date : vendredi 8 janvier 2027\n\nDébut du concert : 20h30\n\nFermeture des portes : 20h20. Aucune entrée ne sera possible après cette heure.\n\nLieu : Théâtre Royal de Rabat\n\nPlaces numérotées. La porte d'entrée est indiquée sur chaque billet.  \nRéservez vos billets d"
-        },
-        {
-          "url": "https://events.ma/theatre-humour/coco-makmak-27-01-27",
-          "title": "COCO MAKMAK - BIG TIME À RABAT",
-          "reasons": [
-            "Poster needs verification"
-          ],
-          "evidence": "![](https://events.ma/assets/imgs/headers/header-bg.jpg)\n\nThéâtre & Humour\n\n# COCO MAKMAK - BIG TIME À RABAT\n\n### Share\n\n## About\n\nAprès deux soldout en 2025, Coco Makmak revient avec son humour tranchant et son franc-parler. Elle décortique les contradictions culturelles dans un one-woman-show explosif. Big Time fait rire, bouscule les idées reçues et questionne, en disant tout haut ce que l’on pense tout bas.\n\nBig Time, c’est 1h15 d’humour sans filtre signé Coco Makmak. Entre tabous familiaux, mariages mixtes et chocs culturels, elle transforme les contradictions du quotidien en rires contagieux. Un spectacle aussi drôle que piquant !\n\nRendez-vous le:\n\n📅 Date : 27 janvier 2027\n\n📍 Lieu : INSMAC - à côté du théâtre Mohamed V, Rabat\n\n🕚 Horaires : 20H30\n\n- Interface friendly\n- Payment secure\n- Wide variety of events\n- Customer support responsive"
-        },
-        {
-          "url": "https://events.ma/concerts-festivals/adam-02-01-27",
-          "title": "Adam et Hatim Ammor en concert à Casablanca",
-          "reasons": [
-            "Missing or conflicting event date",
-            "Poster needs verification"
-          ],
-          "evidence": "![](https://s3.eu-north-1.amazonaws.com/events.ma/events/09-2026/1481/42aa85ae-9a6b-4402-8009-048b4b9c3bfb-1789580722-ynI3.webp)\n\nConcerts & Festivals\n\n# Adam et Hatim Ammor en concert à Casablanca\n\n### Partager\n\n## À propos\n\nSoirée du Nouvel An avec Adam et Hatim Ammor ! Commencez la nouvelle année en musique le 2 janvier à 20h30 à la Salle Couverte du Complexe Sportif Mohamed V de Casablanca. Deux des voix les plus aimées du public marocain se partagent la scène pour une soirée festive, pleine d'émotion et de belles chansons. Une grande célébration pour accueillir l'année nouvelle. Organisé par Pavillon Culture et GY Prod (\"Feel the show\"). Réservez vos billets sur [events.ma](http://events.ma) !\n\n- Interface conviviale\n- Paiement sécurisé\n- Grande variété d'événements\n- Support client réactif"
         }
       ]
     }
