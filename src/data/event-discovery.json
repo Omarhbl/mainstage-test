@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "syncedAt": "2026-12-18T14:18:13.916Z",
+  "syncedAt": "2026-12-19T13:30:20.597Z",
   "sources": [
     {
       "id": "iticket",
-      "checkedAt": "2026-12-18T14:18:13.916Z",
+      "checkedAt": "2026-12-19T13:30:20.597Z",
       "error": null,
       "items": [],
       "drafts": [
@@ -21,23 +21,9 @@
     },
     {
       "id": "ticket",
-      "checkedAt": "2026-12-18T14:18:13.916Z",
+      "checkedAt": "2026-12-19T13:30:20.597Z",
       "error": null,
-      "items": [
-        {
-          "id": "ticket-https://www.ticket.ma/ticket/concerts/4536/immersion-musical-intemporelle-adnane-matrone-2026",
-          "title": "L'IMMERSION MUSICAL INTEMPORELLE - ADNANE MATRONE - Casablanca",
-          "releaseDate": "2026-12-21",
-          "image": "https://ticket-assets.s3.us-east-1.amazonaws.com/categories/1795707557413-k10jsqs2aqj.jpg",
-          "href": "https://www.ticket.ma/ticket/concerts/4536/immersion-musical-intemporelle-adnane-matrone-2026",
-          "venue": "",
-          "city": "Casablanca",
-          "sources": [
-            "ticket"
-          ],
-          "observedAt": "2026-12-16T18:17:00.406Z"
-        }
-      ],
+      "items": [],
       "drafts": [
         {
           "url": "https://www.ticket.ma/ticket/concerts/4394/concert-de-musique-classique-2026",
@@ -63,11 +49,9 @@
           "url": "https://www.ticket.ma/ticket/underground/3845/gnawa-diffusion-en-concert-a-rabat-2026",
           "title": "Whitney Houston: The Live Experience – Rabat",
           "reasons": [
-            "Event heading needs verification",
-            "Missing or conflicting event date",
-            "Poster needs verification"
+            "Missing or conflicting event date"
           ],
-          "evidence": "Plongez dans l’univers intemporel de Whitney Houston à travers un spectacle live exceptionnel qui célèbre l’une des plus grandes voix de tous les temps.\n\nWhitney Houston: The Live Experience vous invite à revivre ses plus grands succès dans une performance vibrante, portée par une voix puissante et une scénographie immersive. De I Will Always Love You à I Wanna Dance with Somebody, en passant par Greatest Love of All, chaque moment est conçu pour faire renaître l’émotion, la nostalgie et la magie de ses concerts mythiques.\n\nAccompagné de musiciens live et d’une production soignée, ce show est bien plus qu’un concert : c’est une véritable expérience artistique, fidèle à l’héritage de Whitney Houston. **\\*PLACEMENT LIBRE**\n\nVendredi 8 Janvier 2027\n\nPalais des Festivals et des Congrès- Marrakech\n\nÀ partir de 300 MAD\n\nSamedi 9 Janvier 2027\n\nThéâtre National Mohammed V- Rabat\n\nInscrivez-vous à la newsletter Ticket.ma pour que vous soyez alertés en amont des meilleurs plans, spectacles, concerts, festivals, etc.\n\nUn problème technique a interrompu l'affichage de cette page. Vos informations sont en sécurité."
+          "evidence": "![](/ticket-logo.png)\n![cart](/_next/static/media/cart-new.4abf04c3.svg)\n![](/_next/static/media/heart-line.d8ca5ba1.svg)\n![cart](/_next/static/media/cart-new.4abf04c3.svg)\n![](https://ticket-assets.s3.us-east-1.amazonaws.com/categories/1775123279624-3pvl6aq9pm6.png)\n![cart](/_next/static/media/Map.8fc787d4.svg)\n![cart](/_next/static/media/Calendar.360b867e.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![Whitney Houston: The Live Experience – Rabat](https://ticket-assets.s3.us-east-1.amazonaws.com/categories/1775123279624-3pvl6aq9pm6.png)\n\n# Whitney Houston: The Live Experience – Rabat\n\n### \n\n![cart](/_next/static/media/Map.8fc787d4.svg)\n![cart](/_next/static/media/Calendar.360b867e.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n\nPlongez dans l’univers intemporel de Whitney Houston à travers un spectacle live exceptionnel qui célèbre l’une des plus grandes voix de tous les temps.\n\nWhitney Houston: The Live Experience vous invite à revivre ses plus grands succès dans une performance vibrante, portée par une voix puissante et une scénographie immersive. De I Wi"
         },
         {
           "url": "https://www.ticket.ma/ticket/concerts/4467/rnboi-rabat-decembre-2026",
@@ -78,7 +62,7 @@
           "evidence": "![](/ticket-logo.png)\n![cart](/_next/static/media/cart-new.4abf04c3.svg)\n![](/_next/static/media/heart-line.d8ca5ba1.svg)\n![cart](/_next/static/media/cart-new.4abf04c3.svg)\n![](https://ticket-assets.s3.us-east-1.amazonaws.com/categories/1794675685066-uc44ngauvy.png)\n![cart](/_next/static/media/Map.8fc787d4.svg)\n![cart](/_next/static/media/Calendar.360b867e.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![ELGRANDETOTO X RNBOI : LIVE À RABAT](https://ticket-assets.s3.us-east-1.amazonaws.com/categories/1794675685066-uc44ngauvy.png)\n\n# ELGRANDETOTO X RNBOI : LIVE À RABAT\n\n### \n\n![cart](/_next/static/media/Map.8fc787d4.svg)\n![cart](/_next/static/media/Calendar.360b867e.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n\nDeux des voix les plus suivies de la nouvelle scène marocaine partagent la même affiche ! RNBOI et ElGrandeToto débarquent à Rabat pour un concert événement dans un cadre d’exception.Rendez-vous à partir de 18h00 pour une soirée musicale à ne pas manquer !  \n  \nD’un côté, l’univers RnB sombre et sensible de RNBOI, ses mélodies planantes et ses flows soi"
         },
         {
-          "url": "https://www.ticket.ma/ticket/concerts/4539/el-grande-toto-najm-mohamedia-2026",
+          "url": "https://www.ticket.ma/ticket/concerts/4539/el-grande-toto-mohamedia-2026",
           "title": "EL GRANDE TOTO & NAJM - Mohammedia",
           "reasons": [
             "Missing or conflicting event date",
@@ -90,14 +74,14 @@
     },
     {
       "id": "webook",
-      "checkedAt": "2026-12-18T14:18:13.916Z",
+      "checkedAt": "2026-12-19T13:30:20.597Z",
       "error": null,
       "items": [],
       "drafts": []
     },
     {
       "id": "eventsma",
-      "checkedAt": "2026-12-18T14:18:13.916Z",
+      "checkedAt": "2026-12-19T13:30:20.597Z",
       "error": null,
       "items": [],
       "drafts": [
