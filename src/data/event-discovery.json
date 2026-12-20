@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "syncedAt": "2026-12-19T13:30:20.597Z",
+  "syncedAt": "2026-12-20T13:41:53.911Z",
   "sources": [
     {
       "id": "iticket",
-      "checkedAt": "2026-12-19T13:30:20.597Z",
+      "checkedAt": "2026-12-20T13:41:53.911Z",
       "error": null,
       "items": [],
       "drafts": [
@@ -21,20 +21,10 @@
     },
     {
       "id": "ticket",
-      "checkedAt": "2026-12-19T13:30:20.597Z",
+      "checkedAt": "2026-12-20T13:41:53.911Z",
       "error": null,
       "items": [],
       "drafts": [
-        {
-          "url": "https://www.ticket.ma/ticket/concerts/4394/concert-de-musique-classique-2026",
-          "title": "Concert de musique classique - Casablanca",
-          "reasons": [
-            "Event heading needs verification",
-            "Missing or conflicting event date",
-            "Poster needs verification"
-          ],
-          "evidence": "**UN GRAND CONCERT DE MUSIQUE CLASSIQUE AVEC : LE CARDELLINO STREICHQUARTETT D’ALLEMANGE ET KIMBALL GALLAGHER AU PIANO**\n\n**A l’occasion du 70ème Anniversaire des relations diplomatiques entre l’Allemagne et le Royaume du Maroc, L'Association\"AnouArts\" en partenariat avec l’Association \"88 INTERNATIONAL\", l’Institut Marocain des Relations Internationales \"IMRI\" et le Complexe Culturel Zefzaf du Maârif organisent , le Mecredi 07 Octobre 2026 à 19h00, un grand concert de Musique Classique avec: Le Cardellino Streichquartett d’Allemange Et KIMBALL GALLAGHER au PIANO**\n\n**CARDELLINO STREICHQUARTETT**\n\nFondé par quatre musiciens des plus grandes formations orchestrales allemandes, le « Cardellino Streichquartett » reunit les violonistes Johannes Krause et Clemens Ratajczak, l'altiste Juan Urena Hevia et le violoncelliste Emanuel Matz. Le concert inclut aussi deux clubs de musique de Morocco 88 ainsi que la chorale de Morocco88 et le clarinettiste Adil Loissame, toute en collaboration avec le quatuor à cordes.\n\n**KIMBALL GALLAGHER - PIANO**\n\nKimball Gallagher est pianiste de concert, compositeur et fondateur de 88 International, une ONG américaine qui utilise la musique comme outil d'aut"
-        },
         {
           "url": "https://www.ticket.ma/ticket/spectacles/3955/lalla-kenza-casablanca-fevrier-2026",
           "title": "LALLA KENZA - CASABLANCA",
@@ -62,7 +52,7 @@
           "evidence": "![](/ticket-logo.png)\n![cart](/_next/static/media/cart-new.4abf04c3.svg)\n![](/_next/static/media/heart-line.d8ca5ba1.svg)\n![cart](/_next/static/media/cart-new.4abf04c3.svg)\n![](https://ticket-assets.s3.us-east-1.amazonaws.com/categories/1794675685066-uc44ngauvy.png)\n![cart](/_next/static/media/Map.8fc787d4.svg)\n![cart](/_next/static/media/Calendar.360b867e.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![ELGRANDETOTO X RNBOI : LIVE À RABAT](https://ticket-assets.s3.us-east-1.amazonaws.com/categories/1794675685066-uc44ngauvy.png)\n\n# ELGRANDETOTO X RNBOI : LIVE À RABAT\n\n### \n\n![cart](/_next/static/media/Map.8fc787d4.svg)\n![cart](/_next/static/media/Calendar.360b867e.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n\nDeux des voix les plus suivies de la nouvelle scène marocaine partagent la même affiche ! RNBOI et ElGrandeToto débarquent à Rabat pour un concert événement dans un cadre d’exception.Rendez-vous à partir de 18h00 pour une soirée musicale à ne pas manquer !  \n  \nD’un côté, l’univers RnB sombre et sensible de RNBOI, ses mélodies planantes et ses flows soi"
         },
         {
-          "url": "https://www.ticket.ma/ticket/concerts/4539/el-grande-toto-mohamedia-2026",
+          "url": "https://www.ticket.ma/ticket/concerts/4539/el-grande-toto-najm-mohamedia-2026",
           "title": "EL GRANDE TOTO & NAJM - Mohammedia",
           "reasons": [
             "Missing or conflicting event date",
@@ -74,14 +64,14 @@
     },
     {
       "id": "webook",
-      "checkedAt": "2026-12-19T13:30:20.597Z",
+      "checkedAt": "2026-12-20T13:41:53.911Z",
       "error": null,
       "items": [],
       "drafts": []
     },
     {
       "id": "eventsma",
-      "checkedAt": "2026-12-19T13:30:20.597Z",
+      "checkedAt": "2026-12-20T13:41:53.911Z",
       "error": null,
       "items": [],
       "drafts": [
