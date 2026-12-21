@@ -6,7 +6,7 @@ export const SITE_TITLE = "Mainstage | Moroccan Music, Events, Cinema & Culture"
 export const SITE_DESCRIPTION =
   "Discover Moroccan music, upcoming events, cinema releases, interviews, and culture stories on Mainstage. For the Culture. For the Industry.";
 export const SITE_LOCALE = "en_US";
-export const DEFAULT_OG_IMAGE_PATH = "/mainstage-logo.png";
+export const DEFAULT_OG_IMAGE_PATH = "/mainstage-share-v1.png";
 
 function normalizeSiteUrl(value: string) {
   const trimmed = value.trim();
@@ -147,7 +147,7 @@ export function buildOrganizationSchema() {
     "@type": "Organization",
     name: SITE_NAME,
     url: getSiteUrl(),
-    logo: getDefaultOgImage(),
+    logo: toAbsoluteUrl("/mainstage-logo.png"),
     sameAs: [
       "https://www.instagram.com/themainstagent",
       "https://www.tiktok.com/@themainstagent",
