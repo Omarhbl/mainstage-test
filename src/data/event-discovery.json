@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "syncedAt": "2026-12-20T13:41:53.911Z",
+  "syncedAt": "2026-12-21T17:07:21.058Z",
   "sources": [
     {
       "id": "iticket",
-      "checkedAt": "2026-12-20T13:41:53.911Z",
+      "checkedAt": "2026-12-21T17:07:21.058Z",
       "error": null,
       "items": [],
       "drafts": [
@@ -21,7 +21,7 @@
     },
     {
       "id": "ticket",
-      "checkedAt": "2026-12-20T13:41:53.911Z",
+      "checkedAt": "2026-12-21T17:07:21.058Z",
       "error": null,
       "items": [],
       "drafts": [
@@ -36,42 +36,56 @@
           "evidence": "La Compagnie Salma Meryem Chraibi revient à Casablanca le samedi 14 février à 19h30 au théâtre du complexe culturel Mohamed Zefzaf à Maarif présenter Lalla Kenza. Un spectacle de danse et de cirque inspiré de la légende de la première reine du Maroc, épouse de Moulay Idriss Ier. Il retrace le voyage mythique de ce dernier, du Hijaz jusqu’aux terres marocaines, à travers une fresque poétique mêlant chorégraphies, acrobaties et musique. Ce spectacle rend hommage à Lalla Kenza, figure clé de l’ancrage de l’histoire du Maroc et symbole de sagesse, de force et d’union.  \nCe spectacle est soutenu par le ministère de la jeunesse, de la culture et de la communication.\n\nMardi 15 Décembre 2026\n\nStudio des arts vivants- Casablanca\n\nÀ partir de 300 MAD\n\nSamedi 19 Décembre 2026\n\nSalle couverte Al Bachir- Mohammédia\n\nÀ partir de 100 MAD\n\nDimanche 20 Décembre 2026\n\nThéâtre abdessamad kenfaoui- Casablanca\n\nÀ partir de 180 MAD\n\nJeudi 24 Décembre 2026\n\nThéâtre Diwane Arts- Casablanca\n\nÀ partir de 130 MAD\n\nSamedi 26 Décembre 2026\n\nPetit Théâtre - Rôtisserie de la Paix- Marrakech\n\nMardi 5 Janvier 2027\n\nSalle Bahnini- Rabat\n\nÀ partir de 200 MAD\n\nSamedi 9 Janvier 2027\n\nComplexe Mohamed V- Casablanca\n\nÀ "
         },
         {
-          "url": "https://www.ticket.ma/ticket/underground/3845/gnawa-diffusion-en-concert-a-rabat-2026",
-          "title": "Whitney Houston: The Live Experience – Rabat",
+          "url": "https://www.ticket.ma/ticket/concerts/4057/soiree-aissaouia-yassine-jamai-2026",
+          "title": "Soirée Aissaouia - Yassine Jamaï - Rabat",
           "reasons": [
-            "Missing or conflicting event date"
+            "Missing or conflicting event date",
+            "Moroccan location needs verification"
           ],
-          "evidence": "![](/ticket-logo.png)\n![cart](/_next/static/media/cart-new.4abf04c3.svg)\n![](/_next/static/media/heart-line.d8ca5ba1.svg)\n![cart](/_next/static/media/cart-new.4abf04c3.svg)\n![](https://ticket-assets.s3.us-east-1.amazonaws.com/categories/1775123279624-3pvl6aq9pm6.png)\n![cart](/_next/static/media/Map.8fc787d4.svg)\n![cart](/_next/static/media/Calendar.360b867e.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![Whitney Houston: The Live Experience – Rabat](https://ticket-assets.s3.us-east-1.amazonaws.com/categories/1775123279624-3pvl6aq9pm6.png)\n\n# Whitney Houston: The Live Experience – Rabat\n\n### \n\n![cart](/_next/static/media/Map.8fc787d4.svg)\n![cart](/_next/static/media/Calendar.360b867e.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n\nPlongez dans l’univers intemporel de Whitney Houston à travers un spectacle live exceptionnel qui célèbre l’une des plus grandes voix de tous les temps.\n\nWhitney Houston: The Live Experience vous invite à revivre ses plus grands succès dans une performance vibrante, portée par une voix puissante et une scénographie immersive. De I Wi"
+          "evidence": "![](/ticket-logo.png)\n![cart](/_next/static/media/cart-new.4abf04c3.svg)\n![](/_next/static/media/heart-line.d8ca5ba1.svg)\n![cart](/_next/static/media/cart-new.4abf04c3.svg)\n![](https://static.ticket.ma/upload/events/4057/original_Large_17.png)\n![cart](/_next/static/media/Map.8fc787d4.svg)\n![cart](/_next/static/media/Calendar.360b867e.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![Soirée Aissaouia - Yassine Jamaï](https://static.ticket.ma/upload/events/4057/original_Large_17.png)\n\n# Soirée Aissaouia - Yassine Jamaï\n\n### \n\n![cart](/_next/static/media/Map.8fc787d4.svg)\n![cart](/_next/static/media/Calendar.360b867e.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n\nVenez découvrir la richesse du patrimoine musical et spirituel de la Taïfa Aïssawya sous la direction du jeune moqaddem Yassine El Jamai. Cet événement unique mettra en avant des chants et des rythmes traditionnels modernisés tout en respectant les racines ancestrales de l'art Aïssawi. Une soirée inoubliable vous attend, mêlant tradition et modernité dans une ambiance mystique et envoûtante.\n\nNe manquez "
         },
         {
-          "url": "https://www.ticket.ma/ticket/concerts/4467/rnboi-rabat-decembre-2026",
-          "title": "ELGRANDETOTO X RNBOI : LIVE À RABAT",
-          "reasons": [
-            "Missing or conflicting event date"
-          ],
-          "evidence": "![](/ticket-logo.png)\n![cart](/_next/static/media/cart-new.4abf04c3.svg)\n![](/_next/static/media/heart-line.d8ca5ba1.svg)\n![cart](/_next/static/media/cart-new.4abf04c3.svg)\n![](https://ticket-assets.s3.us-east-1.amazonaws.com/categories/1794675685066-uc44ngauvy.png)\n![cart](/_next/static/media/Map.8fc787d4.svg)\n![cart](/_next/static/media/Calendar.360b867e.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![ELGRANDETOTO X RNBOI : LIVE À RABAT](https://ticket-assets.s3.us-east-1.amazonaws.com/categories/1794675685066-uc44ngauvy.png)\n\n# ELGRANDETOTO X RNBOI : LIVE À RABAT\n\n### \n\n![cart](/_next/static/media/Map.8fc787d4.svg)\n![cart](/_next/static/media/Calendar.360b867e.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n\nDeux des voix les plus suivies de la nouvelle scène marocaine partagent la même affiche ! RNBOI et ElGrandeToto débarquent à Rabat pour un concert événement dans un cadre d’exception.Rendez-vous à partir de 18h00 pour une soirée musicale à ne pas manquer !  \n  \nD’un côté, l’univers RnB sombre et sensible de RNBOI, ses mélodies planantes et ses flows soi"
-        },
-        {
-          "url": "https://www.ticket.ma/ticket/concerts/4539/el-grande-toto-najm-mohamedia-2026",
+          "url": "https://www.ticket.ma/ticket/concerts/4539/el-grande-toto-mohamedia-2026",
           "title": "EL GRANDE TOTO & NAJM - Mohammedia",
           "reasons": [
+            "Event heading needs verification",
             "Missing or conflicting event date",
             "Poster needs verification"
           ],
-          "evidence": "![](/ticket-logo.png)\n![cart](/_next/static/media/cart-new.4abf04c3.svg)\n![](/_next/static/media/heart-line.d8ca5ba1.svg)\n![cart](/_next/static/media/cart-new.4abf04c3.svg)\n![slide-0](https://ticket-assets.s3.us-east-1.amazonaws.com/categories/1795784191487-rse8lfpiuk.png)\n![slide-1](https://ticket-assets.s3.us-east-1.amazonaws.com/categories/1796479078724-u3r7gr3994i.png)\n![cart](/_next/static/media/Map.8fc787d4.svg)\n![cart](/_next/static/media/Calendar.360b867e.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![slide-0](https://ticket-assets.s3.us-east-1.amazonaws.com/categories/1795784191487-rse8lfpiuk.png)\n![slide-1](https://ticket-assets.s3.us-east-1.amazonaws.com/categories/1796479078724-u3r7gr3994i.png)\n\n# EL GRANDE TOTO & NAJM - Mohammedia\n\n### \n\n![cart](/_next/static/media/Map.8fc787d4.svg)\n![cart](/_next/static/media/Calendar.360b867e.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n\nElGrandeToto en concert à Mohammedia ! Rendez-vous le dimanche 20 décembre à 18h00 à la Salle Couverte Al Bachir pour une grande soirée avec l'un des rappeurs les plus suivi"
+          "evidence": "ElGrandeToto en concert à Mohammedia ! Rendez-vous le dimanche 20 décembre à 18h00 à la Salle Couverte Al Bachir pour une grande soirée avec l'un des rappeurs les plus suivis de la scène marocaine. Une expérience live à ne pas manquer pour ses fans, avec ses plus grands titres sur scène. Produit par Pavillon Culture et GY Prod (\"Feel the show\")\n\nLundi 21 Décembre 2026\n\nLe Carré d'Or- Casablanca\n\nÀ partir de 250 MAD\n\nSamedi 26 Décembre 2026\n\nMarriott- Rabat\n\nÀ partir de 370 MAD\n\nComplexe Culturel Al Hassani- Casablanca\n\nÀ partir de 200 MAD\n\nPalais des Festivals et des Congrès- Marrakech\n\nÀ partir de 150 MAD\n\nJeudi 31 Décembre 2026\n\nHôtel Hilton Garden Inn- Casablanca Sud\n\nÀ partir de 850 MAD\n\nSamedi 2 Janvier 2027\n\nComplexe sportif Mohamed V- Casablanca\n\nÀ partir de 280 MAD\n\nDimanche 17 Janvier 2027\n\nSalle Kahrama- Casablanca\n\nÀ partir de 400 MAD\n\nSamedi 23 Janvier 2027\n\nSalle Bahnini- Rabat\n\nÀ partir de 300 MAD\n\nDimanche 24 Janvier 2027\n\nSalle des Fêtes Riad El Asmar- Casablanca\n\nÀ partir de 270 MAD\n\nMercredi 3 Février 2027\n\nStudio des arts vivants- Casablanca\n\nJeudi 4 Février 2027\n\nVendredi 5 Février 2027\n\nThéâtre National Mohammed V- Rabat\n\nÀ partir de 100 MAD\n\nSamedi 20 Février "
+        },
+        {
+          "url": "https://www.ticket.ma/ticket/underground/3845/gnawa-diffusion-en-concert-a-rabat-2026",
+          "title": "Whitney Houston: The Live Experience – Rabat",
+          "reasons": [
+            "Event heading needs verification",
+            "Missing or conflicting event date",
+            "Poster needs verification"
+          ],
+          "evidence": "Plongez dans l’univers intemporel de Whitney Houston à travers un spectacle live exceptionnel qui célèbre l’une des plus grandes voix de tous les temps.\n\nWhitney Houston: The Live Experience vous invite à revivre ses plus grands succès dans une performance vibrante, portée par une voix puissante et une scénographie immersive. De I Will Always Love You à I Wanna Dance with Somebody, en passant par Greatest Love of All, chaque moment est conçu pour faire renaître l’émotion, la nostalgie et la magie de ses concerts mythiques.\n\nAccompagné de musiciens live et d’une production soignée, ce show est bien plus qu’un concert : c’est une véritable expérience artistique, fidèle à l’héritage de Whitney Houston. **\\*PLACEMENT LIBRE**\n\nVendredi 8 Janvier 2027\n\nPalais des Festivals et des Congrès- Marrakech\n\nÀ partir de 300 MAD\n\nSamedi 9 Janvier 2027\n\nThéâtre National Mohammed V- Rabat\n\nInscrivez-vous à la newsletter Ticket.ma pour que vous soyez alertés en amont des meilleurs plans, spectacles, concerts, festivals, etc.\n\nUn problème technique a interrompu l'affichage de cette page. Vos informations sont en sécurité."
+        },
+        {
+          "url": "https://www.ticket.ma/ticket/concerts/4394/concert-de-musique-classique-2026",
+          "title": "Concert de musique classique - Casablanca",
+          "reasons": [
+            "Event heading needs verification",
+            "Missing or conflicting event date",
+            "Poster needs verification"
+          ],
+          "evidence": "**UN GRAND CONCERT DE MUSIQUE CLASSIQUE AVEC : LE CARDELLINO STREICHQUARTETT D’ALLEMANGE ET KIMBALL GALLAGHER AU PIANO**\n\n**A l’occasion du 70ème Anniversaire des relations diplomatiques entre l’Allemagne et le Royaume du Maroc, L'Association\"AnouArts\" en partenariat avec l’Association \"88 INTERNATIONAL\", l’Institut Marocain des Relations Internationales \"IMRI\" et le Complexe Culturel Zefzaf du Maârif organisent , le Mecredi 07 Octobre 2026 à 19h00, un grand concert de Musique Classique avec: Le Cardellino Streichquartett d’Allemange Et KIMBALL GALLAGHER au PIANO**\n\n**CARDELLINO STREICHQUARTETT**\n\nFondé par quatre musiciens des plus grandes formations orchestrales allemandes, le « Cardellino Streichquartett » reunit les violonistes Johannes Krause et Clemens Ratajczak, l'altiste Juan Urena Hevia et le violoncelliste Emanuel Matz. Le concert inclut aussi deux clubs de musique de Morocco 88 ainsi que la chorale de Morocco88 et le clarinettiste Adil Loissame, toute en collaboration avec le quatuor à cordes.\n\n**KIMBALL GALLAGHER - PIANO**\n\nKimball Gallagher est pianiste de concert, compositeur et fondateur de 88 International, une ONG américaine qui utilise la musique comme outil d'aut"
         }
       ]
     },
     {
       "id": "webook",
-      "checkedAt": "2026-12-20T13:41:53.911Z",
+      "checkedAt": "2026-12-21T17:07:21.058Z",
       "error": null,
       "items": [],
       "drafts": []
     },
     {
       "id": "eventsma",
-      "checkedAt": "2026-12-20T13:41:53.911Z",
+      "checkedAt": "2026-12-21T17:07:21.058Z",
       "error": null,
       "items": [],
       "drafts": [
