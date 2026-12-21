@@ -6,7 +6,7 @@ export const SITE_TITLE = "Mainstage | Moroccan Music, Events, Cinema & Culture"
 export const SITE_DESCRIPTION =
   "Discover Moroccan music, upcoming events, cinema releases, interviews, and culture stories on Mainstage. For the Culture. For the Industry.";
 export const SITE_LOCALE = "en_US";
-export const DEFAULT_OG_IMAGE_PATH = "/mainstage-share-v1.png";
+export const DEFAULT_OG_IMAGE_PATH = "/mainstage-share-v2.png";
 
 function normalizeSiteUrl(value: string) {
   const trimmed = value.trim();
