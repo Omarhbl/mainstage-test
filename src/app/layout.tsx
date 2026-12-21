@@ -61,6 +61,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: getDefaultOgImage(),
+        width: 1200,
+        height: 630,
         alt: SITE_NAME,
       },
     ],
