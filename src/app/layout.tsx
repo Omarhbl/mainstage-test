@@ -61,10 +61,10 @@ export const metadata: Metadata = {
     images: [
       {
         url: getDefaultOgImage(),
-        width: 1731,
-        height: 909,
+        width: 1732,
+        height: 908,
         type: "image/png",
-        alt: "Mainstage — For the Culture. For the Industry.",
+        alt: "Mainstage logo on a red-and-black background",
       },
     ],
   },
