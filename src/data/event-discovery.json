@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "syncedAt": "2026-12-21T17:07:21.058Z",
+  "syncedAt": "2026-12-22T15:15:50.840Z",
   "sources": [
     {
       "id": "iticket",
-      "checkedAt": "2026-12-21T17:07:21.058Z",
+      "checkedAt": "2026-12-22T15:15:50.840Z",
       "error": null,
       "items": [],
       "drafts": [
@@ -21,7 +21,7 @@
     },
     {
       "id": "ticket",
-      "checkedAt": "2026-12-21T17:07:21.058Z",
+      "checkedAt": "2026-12-22T15:15:50.840Z",
       "error": null,
       "items": [],
       "drafts": [
@@ -29,11 +29,9 @@
           "url": "https://www.ticket.ma/ticket/spectacles/3955/lalla-kenza-casablanca-fevrier-2026",
           "title": "LALLA KENZA - CASABLANCA",
           "reasons": [
-            "Event heading needs verification",
-            "Missing or conflicting event date",
-            "Poster needs verification"
+            "Missing or conflicting event date"
           ],
-          "evidence": "La Compagnie Salma Meryem Chraibi revient à Casablanca le samedi 14 février à 19h30 au théâtre du complexe culturel Mohamed Zefzaf à Maarif présenter Lalla Kenza. Un spectacle de danse et de cirque inspiré de la légende de la première reine du Maroc, épouse de Moulay Idriss Ier. Il retrace le voyage mythique de ce dernier, du Hijaz jusqu’aux terres marocaines, à travers une fresque poétique mêlant chorégraphies, acrobaties et musique. Ce spectacle rend hommage à Lalla Kenza, figure clé de l’ancrage de l’histoire du Maroc et symbole de sagesse, de force et d’union.  \nCe spectacle est soutenu par le ministère de la jeunesse, de la culture et de la communication.\n\nMardi 15 Décembre 2026\n\nStudio des arts vivants- Casablanca\n\nÀ partir de 300 MAD\n\nSamedi 19 Décembre 2026\n\nSalle couverte Al Bachir- Mohammédia\n\nÀ partir de 100 MAD\n\nDimanche 20 Décembre 2026\n\nThéâtre abdessamad kenfaoui- Casablanca\n\nÀ partir de 180 MAD\n\nJeudi 24 Décembre 2026\n\nThéâtre Diwane Arts- Casablanca\n\nÀ partir de 130 MAD\n\nSamedi 26 Décembre 2026\n\nPetit Théâtre - Rôtisserie de la Paix- Marrakech\n\nMardi 5 Janvier 2027\n\nSalle Bahnini- Rabat\n\nÀ partir de 200 MAD\n\nSamedi 9 Janvier 2027\n\nComplexe Mohamed V- Casablanca\n\nÀ "
+          "evidence": "![](/ticket-logo.png)\n![cart](/_next/static/media/cart-new.4abf04c3.svg)\n![](/_next/static/media/heart-line.d8ca5ba1.svg)\n![cart](/_next/static/media/cart-new.4abf04c3.svg)\n![](https://static.ticket.ma/upload/events/3955/original_LARGE_4.jpg)\n![cart](/_next/static/media/Map.8fc787d4.svg)\n![cart](/_next/static/media/Calendar.360b867e.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![LALLA KENZA - CASABLANCA](https://static.ticket.ma/upload/events/3955/original_LARGE_4.jpg)\n\n# LALLA KENZA - CASABLANCA\n\n### \n\n![cart](/_next/static/media/Map.8fc787d4.svg)\n![cart](/_next/static/media/Calendar.360b867e.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n\nLa Compagnie Salma Meryem Chraibi revient à Casablanca le samedi 14 février à 19h30 au théâtre du complexe culturel Mohamed Zefzaf à Maarif présenter Lalla Kenza. Un spectacle de danse et de cirque inspiré de la légende de la première reine du Maroc, épouse de Moulay Idriss Ier. Il retrace le voyage mythique de ce dernier, du Hijaz jusqu’aux terres marocaines, à travers une fresque poétique mêlant chorégraphies, acrobatie"
         },
         {
           "url": "https://www.ticket.ma/ticket/concerts/4057/soiree-aissaouia-yassine-jamai-2026",
@@ -78,26 +76,17 @@
     },
     {
       "id": "webook",
-      "checkedAt": "2026-12-21T17:07:21.058Z",
+      "checkedAt": "2026-12-22T15:15:50.840Z",
       "error": null,
       "items": [],
       "drafts": []
     },
     {
       "id": "eventsma",
-      "checkedAt": "2026-12-21T17:07:21.058Z",
+      "checkedAt": "2026-12-22T15:15:50.840Z",
       "error": null,
       "items": [],
-      "drafts": [
-        {
-          "url": "https://events.ma/concerts-festivals/hamza-said-sanhaji-casablanca",
-          "title": "Hamza & Said Sanhaji - Casablanca",
-          "reasons": [
-            "Poster needs verification"
-          ],
-          "evidence": "![](https://events.ma/assets/imgs/headers/header-bg.jpg)\n\nConcerts & Festivals\n\n# Hamza & Said Sanhaji - Casablanca\n\n### Share\n\n## About\n\nSaïd Sanhaji and his son Hamza Sanhaji together on stage in Casablanca! \"Same roots… same tune\": a father and son share their love of music for one unique evening. Join us on Sunday, January 17th, 2027 at Megarama Casablanca for a meeting of two generations, where heritage and emotion are at the heart of the show. An Inaya Prod production. Book your tickets at [events.ma](http://events.ma) or call 06 45 86 51 13!\n\n- Interface friendly\n- Payment secure\n- Wide variety of events\n- Customer support responsive"
-        }
-      ]
+      "drafts": []
     }
   ]
 }
