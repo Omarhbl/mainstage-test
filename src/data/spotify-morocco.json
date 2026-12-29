@@ -3,457 +3,457 @@
   "playlistName": "Top 50 - Morocco",
   "market": "MA",
   "source": "spotify-embed-scrape",
-  "scrapedAt": "2026-12-29T14:15:01.958Z",
+  "scrapedAt": "2026-12-29T22:57:13.733Z",
   "tracks": [
     {
       "rank": "#1",
       "title": "CARAPACE",
       "artist": "Shaw",
       "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02dd70184d8a850ae8567b91a0",
-      "plays": 65532,
+      "plays": 59828,
       "chartChange": "=",
-      "totalStreams": "4,962,620"
+      "totalStreams": "5,022,448"
     },
     {
       "rank": "#2",
-      "title": "PILLAVE",
-      "artist": "Shaw",
-      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029138c5ff45b368378d7590b2",
-      "plays": 49685,
-      "chartChange": "=",
-      "totalStreams": "7,989,409"
+      "title": "BENT SULTAN",
+      "artist": "Bayadis, Inkonnu, Tchubi",
+      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ee22c79eafcc3a11bbfdeaa4",
+      "plays": 47077,
+      "chartChange": "+1",
+      "totalStreams": "668,188"
     },
     {
       "rank": "#3",
-      "title": "BENT SULTAN",
-      "artist": "Bayadis, Inkonnu, Tchubi",
-      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ee22c79eafcc3a11bbfdeaa4",
-      "plays": 47206,
-      "chartChange": "+1",
-      "totalStreams": "621,111"
+      "title": "PILLAVE",
+      "artist": "Shaw",
+      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029138c5ff45b368378d7590b2",
+      "plays": 45652,
+      "chartChange": "-1",
+      "totalStreams": "8,035,061"
     },
     {
       "rank": "#4",
       "title": "KILOWAT",
       "artist": "Stormy",
-      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026699b6d2fbb3aa5f07b3e0d8",
-      "plays": 43810,
-      "chartChange": "-1",
-      "totalStreams": "10,686,365"
+      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026699b6d2fbb3aa5f07b3e0d8",
+      "plays": 38849,
+      "chartChange": "=",
+      "totalStreams": "10,725,214"
     },
     {
       "rank": "#5",
       "title": "GHALAT",
       "artist": "Najm, ElGrandeToto",
       "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021ba0568dc621c11b0573f418",
-      "plays": 42118,
+      "plays": 35887,
       "chartChange": "=",
-      "totalStreams": "9,461,860"
+      "totalStreams": "9,497,747"
     },
     {
       "rank": "#6",
-      "title": "CAMEMBERT",
-      "artist": "Stormy, TIF",
-      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026699b6d2fbb3aa5f07b3e0d8",
-      "plays": 36490,
-      "chartChange": "+1",
-      "totalStreams": "6,813,713"
-    },
-    {
-      "rank": "#7",
-      "title": "SATA 9TTALA",
-      "artist": "Stormy, Manal",
-      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026699b6d2fbb3aa5f07b3e0d8",
-      "plays": 35652,
-      "chartChange": "-1",
-      "totalStreams": "7,554,293"
-    },
-    {
-      "rank": "#8",
       "title": "BALBOA",
       "artist": "Ramoon, Shaw, Balti",
       "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0202e25227dbff938db9fc29ad",
-      "plays": 35451,
-      "chartChange": "=",
-      "totalStreams": "816,011"
+      "plays": 34611,
+      "chartChange": "+2",
+      "totalStreams": "850,622"
+    },
+    {
+      "rank": "#7",
+      "title": "CAMEMBERT",
+      "artist": "Stormy, TIF",
+      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026699b6d2fbb3aa5f07b3e0d8",
+      "plays": 34253,
+      "chartChange": "-1",
+      "totalStreams": "6,847,966"
+    },
+    {
+      "rank": "#8",
+      "title": "SATA 9TTALA",
+      "artist": "Stormy, Manal",
+      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026699b6d2fbb3aa5f07b3e0d8",
+      "plays": 33573,
+      "chartChange": "-1",
+      "totalStreams": "7,587,866"
     },
     {
       "rank": "#9",
-      "title": "الكاس اللول جاني مهول",
-      "artist": "cheb hichem tgv",
-      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0271ca5af1955a43256034d67e",
-      "plays": 32004,
-      "chartChange": "=",
-      "totalStreams": "832,512"
+      "title": "Couci Couca",
+      "artist": "Draganov, TIF",
+      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d1a2df36115067666ad87fbc",
+      "plays": 27829,
+      "chartChange": "+2",
+      "totalStreams": "3,570,247"
     },
     {
       "rank": "#10",
-      "title": "PRINCES DE LA VILLE",
-      "artist": "Tchubi, Hoba Hoba Spirit",
-      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b994350f1706b4ae4bc2aa00",
-      "plays": 30880,
-      "chartChange": "+3",
-      "totalStreams": "2,911,453"
-    },
-    {
-      "rank": "#11",
-      "title": "Couci Couca",
-      "artist": "Draganov, TIF",
-      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d1a2df36115067666ad87fbc",
-      "plays": 29858,
-      "chartChange": "-1",
-      "totalStreams": "3,542,418"
-    },
-    {
-      "rank": "#12",
       "title": "PER LA VITA",
       "artist": "Stormy",
       "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026699b6d2fbb3aa5f07b3e0d8",
-      "plays": 29457,
-      "chartChange": "-1",
-      "totalStreams": "9,713,411"
+      "plays": 27035,
+      "chartChange": "+2",
+      "totalStreams": "9,740,446"
+    },
+    {
+      "rank": "#11",
+      "title": "الكاس اللول جاني مهول",
+      "artist": "cheb hichem tgv",
+      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0271ca5af1955a43256034d67e",
+      "plays": 26545,
+      "chartChange": "-2",
+      "totalStreams": "859,057"
+    },
+    {
+      "rank": "#12",
+      "title": "PRINCES DE LA VILLE",
+      "artist": "Tchubi, Hoba Hoba Spirit",
+      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b994350f1706b4ae4bc2aa00",
+      "plays": 26514,
+      "chartChange": "-2",
+      "totalStreams": "2,937,967"
     },
     {
       "rank": "#13",
       "title": "ANA BGHITEK",
       "artist": "Tchubi, Saintemin",
       "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b994350f1706b4ae4bc2aa00",
-      "plays": 28690,
-      "chartChange": "-1",
-      "totalStreams": "946,850"
+      "plays": 26309,
+      "chartChange": "=",
+      "totalStreams": "973,159"
     },
     {
       "rank": "#14",
-      "title": "NGHAMER",
-      "artist": "Bayadis, Manal, Shaw",
-      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c18c0c91a685f892fd66bed5",
-      "plays": 28453,
-      "chartChange": "=",
-      "totalStreams": "9,828,162"
+      "title": "ROUTINE",
+      "artist": "Stormy, MC PH",
+      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026699b6d2fbb3aa5f07b3e0d8",
+      "plays": 25463,
+      "chartChange": "+1",
+      "totalStreams": "4,306,399"
     },
     {
       "rank": "#15",
-      "title": "ROUTINE",
-      "artist": "Stormy, MC PH",
-      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026699b6d2fbb3aa5f07b3e0d8",
-      "plays": 27545,
-      "chartChange": "=",
-      "totalStreams": "4,280,936"
+      "title": "OTAGE",
+      "artist": "Stormy",
+      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026699b6d2fbb3aa5f07b3e0d8",
+      "plays": 25068,
+      "chartChange": "+2",
+      "totalStreams": "7,084,080"
     },
     {
       "rank": "#16",
       "title": "MOON",
       "artist": "Stormy",
       "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e040ca47b2f8046349ce4f49",
-      "plays": 27536,
+      "plays": 25062,
       "chartChange": "=",
-      "totalStreams": "23,563,668"
+      "totalStreams": "23,588,730"
     },
     {
       "rank": "#17",
-      "title": "OTAGE",
-      "artist": "Stormy",
-      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026699b6d2fbb3aa5f07b3e0d8",
-      "plays": 26309,
+      "title": "Bali maak",
+      "artist": "Amine Farsi, Stormy",
+      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024c07f36c4eeee45eb76a141c",
+      "plays": 23745,
       "chartChange": "+2",
-      "totalStreams": "7,059,012"
+      "totalStreams": "12,885,557"
     },
     {
       "rank": "#18",
+      "title": "KATANA",
+      "artist": "Manal, Stormy",
+      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c3e82fb909ad7c6930ba8a6a",
+      "plays": 23694,
+      "chartChange": "+2",
+      "totalStreams": "5,454,320"
+    },
+    {
+      "rank": "#19",
+      "title": "NGHAMER",
+      "artist": "Bayadis, Manal, Shaw",
+      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c18c0c91a685f892fd66bed5",
+      "plays": 23409,
+      "chartChange": "-5",
+      "totalStreams": "9,851,571"
+    },
+    {
+      "rank": "#20",
       "title": "AGOGO",
       "artist": "7ari",
-      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d1cc105a048bb2725f8c0219",
+      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d1cc105a048bb2725f8c0219",
       "plays": null,
       "chartChange": "=",
       "totalStreams": null
     },
     {
-      "rank": "#19",
-      "title": "Bali maak",
-      "artist": "Amine Farsi, Stormy",
-      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024c07f36c4eeee45eb76a141c",
-      "plays": 25103,
-      "chartChange": "+1",
-      "totalStreams": "12,861,812"
-    },
-    {
-      "rank": "#20",
-      "title": "KATANA",
-      "artist": "Manal, Stormy",
-      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c3e82fb909ad7c6930ba8a6a",
-      "plays": 24987,
-      "chartChange": "-2",
-      "totalStreams": "5,430,626"
-    },
-    {
       "rank": "#21",
-      "title": "7OLM KBIR",
-      "artist": "MA3IZ",
-      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023ca921b69c8a3b40e86bb2b5",
-      "plays": 24103,
-      "chartChange": "+1",
-      "totalStreams": "2,080,572"
-    },
-    {
-      "rank": "#22",
-      "title": "AKHI",
-      "artist": "Shaw",
-      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02af9f73acb5a281bb3b66ce4d",
-      "plays": 24049,
-      "chartChange": "+1",
-      "totalStreams": "7,701,135"
-    },
-    {
-      "rank": "#23",
       "title": "WALLAHI",
       "artist": "Shaw",
       "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02faafc42915f7daa7597a706c",
-      "plays": 23932,
-      "chartChange": "-2",
-      "totalStreams": "15,252,152"
+      "plays": 21930,
+      "chartChange": "+2",
+      "totalStreams": "15,274,082"
     },
     {
-      "rank": "#24",
+      "rank": "#22",
       "title": "LAMARA",
       "artist": "Dizzy DROS, Inkonnu",
       "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024c2185151024dfa9e771a827",
-      "plays": 23357,
-      "chartChange": "=",
-      "totalStreams": "6,761,172"
+      "plays": 21337,
+      "chartChange": "+2",
+      "totalStreams": "6,782,509"
+    },
+    {
+      "rank": "#23",
+      "title": "AKHI",
+      "artist": "Shaw",
+      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02af9f73acb5a281bb3b66ce4d",
+      "plays": 21114,
+      "chartChange": "-1",
+      "totalStreams": "7,722,249"
+    },
+    {
+      "rank": "#24",
+      "title": "7OLM KBIR",
+      "artist": "MA3IZ",
+      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023ca921b69c8a3b40e86bb2b5",
+      "plays": 20818,
+      "chartChange": "-3",
+      "totalStreams": "2,101,390"
     },
     {
       "rank": "#25",
-      "title": "COME STAI",
-      "artist": "Stormy",
-      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026699b6d2fbb3aa5f07b3e0d8",
-      "plays": 21572,
-      "chartChange": "+2",
-      "totalStreams": "4,815,728"
+      "title": "J'en ai marre",
+      "artist": "Dada",
+      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0225314bb68a647a88237e3e00",
+      "plays": 20752,
+      "chartChange": "+1",
+      "totalStreams": "1,353,410"
     },
     {
       "rank": "#26",
-      "title": "J'en ai marre",
-      "artist": "Dada",
-      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0225314bb68a647a88237e3e00",
-      "plays": 21157,
-      "chartChange": "=",
-      "totalStreams": "1,332,658"
+      "title": "COME STAI",
+      "artist": "Stormy",
+      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026699b6d2fbb3aa5f07b3e0d8",
+      "plays": 20655,
+      "chartChange": "-1",
+      "totalStreams": "4,836,383"
     },
     {
       "rank": "#27",
       "title": "PARANOÏAQUE",
       "artist": "Shaw, Inkonnu",
-      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0288c562a9c1da06856c47d863",
-      "plays": 21155,
-      "chartChange": "-2",
-      "totalStreams": "1,189,824"
+      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0288c562a9c1da06856c47d863",
+      "plays": 20406,
+      "chartChange": "=",
+      "totalStreams": "1,210,230"
     },
     {
       "rank": "#28",
       "title": "3DABI",
       "artist": "Draganov",
       "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02dbf520cd47d9ba489fd97f63",
-      "plays": 20235,
-      "chartChange": "+3",
-      "totalStreams": "26,710,785"
+      "plays": 19895,
+      "chartChange": "=",
+      "totalStreams": "26,730,680"
     },
     {
       "rank": "#29",
-      "title": "TAF TAF",
-      "artist": "OldyGotTheSound, Anys, Shaw",
-      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029006e6553b481d4b5dd91f9a",
-      "plays": 20157,
-      "chartChange": "=",
-      "totalStreams": "17,185,029"
-    },
-    {
-      "rank": "#30",
       "title": "CANDYSHOP",
       "artist": "Stormy",
       "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026699b6d2fbb3aa5f07b3e0d8",
-      "plays": 19943,
-      "chartChange": "-2",
-      "totalStreams": "3,935,092"
+      "plays": 18965,
+      "chartChange": "+1",
+      "totalStreams": "3,954,057"
+    },
+    {
+      "rank": "#30",
+      "title": "TAF TAF",
+      "artist": "OldyGotTheSound, Anys, Shaw",
+      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029006e6553b481d4b5dd91f9a",
+      "plays": 18197,
+      "chartChange": "-1",
+      "totalStreams": "17,203,226"
     },
     {
       "rank": "#31",
-      "title": "RIRI&ROCKY",
-      "artist": "Najm, Manal",
-      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026d130ae788f3c2a7294355c1",
-      "plays": 19343,
-      "chartChange": "+2",
-      "totalStreams": "9,494,190"
+      "title": "SO HIGH",
+      "artist": "Stormy",
+      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e040ca47b2f8046349ce4f49",
+      "plays": 17610,
+      "chartChange": "+4",
+      "totalStreams": "12,943,246"
     },
     {
       "rank": "#32",
       "title": "Dame de Paris",
       "artist": "ONZY",
       "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025de87f06fc1f1f89a5053d17",
-      "plays": 18211,
-      "chartChange": "-2",
-      "totalStreams": "445,384"
+      "plays": 17419,
+      "chartChange": "=",
+      "totalStreams": "462,803"
     },
     {
       "rank": "#33",
-      "title": "ZOMBIE",
-      "artist": "LAZARO",
-      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029da9c23bbffd4aef900390fd",
-      "plays": 18193,
-      "chartChange": "+1",
-      "totalStreams": "5,739,362"
+      "title": "RIRI&ROCKY",
+      "artist": "Najm, Manal",
+      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026d130ae788f3c2a7294355c1",
+      "plays": 16848,
+      "chartChange": "-2",
+      "totalStreams": "9,511,038"
     },
     {
       "rank": "#34",
       "title": "Si tu savais",
       "artist": "Anys, Stormy",
-      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0275928cc9b433bbad1e7fa92f",
-      "plays": 17615,
-      "chartChange": "+2",
-      "totalStreams": "18,940,626"
+      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0275928cc9b433bbad1e7fa92f",
+      "plays": 15370,
+      "chartChange": "=",
+      "totalStreams": "18,955,996"
     },
     {
       "rank": "#35",
-      "title": "SO HIGH",
-      "artist": "Stormy",
-      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e040ca47b2f8046349ce4f49",
-      "plays": 17315,
-      "chartChange": "-3",
-      "totalStreams": "12,925,636"
+      "title": "BLUE LOVE",
+      "artist": "ElGrandeToto",
+      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027db1688433041d6e88fc21c0",
+      "plays": 14764,
+      "chartChange": "+3",
+      "totalStreams": "24,842,761"
     },
     {
       "rank": "#36",
-      "title": "DIPLOMATICO",
-      "artist": "ElGrandeToto",
-      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028c4a05e02897ce7378b821d7",
-      "plays": 16202,
-      "chartChange": "-1",
-      "totalStreams": "18,149,153"
+      "title": "ZOMBIE",
+      "artist": "LAZARO",
+      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029da9c23bbffd4aef900390fd",
+      "plays": 14637,
+      "chartChange": "-3",
+      "totalStreams": "5,753,999"
     },
     {
       "rank": "#37",
       "title": "LALLAMOULATI",
       "artist": "Dizzy DROS, Nada",
-      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024c2185151024dfa9e771a827",
-      "plays": 15424,
-      "chartChange": "+1",
-      "totalStreams": "3,511,006"
+      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024c2185151024dfa9e771a827",
+      "plays": 14238,
+      "chartChange": "=",
+      "totalStreams": "3,525,244"
     },
     {
       "rank": "#38",
-      "title": "BLUE LOVE",
-      "artist": "ElGrandeToto",
-      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027db1688433041d6e88fc21c0",
-      "plays": 15385,
-      "chartChange": "+1",
-      "totalStreams": "24,827,997"
+      "title": "NIKEY",
+      "artist": "Stormy, Dizzy DROS",
+      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e040ca47b2f8046349ce4f49",
+      "plays": 14217,
+      "chartChange": "+17",
+      "totalStreams": "10,230,610"
     },
     {
       "rank": "#39",
-      "title": "WA3RA",
-      "artist": "Mirv48",
-      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022a22a06f9fd788002a09ba28",
-      "plays": 15003,
-      "chartChange": "+2",
-      "totalStreams": "2,634,399"
+      "title": "DIPLOMATICO",
+      "artist": "ElGrandeToto",
+      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028c4a05e02897ce7378b821d7",
+      "plays": 14176,
+      "chartChange": "-3",
+      "totalStreams": "18,163,329"
     },
     {
       "rank": "#40",
-      "title": "KALIMAT",
-      "artist": "Manal",
-      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e1d80af2df4612061f48ffd0",
-      "plays": 14452,
-      "chartChange": "+2",
-      "totalStreams": "5,205,914"
+      "title": "Uber Driver",
+      "artist": "ONZY",
+      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f5702fee2a8d920a21b8fe2c",
+      "plays": 14134,
+      "chartChange": "+7",
+      "totalStreams": "2,937,509"
     },
     {
       "rank": "#41",
-      "title": "STALINE",
-      "artist": "ElGrandeToto",
-      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028c4a05e02897ce7378b821d7",
-      "plays": 14367,
-      "chartChange": "-4",
-      "totalStreams": "16,693,427"
+      "title": "MANU CHAO",
+      "artist": "TIF",
+      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022c8e49dc60fb28c690ca2d47",
+      "plays": null,
+      "chartChange": "=",
+      "totalStreams": null
     },
     {
       "rank": "#42",
-      "title": "12",
-      "artist": "Mauvais djo",
-      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021d33718d1150939186d262d8",
-      "plays": 14014,
-      "chartChange": "-2",
-      "totalStreams": "708,511"
+      "title": "STALINE",
+      "artist": "ElGrandeToto",
+      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028c4a05e02897ce7378b821d7",
+      "plays": 13573,
+      "chartChange": "-1",
+      "totalStreams": "16,707,000"
     },
     {
       "rank": "#43",
-      "title": "TWINS",
-      "artist": "Stormy",
-      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e68af88ebf0338a8726b0175",
-      "plays": 13796,
-      "chartChange": "=",
-      "totalStreams": "7,962,905"
+      "title": "12",
+      "artist": "Mauvais djo",
+      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021d33718d1150939186d262d8",
+      "plays": 13169,
+      "chartChange": "-1",
+      "totalStreams": "721,680"
     },
     {
       "rank": "#44",
-      "title": "BABOUR LOU7",
-      "artist": "Shaw, Hassa1, NAYRA",
-      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02faafc42915f7daa7597a706c",
-      "plays": 13756,
-      "chartChange": "=",
-      "totalStreams": "8,885,608"
+      "title": "Gen Z Girl",
+      "artist": "ONZY",
+      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025de87f06fc1f1f89a5053d17",
+      "plays": 12729,
+      "chartChange": "+24",
+      "totalStreams": "744,855"
     },
     {
       "rank": "#45",
-      "title": "DAZOU LYAM",
-      "artist": "Shaw",
-      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02af9f73acb5a281bb3b66ce4d",
-      "plays": 13613,
+      "title": "777",
+      "artist": "Stormy",
+      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02da6dcd4bff7b3c7b67cd6aca",
+      "plays": 12625,
       "chartChange": "+7",
-      "totalStreams": "10,194,969"
+      "totalStreams": "3,327,177"
     },
     {
       "rank": "#46",
-      "title": "ABERDI",
-      "artist": "Lakamura",
-      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b638b716ada7021333514020",
-      "plays": 13443,
-      "chartChange": "=",
-      "totalStreams": "748,988"
+      "title": "BABOUR LOU7",
+      "artist": "Shaw, Hassa1, NAYRA",
+      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02faafc42915f7daa7597a706c",
+      "plays": 12583,
+      "chartChange": "-2",
+      "totalStreams": "8,898,191"
     },
     {
       "rank": "#47",
-      "title": "Uber Driver",
-      "artist": "ONZY",
-      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f5702fee2a8d920a21b8fe2c",
-      "plays": 13299,
-      "chartChange": "+4",
-      "totalStreams": "2,923,375"
+      "title": "WA3RA",
+      "artist": "Mirv48",
+      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022a22a06f9fd788002a09ba28",
+      "plays": 12453,
+      "chartChange": "-8",
+      "totalStreams": "2,646,852"
     },
     {
       "rank": "#48",
-      "title": "Mghayer",
-      "artist": "ElGrandeToto",
-      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0225d1d77936d4fffca8740fe3",
-      "plays": null,
-      "chartChange": "=",
-      "totalStreams": null
+      "title": "KALIMAT",
+      "artist": "Manal",
+      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e1d80af2df4612061f48ffd0",
+      "plays": 12313,
+      "chartChange": "-8",
+      "totalStreams": "5,218,227"
     },
     {
       "rank": "#49",
-      "title": "Fi Hwak",
-      "artist": "Didine Canon 16, Djalil Palermo",
-      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02451c117b9522e7f4df2953a2",
-      "plays": 12967,
+      "title": "DAZOU LYAM",
+      "artist": "Shaw",
+      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02af9f73acb5a281bb3b66ce4d",
+      "plays": 12249,
       "chartChange": "-4",
-      "totalStreams": "2,138,301"
+      "totalStreams": "10,207,218"
     },
     {
       "rank": "#50",
-      "title": "MANU CHAO",
-      "artist": "TIF",
-      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022c8e49dc60fb28c690ca2d47",
-      "plays": null,
-      "chartChange": "=",
-      "totalStreams": null
+      "title": "Tsswirtek",
+      "artist": "Draganov",
+      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026c4d86597c81e7c35b3e2906",
+      "plays": 12215,
+      "chartChange": "+9",
+      "totalStreams": "6,237,952"
     }
   ]
 }
