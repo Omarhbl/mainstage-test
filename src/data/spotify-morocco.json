@@ -3,13 +3,13 @@
   "playlistName": "Top 50 - Morocco",
   "market": "MA",
   "source": "spotify-embed-scrape",
-  "scrapedAt": "2026-12-30T04:13:36.335Z",
+  "scrapedAt": "2026-12-30T13:26:06.086Z",
   "tracks": [
     {
       "rank": "#1",
       "title": "CARAPACE",
       "artist": "Shaw",
-      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02dd70184d8a850ae8567b91a0",
+      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02dd70184d8a850ae8567b91a0",
       "plays": 59828,
       "chartChange": "=",
       "totalStreams": "5,022,448"
@@ -72,7 +72,7 @@
       "rank": "#8",
       "title": "SATA 9TTALA",
       "artist": "Stormy, Manal",
-      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026699b6d2fbb3aa5f07b3e0d8",
+      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026699b6d2fbb3aa5f07b3e0d8",
       "plays": 33573,
       "chartChange": "-1",
       "totalStreams": "7,587,866"
@@ -81,7 +81,7 @@
       "rank": "#9",
       "title": "Couci Couca",
       "artist": "Draganov, TIF",
-      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d1a2df36115067666ad87fbc",
+      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d1a2df36115067666ad87fbc",
       "plays": 27829,
       "chartChange": "+2",
       "totalStreams": "3,570,247"
@@ -99,7 +99,7 @@
       "rank": "#11",
       "title": "الكاس اللول جاني مهول",
       "artist": "cheb hichem tgv",
-      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0271ca5af1955a43256034d67e",
+      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0271ca5af1955a43256034d67e",
       "plays": 26545,
       "chartChange": "-2",
       "totalStreams": "859,057"
@@ -135,7 +135,7 @@
       "rank": "#15",
       "title": "OTAGE",
       "artist": "Stormy",
-      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026699b6d2fbb3aa5f07b3e0d8",
+      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026699b6d2fbb3aa5f07b3e0d8",
       "plays": 25068,
       "chartChange": "+2",
       "totalStreams": "7,084,080"
@@ -198,7 +198,7 @@
       "rank": "#22",
       "title": "LAMARA",
       "artist": "Dizzy DROS, Inkonnu",
-      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024c2185151024dfa9e771a827",
+      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024c2185151024dfa9e771a827",
       "plays": 21337,
       "chartChange": "+2",
       "totalStreams": "6,782,509"
@@ -207,7 +207,7 @@
       "rank": "#23",
       "title": "AKHI",
       "artist": "Shaw",
-      "image": "",
+      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02af9f73acb5a281bb3b66ce4d",
       "plays": 21114,
       "chartChange": "-1",
       "totalStreams": "7,722,249"
@@ -216,7 +216,7 @@
       "rank": "#24",
       "title": "7OLM KBIR",
       "artist": "MA3IZ",
-      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023ca921b69c8a3b40e86bb2b5",
+      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023ca921b69c8a3b40e86bb2b5",
       "plays": 20818,
       "chartChange": "-3",
       "totalStreams": "2,101,390"
@@ -261,7 +261,7 @@
       "rank": "#29",
       "title": "CANDYSHOP",
       "artist": "Stormy",
-      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026699b6d2fbb3aa5f07b3e0d8",
+      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026699b6d2fbb3aa5f07b3e0d8",
       "plays": 18965,
       "chartChange": "+1",
       "totalStreams": "3,954,057"
@@ -288,7 +288,7 @@
       "rank": "#32",
       "title": "Dame de Paris",
       "artist": "ONZY",
-      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e025de87f06fc1f1f89a5053d17",
+      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025de87f06fc1f1f89a5053d17",
       "plays": 17419,
       "chartChange": "=",
       "totalStreams": "462,803"
@@ -324,7 +324,7 @@
       "rank": "#36",
       "title": "ZOMBIE",
       "artist": "LAZARO",
-      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029da9c23bbffd4aef900390fd",
+      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029da9c23bbffd4aef900390fd",
       "plays": 14637,
       "chartChange": "-3",
       "totalStreams": "5,753,999"
@@ -333,7 +333,7 @@
       "rank": "#37",
       "title": "LALLAMOULATI",
       "artist": "Dizzy DROS, Nada",
-      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024c2185151024dfa9e771a827",
+      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024c2185151024dfa9e771a827",
       "plays": 14238,
       "chartChange": "=",
       "totalStreams": "3,525,244"
@@ -342,7 +342,7 @@
       "rank": "#38",
       "title": "NIKEY",
       "artist": "Stormy, Dizzy DROS",
-      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e040ca47b2f8046349ce4f49",
+      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e040ca47b2f8046349ce4f49",
       "plays": 14217,
       "chartChange": "+17",
       "totalStreams": "10,230,610"
@@ -360,7 +360,7 @@
       "rank": "#40",
       "title": "Uber Driver",
       "artist": "ONZY",
-      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f5702fee2a8d920a21b8fe2c",
+      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f5702fee2a8d920a21b8fe2c",
       "plays": 14134,
       "chartChange": "+7",
       "totalStreams": "2,937,509"
@@ -405,7 +405,7 @@
       "rank": "#45",
       "title": "777",
       "artist": "Stormy",
-      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02da6dcd4bff7b3c7b67cd6aca",
+      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02da6dcd4bff7b3c7b67cd6aca",
       "plays": 12625,
       "chartChange": "+7",
       "totalStreams": "3,327,177"
@@ -414,7 +414,7 @@
       "rank": "#46",
       "title": "BABOUR LOU7",
       "artist": "Shaw, Hassa1, NAYRA",
-      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02faafc42915f7daa7597a706c",
+      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02faafc42915f7daa7597a706c",
       "plays": 12583,
       "chartChange": "-2",
       "totalStreams": "8,898,191"
@@ -432,7 +432,7 @@
       "rank": "#48",
       "title": "KALIMAT",
       "artist": "Manal",
-      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e1d80af2df4612061f48ffd0",
+      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e1d80af2df4612061f48ffd0",
       "plays": 12313,
       "chartChange": "-8",
       "totalStreams": "5,218,227"
@@ -450,7 +450,7 @@
       "rank": "#50",
       "title": "Tsswirtek",
       "artist": "Draganov",
-      "image": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026c4d86597c81e7c35b3e2906",
+      "image": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026c4d86597c81e7c35b3e2906",
       "plays": 12215,
       "chartChange": "+9",
       "totalStreams": "6,237,952"
