@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "syncedAt": "2026-12-31T15:39:09.449Z",
+  "syncedAt": "2027-01-01T15:58:47.489Z",
   "sources": [
     {
       "id": "iticket",
-      "checkedAt": "2026-12-31T15:39:09.449Z",
+      "checkedAt": "2027-01-01T15:58:47.489Z",
       "error": null,
       "items": [],
       "drafts": [
@@ -21,61 +21,66 @@
     },
     {
       "id": "ticket",
-      "checkedAt": "2026-12-31T15:39:09.449Z",
+      "checkedAt": "2027-01-01T15:58:47.489Z",
       "error": null,
-      "items": [],
+      "items": [
+        {
+          "id": "ticket-https://www.ticket.ma/ticket/festivals/4392/tangier-international-latin-festival-2027",
+          "title": "Tangier International Latin Festival 2027 - Tanger",
+          "releaseDate": "2027-01-11",
+          "image": "https://ticket-assets.s3.us-east-1.amazonaws.com/categories/1790009344378-c7t1fi8xgu7.jpg",
+          "href": "https://www.ticket.ma/ticket/festivals/4392/tangier-international-latin-festival-2027",
+          "venue": "",
+          "city": "Tangier",
+          "sources": [
+            "ticket"
+          ],
+          "observedAt": "2027-01-01T15:58:47.489Z"
+        }
+      ],
       "drafts": [
-        {
-          "url": "https://www.ticket.ma/ticket/spectacles/3955/lalla-kenza-casablanca-fevrier-2026",
-          "title": "LALLA KENZA - CASABLANCA",
-          "reasons": [
-            "Missing or conflicting event date"
-          ],
-          "evidence": "![](/ticket-logo.png)\n![cart](/_next/static/media/cart-new.4abf04c3.svg)\n![](/_next/static/media/heart-line.d8ca5ba1.svg)\n![cart](/_next/static/media/cart-new.4abf04c3.svg)\n![](https://static.ticket.ma/upload/events/3955/original_LARGE_4.jpg)\n![cart](/_next/static/media/Map.8fc787d4.svg)\n![cart](/_next/static/media/Calendar.360b867e.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![LALLA KENZA - CASABLANCA](https://static.ticket.ma/upload/events/3955/original_LARGE_4.jpg)\n\n# LALLA KENZA - CASABLANCA\n\n### \n\n![cart](/_next/static/media/Map.8fc787d4.svg)\n![cart](/_next/static/media/Calendar.360b867e.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n\nLa Compagnie Salma Meryem Chraibi revient à Casablanca le samedi 14 février à 19h30 au théâtre du complexe culturel Mohamed Zefzaf à Maarif présenter Lalla Kenza. Un spectacle de danse et de cirque inspiré de la légende de la première reine du Maroc, épouse de Moulay Idriss Ier. Il retrace le voyage mythique de ce dernier, du Hijaz jusqu’aux terres marocaines, à travers une fresque poétique mêlant chorégraphies, acrobatie"
-        },
-        {
-          "url": "https://www.ticket.ma/ticket/concerts/4539/el-grande-toto-mohamedia-2026",
-          "title": "EL GRANDE TOTO & NAJM - Mohammedia",
-          "reasons": [
-            "Missing or conflicting event date",
-            "Poster needs verification"
-          ],
-          "evidence": "![](/ticket-logo.png)\n![cart](/_next/static/media/cart-new.4abf04c3.svg)\n![](/_next/static/media/heart-line.d8ca5ba1.svg)\n![cart](/_next/static/media/cart-new.4abf04c3.svg)\n![slide-0](https://ticket-assets.s3.us-east-1.amazonaws.com/categories/1795784191487-rse8lfpiuk.png)\n![slide-1](https://ticket-assets.s3.us-east-1.amazonaws.com/categories/1796479078724-u3r7gr3994i.png)\n![cart](/_next/static/media/Map.8fc787d4.svg)\n![cart](/_next/static/media/Calendar.360b867e.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![slide-0](https://ticket-assets.s3.us-east-1.amazonaws.com/categories/1795784191487-rse8lfpiuk.png)\n![slide-1](https://ticket-assets.s3.us-east-1.amazonaws.com/categories/1796479078724-u3r7gr3994i.png)\n\n# EL GRANDE TOTO & NAJM - Mohammedia\n\n### \n\n![cart](/_next/static/media/Map.8fc787d4.svg)\n![cart](/_next/static/media/Calendar.360b867e.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n\nElGrandeToto en concert à Mohammedia ! Rendez-vous le dimanche 20 décembre à 18h00 à la Salle Couverte Al Bachir pour une grande soirée avec l'un des rappeurs les plus suivi"
-        },
-        {
-          "url": "https://www.ticket.ma/ticket/concerts/4539/el-grande-toto-najm-mohamedia-2026",
-          "title": "EL GRANDE TOTO & NAJM - Mohammedia",
-          "reasons": [
-            "Missing or conflicting event date",
-            "Poster needs verification"
-          ],
-          "evidence": "![](/ticket-logo.png)\n![cart](/_next/static/media/cart-new.4abf04c3.svg)\n![](/_next/static/media/heart-line.d8ca5ba1.svg)\n![cart](/_next/static/media/cart-new.4abf04c3.svg)\n![slide-0](https://ticket-assets.s3.us-east-1.amazonaws.com/categories/1795784191487-rse8lfpiuk.png)\n![slide-1](https://ticket-assets.s3.us-east-1.amazonaws.com/categories/1796479078724-u3r7gr3994i.png)\n![cart](/_next/static/media/Map.8fc787d4.svg)\n![cart](/_next/static/media/Calendar.360b867e.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![slide-0](https://ticket-assets.s3.us-east-1.amazonaws.com/categories/1795784191487-rse8lfpiuk.png)\n![slide-1](https://ticket-assets.s3.us-east-1.amazonaws.com/categories/1796479078724-u3r7gr3994i.png)\n\n# EL GRANDE TOTO & NAJM - Mohammedia\n\n### \n\n![cart](/_next/static/media/Map.8fc787d4.svg)\n![cart](/_next/static/media/Calendar.360b867e.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n\nElGrandeToto en concert à Mohammedia ! Rendez-vous le dimanche 20 décembre à 18h00 à la Salle Couverte Al Bachir pour une grande soirée avec l'un des rappeurs les plus suivi"
-        },
         {
           "url": "https://www.ticket.ma/ticket/underground/3845/gnawa-diffusion-en-concert-a-rabat-2026",
           "title": "Whitney Houston: The Live Experience – Rabat",
           "reasons": [
-            "Event heading needs verification",
-            "Missing or conflicting event date",
-            "Poster needs verification"
+            "Missing or conflicting event date"
           ],
-          "evidence": "Plongez dans l’univers intemporel de Whitney Houston à travers un spectacle live exceptionnel qui célèbre l’une des plus grandes voix de tous les temps.\n\nWhitney Houston: The Live Experience vous invite à revivre ses plus grands succès dans une performance vibrante, portée par une voix puissante et une scénographie immersive. De I Will Always Love You à I Wanna Dance with Somebody, en passant par Greatest Love of All, chaque moment est conçu pour faire renaître l’émotion, la nostalgie et la magie de ses concerts mythiques.\n\nAccompagné de musiciens live et d’une production soignée, ce show est bien plus qu’un concert : c’est une véritable expérience artistique, fidèle à l’héritage de Whitney Houston. **\\*PLACEMENT LIBRE**\n\nVendredi 8 Janvier 2027\n\nPalais des Festivals et des Congrès- Marrakech\n\nÀ partir de 300 MAD\n\nSamedi 9 Janvier 2027\n\nThéâtre National Mohammed V- Rabat\n\nInscrivez-vous à la newsletter Ticket.ma pour que vous soyez alertés en amont des meilleurs plans, spectacles, concerts, festivals, etc.\n\nUn problème technique a interrompu l'affichage de cette page. Vos informations sont en sécurité."
+          "evidence": "![](/ticket-logo.png)\n![cart](/_next/static/media/cart-new.4abf04c3.svg)\n![](/_next/static/media/heart-line.d8ca5ba1.svg)\n![cart](/_next/static/media/cart-new.4abf04c3.svg)\n![](https://ticket-assets.s3.us-east-1.amazonaws.com/categories/1775123279624-3pvl6aq9pm6.png)\n![cart](/_next/static/media/Map.8fc787d4.svg)\n![cart](/_next/static/media/Calendar.360b867e.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![Whitney Houston: The Live Experience – Rabat](https://ticket-assets.s3.us-east-1.amazonaws.com/categories/1775123279624-3pvl6aq9pm6.png)\n\n# Whitney Houston: The Live Experience – Rabat\n\n### \n\n![cart](/_next/static/media/Map.8fc787d4.svg)\n![cart](/_next/static/media/Calendar.360b867e.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n\nPlongez dans l’univers intemporel de Whitney Houston à travers un spectacle live exceptionnel qui célèbre l’une des plus grandes voix de tous les temps.\n\nWhitney Houston: The Live Experience vous invite à revivre ses plus grands succès dans une performance vibrante, portée par une voix puissante et une scénographie immersive. De I Wi"
+        },
+        {
+          "url": "https://www.ticket.ma/ticket/concerts/4359/amal-mazzika-orchrstra-casablanca-2026",
+          "title": "Amal & Mazzika Orchestra - Casablanca",
+          "reasons": [
+            "Missing or conflicting event date"
+          ],
+          "evidence": "![](/ticket-logo.png)\n![cart](/_next/static/media/cart-new.4abf04c3.svg)\n![](/_next/static/media/heart-line.d8ca5ba1.svg)\n![cart](/_next/static/media/cart-new.4abf04c3.svg)\n![](https://ticket-assets.s3.us-east-1.amazonaws.com/categories/1790874211094-jjy9qxmjp7.png)\n![cart](/_next/static/media/Map.8fc787d4.svg)\n![cart](/_next/static/media/Calendar.360b867e.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![Amal & Mazzika Orchestra - Casablanca](https://ticket-assets.s3.us-east-1.amazonaws.com/categories/1790874211094-jjy9qxmjp7.png)\n\n# Amal & Mazzika Orchestra - Casablanca\n\n### \n\n![cart](/_next/static/media/Map.8fc787d4.svg)\n![cart](/_next/static/media/Calendar.360b867e.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n![cart](/_next/static/media/time-line.b95ab795.svg)\n\nLes chansons de nos vies. Les émotions de toujours.\n\nIl y a des chansons qu’on écoute. Et puis il y a celles qui font partie de notre vie.\n\nQuelques notes d’Oum Kalthoum, Fairouz, Warda ou Abdel Halim Hafez… et soudain, un souvenir revient. Une voix, un visage, une soirée en famille, un amour, une époque.\n\nC’est cette émotion que MAZZIKA fait renaît"
         }
       ]
     },
     {
       "id": "webook",
-      "checkedAt": "2026-12-31T15:39:09.449Z",
+      "checkedAt": "2027-01-01T15:58:47.489Z",
       "error": null,
       "items": [],
       "drafts": []
     },
     {
       "id": "eventsma",
-      "checkedAt": "2026-12-31T15:39:09.449Z",
+      "checkedAt": "2027-01-01T15:58:47.489Z",
       "error": null,
       "items": [],
-      "drafts": []
+      "drafts": [
+        {
+          "url": "https://events.ma/concerts-festivals/le-reveillon-des-stars-2027",
+          "title": "Le Réveillon des Stars 2027",
+          "reasons": [
+            "Missing or conflicting event date",
+            "Moroccan location needs verification",
+            "Poster needs verification"
+          ],
+          "evidence": "![](https://events.ma/assets/imgs/headers/header-bg.jpg)\n\nConcerts & Festivals\n\n# Le Réveillon des Stars 2027\n\n### Partager\n\n## À propos\n\n« Le Réveillon des Stars 2027 » ! Passez le cap de la nouvelle année avec Chaimae Abdelaziz et Omar Jaydi, accompagnés de DJ Adrae, Mohammed Essalai, Ahlam, Simo et Sara Meléndez. Une soirée de réveillon réunissant chant, ambiance et musique pour accueillir 2027 en beauté. Réservez vos billets sur [events.ma](http://events.ma) !\n\n- Interface conviviale\n- Paiement sécurisé\n- Grande variété d'événements\n- Support client réactif"
+        }
+      ]
     }
   ]
 }
