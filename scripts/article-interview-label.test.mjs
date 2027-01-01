@@ -29,6 +29,7 @@ test('interview status survives published record → body-free listing → sorte
   ];
   const client = { from() { return { select() { return { eq() { return { async order() { return { data: rows, error: null }; } }; } }; } }; } };
   const api = load('src/lib/public-articles.ts', {
+    '@/lib/public-snapshot': { publicSnapshotEnabled: false },
     'server-only': {}, react: { cache: fn => fn }, '@/lib/articles': articles,
     '@/lib/article-rich-text': rich, '@/lib/article-interview': interviews,
     '@/lib/supabase/server': { createSupabaseAdminClient: () => client, getArticleImageOverrides: async () => ({}), getArticleTags: async () => ({}) },

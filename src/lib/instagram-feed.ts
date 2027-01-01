@@ -1,4 +1,5 @@
 import "server-only";
+import { publicSnapshotEnabled, snapshotSetting } from "@/lib/public-snapshot";
 import { createSupabaseAdminClient } from "@/lib/supabase/server";
 import { parseInstagramHighlights, instagramRefreshDue, type InstagramHighlight } from "@/lib/instagram-feed-data";
 
@@ -7,6 +8,11 @@ type Snapshot = { items: InstagramHighlight[]; syncedAt: string | null; checkedA
 export type InstagramFeed = Snapshot & { configured: boolean };
 
 export async function getInstagramFeed(force = false): Promise<InstagramFeed> {
+  if (publicSnapshotEnabled) {
+    const saved = snapshotSetting("instagram_feed") as Partial<Snapshot> | undefined;
+    const items = Array.isArray(saved?.items) ? parseInstagramHighlights({ data: saved.items.map(item => ({ media_url: item.image, permalink: item.href, caption: item.alt })) }) : [];
+    return { configured: true, items, syncedAt: saved?.syncedAt ?? null, checkedAt: saved?.checkedAt ?? "", error: null };
+  }
   const token = process.env.INSTAGRAM_ACCESS_TOKEN?.trim();
   const userId = process.env.INSTAGRAM_USER_ID?.trim();
   const empty: InstagramFeed = { configured: Boolean(token && userId), items: [], syncedAt: null, checkedAt: "", error: null };

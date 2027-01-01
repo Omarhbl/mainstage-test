@@ -16,6 +16,7 @@ function settingsModule({ unavailable = false, fail = false } = {}) {
   const source = ts.transpileModule(fs.readFileSync(new URL('../src/lib/article-seo-settings.ts', import.meta.url), 'utf8'), { compilerOptions: { module: ts.ModuleKind.CommonJS } }).outputText;
   const exports = {};
   vm.runInNewContext(source, { exports, require(name) {
+    if (name === '@/lib/public-snapshot') return { publicSnapshotEnabled: false };
     if (name === 'server-only') return {};
     if (name === 'react') return { cache: fn => fn };
     if (name === '@/lib/supabase/server') return { createSupabaseAdminClient: () => unavailable ? null : client };
