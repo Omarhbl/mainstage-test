@@ -1,4 +1,5 @@
 import "server-only";
+import { publicSnapshotEnabled, snapshotArticles } from "@/lib/public-snapshot";
 import { cache } from "react";
 
 import {
@@ -107,6 +108,10 @@ function sortRecordsByPublication(records: ArticleRecord[]) {
 }
 
 export const getPublicArticles = cache(async (): Promise<ArticleRecord[]> => {
+  if (publicSnapshotEnabled) {
+    const [images, tags] = await Promise.all([getArticleImageOverrides(), getArticleTags()]);
+    return sortRecordsByPublication((snapshotArticles as BackofficePublicRow[]).map(row => toArticleRecord(row, images, tags)));
+  }
   const adminClient = createSupabaseAdminClient();
   const [imageOverrides, articleTags] = await Promise.all([
     getArticleImageOverrides(),

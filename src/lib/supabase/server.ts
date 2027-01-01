@@ -1,4 +1,5 @@
 import "server-only";
+import { publicSnapshotEnabled, snapshotSetting } from "@/lib/public-snapshot";
 import { clampSlidePosition, type HomepageHeroSlide } from "@/lib/homepage-slides";
 import { cookies } from "next/headers";
 import { EMPTY_ARTICLE_AD, normalizeArticleAd, type ArticleAdSettings } from "@/lib/article-ad";
@@ -444,11 +445,13 @@ export async function getDashboardEditorialNote() {
 export async function getHomepageSettings() {
   const adminClient = createSupabaseAdminClient();
 
-  if (!adminClient) {
+  if (!adminClient && !publicSnapshotEnabled) {
     return fallbackHomepageSettings;
   }
 
-  const { data, error } = await adminClient
+  const { data, error } = publicSnapshotEnabled
+    ? { data: { value: snapshotSetting("homepage_settings") }, error: null }
+    : await adminClient!
     .from("site_settings")
     .select("value")
     .eq("key", "homepage_settings")
@@ -581,11 +584,13 @@ export async function getHomepageSettings() {
 export async function getSiteSettings(): Promise<SiteSettings> {
   const adminClient = createSupabaseAdminClient();
 
-  if (!adminClient) {
+  if (!adminClient && !publicSnapshotEnabled) {
     return FALLBACK_SITE_SETTINGS;
   }
 
-  const { data, error } = await adminClient
+  const { data, error } = publicSnapshotEnabled
+    ? { data: { value: snapshotSetting("site_config") }, error: null }
+    : await adminClient!
     .from("site_settings")
     .select("value")
     .eq("key", "site_config")
@@ -898,11 +903,13 @@ export async function getContactMessages(): Promise<ContactMessage[]> {
 export async function getArticleImageOverrides(): Promise<ArticleImageOverrides> {
   const adminClient = createSupabaseAdminClient();
 
-  if (!adminClient) {
+  if (!adminClient && !publicSnapshotEnabled) {
     return {};
   }
 
-  const { data, error } = await adminClient
+  const { data, error } = publicSnapshotEnabled
+    ? { data: { value: snapshotSetting("article_image_overrides") }, error: null }
+    : await adminClient!
     .from("site_settings")
     .select("value")
     .eq("key", "article_image_overrides")
@@ -946,11 +953,13 @@ export async function getArticleImageOverrides(): Promise<ArticleImageOverrides>
 export async function getArticleTags(): Promise<ArticleTagMap> {
   const adminClient = createSupabaseAdminClient();
 
-  if (!adminClient) {
+  if (!adminClient && !publicSnapshotEnabled) {
     return {};
   }
 
-  const { data, error } = await adminClient
+  const { data, error } = publicSnapshotEnabled
+    ? { data: { value: snapshotSetting("article_tags") }, error: null }
+    : await adminClient!
     .from("site_settings")
     .select("value")
     .eq("key", "article_tags")
@@ -972,11 +981,13 @@ export async function getArticleTags(): Promise<ArticleTagMap> {
 export async function getUpcomingSettings(): Promise<UpcomingSettings> {
   const adminClient = createSupabaseAdminClient();
 
-  if (!adminClient) {
+  if (!adminClient && !publicSnapshotEnabled) {
     return fallbackUpcomingSettings;
   }
 
-  const { data, error } = await adminClient
+  const { data, error } = publicSnapshotEnabled
+    ? { data: { value: snapshotSetting("upcoming_settings") }, error: null }
+    : await adminClient!
     .from("site_settings")
     .select("value")
     .eq("key", "upcoming_settings")
@@ -1019,11 +1030,13 @@ export async function getUpcomingSettings(): Promise<UpcomingSettings> {
 export async function getFeedSettings(): Promise<FeedSettings> {
   const adminClient = createSupabaseAdminClient();
 
-  if (!adminClient) {
+  if (!adminClient && !publicSnapshotEnabled) {
     return FALLBACK_FEED_SETTINGS;
   }
 
-  const { data, error } = await adminClient
+  const { data, error } = publicSnapshotEnabled
+    ? { data: { value: snapshotSetting("feed_settings") }, error: null }
+    : await adminClient!
     .from("site_settings")
     .select("value")
     .eq("key", "feed_settings")
