@@ -5,6 +5,9 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   // Resolve metadata/notFound before headers are committed for every user agent.
   htmlLimitedBots: /.*/,
+  async rewrites() {
+    return [{ source: "/ise2027", destination: "/ise2027/index.html" }];
+  },
   async redirects() {
     return [{ source: "/llm.txt", destination: "/llms.txt", permanent: true }];
   },
